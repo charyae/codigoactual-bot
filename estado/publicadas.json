@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-26T23:14:15+00:00",
+  "tema": "Trump pide a Putin que detenga toda agresión militar contra Europa para facilitar el fin de la guerra en Ucrania",
+  "titulo": "Donald Trump pide a Vladímir Putin que retire toda agresión militar contra Europa",
+  "urls": [
+   "https://www.dw.com/es/trump-pide-a-putin-que-retire-toda-agresión-militar-contra-europa/a-80068205?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.elmundo.es/internacional/2026/11/26/6b086103e85ece9f088b4589.html",
+   "https://www.20minutos.es/internacional/trump-rutte-piden-rusia-evitar-acciones-que-amplien-guerra-ucrania-destacan-importancia-una-resolucion-pacifica_7066279_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/trump-cambia-de-postura-frente-a-putin-y-le-pide-que-detenga-toda-agresion-militar-contra-europa-para-facilitar-el-fin-de-la-guerra-en-ucrania-3604609"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/06/25/netherlands-nato-summit.jpeg",
+  "huella": "0c1133d7e9494d89",
+  "figuras": []
+ }
+]
