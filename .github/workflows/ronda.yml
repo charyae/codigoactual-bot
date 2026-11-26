@@ -1,0 +1,55 @@
+name: Ronda de Código Actual
+
+on:
+  schedule:
+    # Cada hora de 7:12 a. m. a 6:12 p. m., hora de RD (11:12 a 22:12 UTC): 12 rondas al día, 1 noticia en cada una.
+    # GitHub a veces atrasa las rondas programadas unos minutos.
+    - cron: "12 11-22 * * *"
+  workflow_dispatch:
+    inputs:
+      cantidad:
+        description: "Cuántas noticias preparar en esta ronda"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ronda-codigo-actual
+  cancel-in-progress: false
+
+jobs:
+  ronda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar
+        run: pip install -r requirements.txt
+
+      - name: Preparar y publicar la noticia
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+          META_IG_ID: ${{ vars.META_IG_ID }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          CANTIDAD: ${{ inputs.cantidad || '1' }}
+        run: python bot.py
+
+      - name: Guardar historial (para no repetir noticias)
+        if: always()
+        run: |
+          mkdir -p estado
+          git config user.name "codigoactual-bot"
+          git config user.email "codigoactual-bot@users.noreply.github.com"
+          git add estado/
+          git diff --cached --quiet || (git commit -m "Historial de la ronda" && git push)
