@@ -1,0 +1,27 @@
+BOT DE CÓDIGO ACTUAL TV
+=======================
+
+Cada hora, de 7:12 a. m. a 6:12 p. m. (hora de RD), 12 veces al día, el bot:
+  1. Lee medios internacionales en español (BBC Mundo, CNN en Español, DW, France 24, RFI,
+     Euronews, EFE, Europa Press, El País, El Mundo, ABC, 20minutos, Infobae, Clarín, El Tiempo
+     y Vatican News) y escoge la noticia internacional más fuerte que salga en al menos 2 medios.
+  2. Toma una foto limpia de la noticia (descarta las que traen logos o marcas de agua de otros
+     medios, texto encima, menores o sangre).
+  3. Redacta el título y el texto con reglas de periodismo (datos atribuidos, presunción de
+     inocencia, nada inventado) y los hashtags con #CodigoActualTV.
+  4. Arma la imagen con la plantilla negra y naranja y el logo de Código Actual TV.
+  5. La publica sola en la página de Facebook y en Instagram.
+  6. Te manda a Telegram la imagen, el título y un aviso con los enlaces (o el motivo si algo
+     no salió). Si en una ronda no encuentra noticia, te dice por qué.
+No repite noticias: guarda lo que ya publicó en estado/publicadas.json.
+
+Seguridad: si por error pones el token de Coordenada 18 o de Coordenada 18 Farándula, el bot
+no publica nada y te avisa en Telegram.
+
+SECRETOS (Settings → Secrets and variables → Actions → New repository secret)
+  GEMINI_API_KEY   clave de Gemini (mejor una nueva, de un proyecto nuevo, para no gastar el
+                   cupo de los otros bots)
+  TELEGRAM_TOKEN   token del bot de Telegram de Código Actual (de @BotFather)
+  META_PAGE_TOKEN  token de la página de Facebook de Código Actual TV
+
+Para cambiar el logo: reemplaza logo_ca.png por otro PNG (se pone arriba a la izquierda).
