@@ -117,5 +117,19 @@
   "foto": "https://imagenes.elpais.com/resizer/v2/SC4QVC5SP5A2BL3BDETIXZ5Z4M.jpg?auth=e31909804073f9b878a74de16db19cf3890a1be1ec2a84402ef22438526c70b3&width=1200",
   "huella": "0b0b0a0b0b0a0a1b",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-27T20:09:52+00:00",
+  "tema": "Corea del Norte suspende temporalmente su ayuda militar a Rusia",
+  "titulo": "Corea del Norte suspende temporalmente su ayuda militar a Rusia por diferencias diplomáticas sobre Corea del Sur",
+  "urls": [
+   "https://www.rfi.fr/es/asia-pacifico/20261127-corea-del-norte-suspende-temporalmente-su-ayuda-militar-a-rusia",
+   "https://es.euronews.com/2026/11/27/corea-norte-frenaria-apoyo-militar-moscu-giro-ruso-seul"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/01/11/80/1200x675_cmsv2_f1b4f471-d54b-577b-b43d-41cb16f5ccd1-10011180.jpg",
+  "huella": "0f3f3755656daf28",
+  "figuras": []
  }
 ]
