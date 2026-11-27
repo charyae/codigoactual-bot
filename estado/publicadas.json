@@ -68,5 +68,20 @@
   "foto": "https://s.france24.com/media/display/50fc6582-e970-11f1-b4bd-77d069279b82/w:1024/p:16x9/2026-11-24T225654Z-1079459035-RC2AUOA4MA2P-RTRMADP-3-SPAIN-ELECTION.jpg",
   "huella": "cccccc8c8ccccc0c",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-27T16:14:41+00:00",
+  "tema": "Zelenski compara la amistad entre Trump y Putin con la que alguien podría tener con Hitler",
+  "titulo": "Volodímir Zelenski compara la cercanía entre Donald Trump y Vladímir Putin con tratar con Adolf Hitler",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cqvg2vv9mzmwo?at_medium=RSS&at_campaign=rss",
+   "https://elpais.com/internacional/2026-11-27/zelenski-compara-la-amistad-entre-trump-y-putin-con-la-que-alguien-podria-tener-con-hitler.html",
+   "https://www.abc.es/internacional/zelenski-compara-trump-tildara-amigo-putin-llamarselo-20261127095646-nt.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/RET2IH3IDVJR7IZRKSE3B3SCX4.jpg?auth=e6fa282afab073428051ce28307e87566d6ecf804469b0889329e7bb91fec8e7&width=1200",
+  "huella": "4555335345d2c0e3",
+  "figuras": []
  }
 ]
