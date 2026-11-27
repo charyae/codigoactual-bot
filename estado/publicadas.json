@@ -100,5 +100,22 @@
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261127124555_1200.jpg",
   "huella": "1f1777360e476735",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-27T19:09:43+00:00",
+  "tema": "Costa Rica niega la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos",
+  "titulo": "Costa Rica deniega el ingreso a la relatora de la ONU Francesca Albanese alegando seguridad nacional",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261127-onu-insta-a-costa-rica-a-reconsiderar-la-denegaci%C3%B3n-de-entrada-a-la-relatora-para-los-palestinos",
+   "https://elpais.com/america/2026-11-27/costa-rica-niega-el-ingreso-a-francesca-albanese-relatora-de-la-onu-para-territorios-palestinos.html",
+   "https://www.infobae.com/costa-rica/2026/11/27/el-gobierno-respondera-francesca-albanese-recibe-doctorado-de-la-ucr-a-traves-de-videoconferencia-desde-el-aeropuerto-y-arremete-contra-costa-rica-por-impedir-su-ingreso/",
+   "https://www.eltiempo.com/mundo/latinoamerica/costa-rica-niega-el-ingreso-a-francesca-albanese-relatora-de-la-onu-que-acusa-a-israel-de-genocidio-3604837"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/SC4QVC5SP5A2BL3BDETIXZ5Z4M.jpg?auth=e31909804073f9b878a74de16db19cf3890a1be1ec2a84402ef22438526c70b3&width=1200",
+  "huella": "0b0b0a0b0b0a0a1b",
+  "figuras": []
  }
 ]
