@@ -159,5 +159,19 @@
   "foto": "https://images.euronews.com/articles/stories/10/01/17/51/1200x675_cmsv2_76268fc1-2310-5f2b-8e4a-aa5367c75751-10011751.jpg",
   "huella": "bf373769e9cdcde4",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-27T23:07:40+00:00",
+  "tema": "Putin presenta un nuevo submarino nuclear para reforzar la tríada atómica rusa",
+  "titulo": "Rusia incorpora el submarino nuclear Perm y planea sumar cinco sumergibles más para 2030",
+  "urls": [
+   "https://www.dw.com/es/putin-presenta-un-nuevo-submarino-nuclear/a-80082825?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.20minutos.es/internacional/putin-refuerza-triada-nuclear-rusa-con-incorporacion-un-nuevo-submarino-atomico_7066915_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/27/6b09ce34074b29-74807695.jpeg",
+  "huella": "6f23236365c08083",
+  "figuras": []
  }
 ]
