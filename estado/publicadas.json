@@ -30,5 +30,20 @@
   "foto": "https://images.euronews.com/articles/stories/10/01/02/41/1200x675_cmsv2_07a9d9cc-401e-5f06-a56c-ec8852ac9ea0-10010241.jpg",
   "huella": "e4c232369e272e0c",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-27T13:29:39+00:00",
+  "tema": "La OTAN despliega aviones de combate tras la incursión de un dron en el espacio aéreo de Letonia",
+  "titulo": "La OTAN despliega cazas de combate tras la incursión de un dron en Letonia",
+  "urls": [
+   "https://es.euronews.com/2026/11/27/la-otan-moviliza-sus-cazas-tras-detectar-un-dron-en-el-espacio-aereo-de-letonia",
+   "https://www.europapress.es/internacional/noticia-otan-despliega-aviones-combate-incursion-dron-espacio-aereo-letonia-20261127111953.html",
+   "https://www.abc.es/internacional/otan-despliega-varios-aviones-combate-ante-incursion-20261127113724-nt.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261127111953_1200.jpg",
+  "huella": "07070f071919070f",
+  "figuras": []
  }
 ]
