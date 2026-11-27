@@ -83,5 +83,22 @@
   "foto": "https://imagenes.elpais.com/resizer/v2/RET2IH3IDVJR7IZRKSE3B3SCX4.jpg?auth=e6fa282afab073428051ce28307e87566d6ecf804469b0889329e7bb91fec8e7&width=1200",
   "huella": "4555335345d2c0e3",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-27T18:02:25+00:00",
+  "tema": "Una megatormenta azota Estados Unidos en Día de Acción de Gracias provocando cortes de luz a casi un millón de personas y graves alteraciones en los vuelos",
+  "titulo": "Un poderoso temporal en Estados Unidos provoca apagones masivos y caos aéreo durante Acción de Gracias",
+  "urls": [
+   "https://www.france24.com/es/video/20261127-inundaciones-lluvias-y-apagones-golpean-estados-unidos-en-pleno-d%C3%ADa-de-acci%C3%B3n-de-gracias",
+   "https://www.europapress.es/internacional/noticia-temporal-azota-eeuu-deja-millon-personas-luz-medio-celebraciones-accion-gracias-20261127124555.html",
+   "https://www.infobae.com/estados-unidos/2026/11/27/mas-de-900000-hogares-se-quedaron-sin-electricidad-en-eeuu-durante-accion-de-gracias-por-una-tormenta/",
+   "https://www.clarin.com/mundo/accion-gracias-luz-vuelos-alterados-cientos-miles-personas-sufren-eeuu-embates-super-tormenta-feriado-esperado-ano_0_z5uwWdOTlh.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/emergencia-por-tormentas-en-estados-unidos-ultimas-noticias-reportes-de-las-autoridades-y-actualizaciones-de-la-situacion-3604769"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261127124555_1200.jpg",
+  "huella": "1f1777360e476735",
+  "figuras": []
  }
 ]
