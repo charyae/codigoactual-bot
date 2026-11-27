@@ -146,5 +146,18 @@
   "foto": "https://imagenes.elpais.com/resizer/v2/G2P5RWDAGVMV7BBR5HK4RUZJ2I.jpg?auth=3d0cf9328045c54b75575250cd9bf850c7c3413d371c5fb7cd4e3fc5a7d98d77&width=1200",
   "huella": "4b4949ade5e5e9ed",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-27T22:05:49+00:00",
+  "tema": "Lukashenko cuestiona abiertamente la justificación histórica de Rusia para la invasión de Ucrania",
+  "titulo": "El presidente de Bielorrusia cuestiona los argumentos históricos de Moscú sobre Ucrania",
+  "urls": [
+   "https://es.euronews.com/2026/11/27/lukashenko-cuestiona-los-argumentos-de-moscu-sobre-ucrania-entonces-habria-que-dar-rusia-a"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/01/17/51/1200x675_cmsv2_76268fc1-2310-5f2b-8e4a-aa5367c75751-10011751.jpg",
+  "huella": "bf373769e9cdcde4",
+  "figuras": []
  }
 ]
