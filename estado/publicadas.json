@@ -254,5 +254,21 @@
   "foto": "https://s.france24.com/media/display/d7ca493e-eb38-11f1-9a2e-81bc2b1dcd65/w:1024/p:16x9/2026-11-28T132253Z-944004735-RC20XOA9EGBB-RTRMADP-3-TAIWAN-ELECTION.jpg",
   "huella": "397dd2d22f3733b3",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-28T17:57:53+00:00",
+  "tema": "Explosión accidental junto a una escuela en Afganistán deja varios muertos y heridos",
+  "titulo": "Al menos diez muertos y 110 heridos por una explosión accidental junto a una escuela en Afganistán",
+  "urls": [
+   "https://www.dw.com/es/siete-muertos-y-casi-un-centenar-de-heridos-en-una-explosión-accidental-junto-a-una-escuela-en-afganistán/a-80084073?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-menos-siete-muertos-mas-90-heridos-explosion-registrada-cerca-escuela-afganistan-20261128112750.html",
+   "https://elpais.com/internacional/2026-11-28/varios-estudiantes-muertos-y-casi-un-centenar-de-heridos-tras-una-explosion-accidental-cerca-de-un-instituto-en-afganistan.html",
+   "https://www.elmundo.es/internacional/2026/11/28/6b0aa8ebe9cf4ab7248b45b9.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128112750_1200.jpg",
+  "huella": "37b416cc8989392d",
+  "figuras": []
  }
 ]
