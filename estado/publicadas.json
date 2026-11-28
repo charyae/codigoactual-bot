@@ -189,5 +189,21 @@
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128072727_1200.jpg",
   "huella": "1c71323187bcf8f2",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-28T13:09:36+00:00",
+  "tema": "Un ataque israelí en Gaza mata a dos empleados de Médicos Sin Fronteras, a quienes el Ejército acusa de pertenecer a Hamás",
+  "titulo": "Israel mató a dos empleados de Médicos Sin Fronteras en Gaza acusándolos de pertenecer a Hamás",
+  "urls": [
+   "https://www.dw.com/es/israel-afirma-que-mató-a-dos-terroristas-que-trabajaban-para-médicos-sin-fronteras-en-gaza/a-80083372?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/oriente-medio/20261128-gaza-un-ataque-mata-a-dos-empleados-de-msf-calificados-por-israel-como-terroristas-de-ham%C3%A1s",
+   "https://www.elmundo.es/internacional/2026/11/28/6b0aa1fce85ece86398b4574.html",
+   "https://www.abc.es/internacional/ataque-israeli-mata-dos-empleados-medicos-fronteras-20261128122736-nt.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/85f9f3b192eb235aa6ee8b10cd3a633d/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/28/17958588765376.jpg",
+  "huella": "7cfa495c4e4eca02",
+  "figuras": []
  }
 ]
