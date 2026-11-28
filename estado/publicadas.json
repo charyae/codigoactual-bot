@@ -237,5 +237,22 @@
   "foto": "https://images.euronews.com/articles/stories/10/01/22/91/1200x675_cmsv2_51ba9197-ef81-5c6a-86d6-29472af67fe7-10012291.jpg",
   "huella": "494d4b9595161693",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-28T17:01:11+00:00",
+  "tema": "Elecciones locales en Taiwán marcadas por la presión de China",
+  "titulo": "El opositor Kuomintang conserva la alcaldía de Taipéi tras disputadas elecciones locales en Taiwán",
+  "urls": [
+   "https://www.dw.com/es/el-kuomintang-retiene-las-alcaldías-de-taipéi-y-nuevo-taipéi-en-las-elecciones-municipales-de-taiwán/a-80085629?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.dw.com/es/taiwán-vota-en-unas-disputadas-elecciones-locales-que-podrían-adelantar-indicios-del-futuro-político-del-país/a-80084273?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/asia-pac%C3%ADfico/20261128-la-oposici%C3%B3n-conserva-sus-bastiones-mientras-el-oficialismo-logra-avances-en-las-elecciones-locales-de-taiw%C3%A1n",
+   "https://www.france24.com/es/video/20261128-taiw%C3%A1n-vota-en-elecciones-locales-marcadas-por-la-presi%C3%B3n-de-china",
+   "https://www.rfi.fr/es/asia-pacifico/20261128-taiw%C3%A1n-el-alcalde-de-taip%C3%A9i-es-reelegido-en-re%C3%B1idos-comicios-locales"
+  ],
+  "foto": "https://s.france24.com/media/display/d7ca493e-eb38-11f1-9a2e-81bc2b1dcd65/w:1024/p:16x9/2026-11-28T132253Z-944004735-RC20XOA9EGBB-RTRMADP-3-TAIWAN-ELECTION.jpg",
+  "huella": "397dd2d22f3733b3",
+  "figuras": []
  }
 ]
