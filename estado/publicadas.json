@@ -270,5 +270,19 @@
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128112750_1200.jpg",
   "huella": "37b416cc8989392d",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-28T19:04:10+00:00",
+  "tema": "Ataques y enfrentamientos en Tirana contra edificios del gobierno de Albania",
+  "titulo": "Policía de Albania dispersa con gas lacrimógeno protestas antigubernamentales en Tirana",
+  "urls": [
+   "https://www.dw.com/es/manifestantes-atacan-edificios-del-gobierno-en-nuevas-protestas-en-albania/a-80087223?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.elmundo.es/internacional/2026/11/28/6b0ae1a9fc6c832e7e8b458b.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/f80df7f1d56ebcbba21877ffe7d4642d/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/28/17958755021772.jpg",
+  "huella": "b8326d6d514e4e4c",
+  "figuras": []
  }
 ]
