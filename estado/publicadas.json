@@ -329,5 +329,19 @@
   "foto": "https://e01-phantom-elmundo.uecdn.es/acddb383cc4679376abe9599dc35ab47/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/28/17958769264357.jpg",
   "huella": "b24f8c990c15d1f8",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-28T22:56:54+00:00",
+  "tema": "Un ciberataque a gran escala contra el Ministerio de Trabajo y Pensiones del Reino Unido deja fuera de servicio los sistemas de pensiones y ayudas sociales",
+  "titulo": "El Gobierno británico confirma un ataque informático contra su sistema de pensiones y ayudas sociales",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-gobierno-britanico-confirma-ataque-informatico-contra-ministerio-trabajo-pensiones-20261128181214.html",
+   "https://www.20minutos.es/internacional/un-incidente-cibernetico-deja-fuera-servicio-los-sistemas-pensiones-prestaciones-sociales-reino-unido_7067042_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128181214_1200.jpg",
+  "huella": "d474c40696d7d6c7",
+  "figuras": []
  }
 ]
