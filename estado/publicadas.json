@@ -300,5 +300,20 @@
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128192751_1200.jpg",
   "huella": "062c8c8c1c667fd7",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-28T21:00:29+00:00",
+  "tema": "Netanyahu propone a Eisenkot un gobierno de unidad con primer ministro rotatorio",
+  "titulo": "Benjamin Netanyahu propone a Gadi Eisenkot ser el primero en una rotación de gobierno en Israel",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261128-netanyahu-le-propone-a-eisenkot-que-sea-el-primero-en-gobernar-en-una-rotaci%C3%B3n-del-cargo-de-primer-ministro",
+   "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html",
+   "https://www.elmundo.es/internacional/2026/11/28/6b0b040ee9cf4a2d348b456d.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/fa8cdc073b53996a77bc6dc4ee99ace6/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/28/17958840730088.jpg",
+  "huella": "5353495a5a7a7c3c",
+  "figuras": []
  }
 ]
