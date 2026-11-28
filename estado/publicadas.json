@@ -315,5 +315,19 @@
   "foto": "https://e01-phantom-elmundo.uecdn.es/fa8cdc073b53996a77bc6dc4ee99ace6/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/28/17958840730088.jpg",
   "huella": "5353495a5a7a7c3c",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-28T21:57:51+00:00",
+  "tema": "El Superniño o meganiño azota con inundaciones gigantescas a Perú y Ecuador",
+  "titulo": "Las inundaciones del fenómeno 'Superniño' azotan con fuerza a Perú y Ecuador dejando miles de afectados",
+  "urls": [
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261128-per%C3%BA-y-ecuador-azotados-por-inundaciones-gigantescas-atribuidas-a-el-ni%C3%B1o",
+   "https://www.elmundo.es/internacional/2026/11/28/6b0ae51621efa08e3e8b458b.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/acddb383cc4679376abe9599dc35ab47/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/28/17958769264357.jpg",
+  "huella": "b24f8c990c15d1f8",
+  "figuras": []
  }
 ]
