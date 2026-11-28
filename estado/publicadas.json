@@ -173,5 +173,21 @@
   "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/27/6b09ce34074b29-74807695.jpeg",
   "huella": "6f23236365c08083",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-28T11:58:23+00:00",
+  "tema": "Ocho militares mueren al estrellarse un helicóptero de las Fuerzas Armadas de Perú en una zona cocalera",
+  "titulo": "Ocho militares murieron tras el impacto de un helicóptero militar en Perú durante una misión nocturna",
+  "urls": [
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261128-per%C3%BA-ocho-militares-muertos-y-uno-herido-al-caer-un-helic%C3%B3ptero-en-una-zona-cocalera",
+   "https://www.europapress.es/internacional/noticia-menos-ocho-militares-mueren-resulta-herido-estrellarse-helicoptero-fuerzas-aereas-peru-20261128072727.html",
+   "https://www.elmundo.es/internacional/2026/11/28/6b0ab11121efa0f46a8b4573.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/grave-accidente-de-un-helicoptero-militar-en-la-zona-cocalera-de-peru-las-autoridades-buscan-a-sus-tripulantes-e-investigan-causas-del-siniestro-3604945"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128072727_1200.jpg",
+  "huella": "1c71323187bcf8f2",
+  "figuras": []
  }
 ]
