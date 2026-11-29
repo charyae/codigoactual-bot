@@ -343,5 +343,24 @@
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128181214_1200.jpg",
   "huella": "d474c40696d7d6c7",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-29T12:00:31+00:00",
+  "tema": "España acude a las urnas en unas elecciones generales clave para definir el futuro del Gobierno",
+  "titulo": "Más de 38 millones de españoles votan en elecciones generales que definirán el futuro del Gobierno",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o?at_medium=RSS&at_campaign=rss",
+   "https://www.dw.com/es/38-millones-de-votantes-están-llamados-a-decidir-el-futuro-de-españa/live-80089302?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/europa/20261129-en-directo-espa%C3%B1a-vota-en-unas-elecciones-que-ponen-en-juego-la-continuidad-de-s%C3%A1nchez",
+   "https://elpais.com/internacional/2026-11-29/espana-marca-el-inicio-de-un-superciclo-electoral-en-europa.html",
+   "https://www.clarin.com/mundo/elecciones-espana-2026-vivo-abrieron-urnas-define-futuro-gobierno-pedro-sanchez_0_t4YgV7K3u0.html",
+   "https://www.eltiempo.com/mundo/europa/elecciones-en-espana-pedro-sanchez-fue-el-primer-candidato-en-votar-y-pidio-una-participacion-historica-el-mayor-de-los-poderes-es-el-voto-3605303",
+   "https://www.eltiempo.com/mundo/europa/inician-las-elecciones-generales-en-espana-mas-de-38-millones-de-ciudadanos-elegiran-a-los-nuevos-integrantes-del-congreso-y-el-senado-3605302"
+  ],
+  "foto": "https://s.france24.com/media/display/3344276a-ebea-11f1-89a4-174dac1c1bf0/w:1024/p:16x9/2026-11-29T114209Z-451596209-RC2KXOAS07ZF-RTRMADP-3-SPAIN-ELECTION.jpg",
+  "huella": "c64d59717263e3e3",
+  "figuras": []
  }
 ]
