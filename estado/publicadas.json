@@ -407,5 +407,19 @@
   "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/29/6b0c391e295711-19793453.jpeg",
   "huella": "cdcdcc4b4f090b1f",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-29T16:59:15+00:00",
+  "tema": "Pakistán enviará tropas a Arabia Saudí para reforzar su defensa tras los ataques de los hutíes",
+  "titulo": "Pakistán desplegará tropas para defender Arabia Saudí tras nueva oleada de ataques hutíes",
+  "urls": [
+   "https://es.euronews.com/2026/11/29/pakistan-desplegara-tropas-para-defender-arabia-saudi-tras-una-nueva-oleada-de-ataques-con",
+   "https://www.elmundo.es/internacional/2026/11/29/6b0c4481e85ece0f428b4570.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/484da60e246b5f1a86da2a59232e1cf4/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959666381022.jpg",
+  "huella": "793f35b9d971ccc6",
+  "figuras": []
  }
 ]
