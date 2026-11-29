@@ -377,5 +377,21 @@
   "foto": "https://e01-phantom-elmundo.uecdn.es/59144b70d82d824dfe3ab1b5715e49e1/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959274840779.jpg",
   "huella": "2020b0506e27a595",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-29T14:19:58+00:00",
+  "tema": "Ataque masivo de Ucrania a Rusia con un millar de drones que alcanza una planta química",
+  "titulo": "Ucrania lanza más de mil drones contra territorio ruso y alcanza una planta química",
+  "urls": [
+   "https://www.dw.com/es/ucrania-ataca-masivamente-a-rusia-con-un-millar-de-drones-y-alcanza-una-planta-química/a-80090261?maca=spa-rss-sp-all-1122-rdf",
+   "https://es.euronews.com/2026/11/29/rusia-afirma-haber-derribado-mas-de-1000-drones-ucranianos-este-domingo-cientos-de-ellos-d",
+   "https://www.europapress.es/internacional/noticia-rusia-derriba-mas-1000-drones-ucranianos-sola-noche-20261129093456.html",
+   "https://www.elmundo.es/internacional/2026/11/29/6b0bd757fdddff2d1d8b4575.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/01/28/21/1200x675_cmsv2_c450a5bc-903a-5b9e-8711-0dedda56b1d8-10012821.jpg",
+  "huella": "a3b3a7e32061660d",
+  "figuras": []
  }
 ]
