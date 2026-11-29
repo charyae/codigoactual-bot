@@ -421,5 +421,22 @@
   "foto": "https://e01-phantom-elmundo.uecdn.es/484da60e246b5f1a86da2a59232e1cf4/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959666381022.jpg",
   "huella": "793f35b9d971ccc6",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-29T17:58:53+00:00",
+  "tema": "Histórica y masiva participación en las elecciones generales en España",
+  "titulo": "España registra récord histórico de participación en unas elecciones generales muy polarizadas",
+  "urls": [
+   "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
+   "https://www.dw.com/es/elecciones-en-españa-la-participación-a-las-18h-dos-horas-antes-del-cierre-sigue-como-la-más-alta-registrada/live-80089302?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/video/20261129-informe-desde-madrid-as%C3%AD-avanza-la-decisiva-jornada-electoral-en-espa%C3%B1a",
+   "https://www.rfi.fr/es/europa/20261129-espa%C3%B1a-r%C3%A9cord-hist%C3%B3rico-de-participaci%C3%B3n-en-unas-elecciones-muy-polarizadas",
+   "https://www.eltiempo.com/mundo/europa/elecciones-en-espana-en-vivo-hoy-la-participacion-llega-a-un-record-de-45-7-a-cuatro-horas-del-cierre-de-las-urnas-3605326"
+  ],
+  "foto": "https://s.rfi.fr/media/display/6e9247bc-ec0c-11f1-9ba2-77d069279b82/w:1024/p:16x9/AP26333478360608.jpg",
+  "huella": "4bb62744d45454d5",
+  "figuras": []
  }
 ]
