@@ -362,5 +362,20 @@
   "foto": "https://s.france24.com/media/display/3344276a-ebea-11f1-89a4-174dac1c1bf0/w:1024/p:16x9/2026-11-29T114209Z-451596209-RC2KXOAS07ZF-RTRMADP-3-SPAIN-ELECTION.jpg",
   "huella": "c64d59717263e3e3",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-29T13:14:07+00:00",
+  "tema": "China advierte que la 'reunificación' con Taiwán es 'inevitable' tras los comicios locales",
+  "titulo": "China advierte que la reunificación con Taiwán es inevitable tras comicios locales",
+  "urls": [
+   "https://www.dw.com/es/el-gobierno-de-china-advierte-que-reunificación-con-taiwán-es-inevitable-tras-los-comicios-locales/a-80088947?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.elmundo.es/internacional/2026/11/29/6b0bae5fe4d4d8126d8b456e.html",
+   "https://www.infobae.com/america/mundo/2026/11/29/tras-las-elecciones-en-taiwan-el-regimen-chino-advirtio-que-la-reunificacion-con-la-isla-es-inevitable/"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/59144b70d82d824dfe3ab1b5715e49e1/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959274840779.jpg",
+  "huella": "2020b0506e27a595",
+  "figuras": []
  }
 ]
