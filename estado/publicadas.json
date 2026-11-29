@@ -455,5 +455,20 @@
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261129181047_1200.jpg",
   "huella": "676f01314c131f7f",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-29T20:07:08+00:00",
+  "tema": "Suizos avalan en referéndum flexibilizar las exportaciones de armas y rechazan subir el IVA para pensiones",
+  "titulo": "Suiza aprueba en un referéndum flexibilizar las exportaciones de armas a 36 países socios",
+  "urls": [
+   "https://www.dw.com/es/suizos-avalan-en-referéndum-flexibilizar-las-exportaciones-de-armas/a-80092446?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.elmundo.es/internacional/2026/11/29/6b0c6492fc6c83286c8b4576.html",
+   "https://www.20minutos.es/internacional/suiza-rechaza-referendum-subir-iva-para-financiar-una-paga-extra-los-jubilados_7067245_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/3a94a721295b8438dd7536ccef7f53a2/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959748234897.jpg",
+  "huella": "4f4e1a2e2ab26a6a",
+  "figuras": []
  }
 ]
