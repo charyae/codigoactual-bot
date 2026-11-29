@@ -488,5 +488,19 @@
   "foto": "https://s.rfi.fr/media/display/b78410ce-e4c6-11f1-a2aa-1bac47ab2f5d/w:1024/p:16x9/AP26323746593101.jpg",
   "huella": "d9dececccccccecc",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-29T22:01:23+00:00",
+  "tema": "Israel aprueba la entrada de la Fuerza de Estabilización en Gaza para desarmar a Hamás",
+  "titulo": "Israel aprueba el ingreso de la Fuerza Internacional de Estabilización a Gaza para desarmar a Hamás",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/11/29/6b0c8ff021efa0506d8b4588.html",
+   "https://www.20minutos.es/internacional/israel-aprueba-entrada-fuerza-estabilizacion-gaza-para-desarmar-hamas_7067329_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/ab7926661952608abc08a93d438be0cd/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959856926480.jpg",
+  "huella": "27be6c6cacd46dcd",
+  "figuras": []
  }
 ]
