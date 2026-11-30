@@ -579,5 +579,23 @@
   "foto": "https://s.rfi.fr/media/display/f2f620da-ec45-11f1-9f3c-81bc2b1dcd65/w:1024/p:16x9/2026-11-27T024520Z-1700147426-RC2EVOA558FH-RTRMADP-3-WARCRIMES-PHILIPPINES-DUTERTE.jpg",
   "huella": "7747596133969616",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-30T18:15:02+00:00",
+  "tema": "Terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
+  "titulo": "Un terremoto de magnitud 6,8 sacude el sur de México sin dejar víctimas ni daños graves",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
+   "https://www.europapress.es/internacional/noticia-registrado-terremoto-magnitud-68-sur-mexico-20261130151022.html",
+   "https://www.20minutos.es/internacional/un-terremoto-magnitud-6-8-sacude-estado-chiapas-sur-mexico_7067681_0.html",
+   "https://www.clarin.com/mundo/terremoto-mexico-sismo-magnitud-68-chiapas-activo-alertas_0_4Eo4gFVIPz.html",
+   "https://www.eltiempo.com/mundo/mexico/videos-del-terremoto-de-magnitud-6-8-en-mexico-asi-se-vivio-el-movimiento-telurico-que-sacudio-al-pais-3605535",
+   "https://www.eltiempo.com/mundo/mexico/reportan-temblor-en-mexico-de-magnitud-6-8-este-lunes-30-de-noviembre-conozca-el-epicentro-y-los-detalles-del-sismo-3605508"
+  ],
+  "foto": "https://www.clarin.com/img/2026/11/30/Y0Gocq7NV_2000x1500__1.jpg",
+  "huella": "98d95e52430b8b83",
+  "figuras": []
  }
 ]
