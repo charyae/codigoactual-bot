@@ -597,5 +597,23 @@
   "foto": "https://www.clarin.com/img/2026/11/30/Y0Gocq7NV_2000x1500__1.jpg",
   "huella": "98d95e52430b8b83",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-30T20:13:53+00:00",
+  "tema": "El conservador Ulf Kristersson es reelegido primer ministro de Suecia con el apoyo de la ultraderecha",
+  "titulo": "El conservador Ulf Kristersson revalida su mandato en Suecia con la abstención de la ultraderecha",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-ulf-kristersson-revalida-mandato-primer-ministro-suecia-gracias-abstencion-ultraderecha-20261130150433.html",
+   "https://elpais.com/internacional/2026-11-30/el-conservador-ulf-kristersson-es-reelegido-primer-ministro-en-suecia-tras-el-fracaso-del-centroizquierda-para-formar-gobierno.html",
+   "https://www.elmundo.es/internacional/2026/11/30/6b0d7f39e85eceb6558b458c.html",
+   "https://www.abc.es/internacional/conservadores-reeditan-gobierno-suecia-tras-fracaso-socialdemocrata-20261130142806-nt.html",
+   "https://www.abc.es/internacional/conservador-kristersson-retoma-poder-suecia-apoyado-derecha-20261130153714-nt.html",
+   "https://www.20minutos.es/internacional/conservador-ulf-kristersson-reelegido-como-primer-ministro-suecia-con-abstencion-ultraderecha_7067653_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261130150433_1200.jpg",
+  "huella": "c9495d993db7978d",
+  "figuras": []
  }
 ]
