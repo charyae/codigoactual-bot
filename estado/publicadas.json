@@ -517,5 +517,22 @@
   "foto": "https://e01-phantom-elmundo.uecdn.es/22befe45fed6ab881a880526e570b631/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959891366044.jpg",
   "huella": "4422303029ccecc0",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-11-30T12:19:41+00:00",
+  "tema": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral en España",
+  "titulo": "Pedro Sánchez renuncia a la jefatura del PSOE y no asumirá su escaño tras la derrota electoral",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss",
+   "https://www.dw.com/es/pedro-sánchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral/a-80096519?maca=spa-rss-sp-all-1122-rdf",
+   "https://f24.my/CJbK",
+   "https://www.france24.com/es/europa/20261130-pedro-s%C3%A1nchez-dimite-como-l%C3%ADder-del-psoe-y-no-ser%C3%A1-diputado-tras-la-derrota-electoral-en-espa%C3%B1a",
+   "https://www.eltiempo.com/mundo/europa/pedro-sanchez-dimite-como-secretario-general-de-los-socialistas-espanoles-tras-la-derrota-electoral-3605457"
+  ],
+  "foto": "https://s.france24.com/media/display/ed0014cc-ecb0-11f1-8752-2196f73d5710/w:1024/p:16x9/FOTO-PORTADA-ESPANA-PSOE-PEDRO-SANCHEZ.jpg",
+  "huella": "1f0b0f0d4f072b2f",
+  "figuras": []
  }
 ]
