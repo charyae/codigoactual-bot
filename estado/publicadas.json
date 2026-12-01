@@ -724,5 +724,21 @@
   "foto": "https://s.rfi.fr/media/display/b6d5df24-ecdf-11f1-9fd6-2196f73d5710/w:1024/p:16x9/2026-11-30T134631Z-292020638-RC2CYOABG57M-RTRMADP-3-ISRAEL-POLITICS.jpg",
   "huella": "0d2da92d6decec8c",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-01T21:09:50+00:00",
+  "tema": "El naufragio de una embarcación con migrantes frente a las costas de Mauritania deja más de 100 muertos",
+  "titulo": "Tragedia en Mauritania: Más de 100 migrantes mueren al naufragar una embarcación rumbo a España",
+  "urls": [
+   "https://es.euronews.com/2026/12/01/al-menos-150-muertos-tras-el-naufragio-de-un-cayuco-con-300-migrantes-frente-a-las-costas-",
+   "https://www.europapress.es/internacional/noticia-mas-centenar-migrantes-muertos-naufragar-costa-mauritania-cuando-dirigian-canarias-20261201174748.html",
+   "https://www.elmundo.es/internacional/2026/12/01/6b0ebe7a21efa012558b457b.html",
+   "https://www.20minutos.es/internacional/menos-50-muertos-naufragar-frente-mauritania-un-cayuco-con-300-migrantes-que-se-dirigia-espana_7068311_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261201174748_1200.jpg",
+  "huella": "060c282bc3e6260e",
+  "figuras": []
  }
 ]
