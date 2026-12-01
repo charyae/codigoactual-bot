@@ -740,5 +740,24 @@
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261201174748_1200.jpg",
   "huella": "060c282bc3e6260e",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-01T22:55:49+00:00",
+  "tema": "Jensen Huang declara ante el Congreso de EE. UU. y niega haber entregado datos confidenciales a presunta espía china",
+  "titulo": "Jensen Huang afirma ante el Congreso que no entregó información reservada a presunta espía china",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
+   "https://www.dw.com/es/jensen-huang-dice-que-no-creía-que-alice-huang-fuera-una-espía-china-y-que-no-le-proporcionó-información-sensible/a-80109121?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261201-jensen-huang-sostiene-ante-el-congreso-de-ee-uu-que-no-cre%C3%ADa-que-alice-huang-fuera-esp%C3%ADa-china-durante",
+   "https://www.abc.es/internacional/jenseng-huang-afirma-creia-alice-huang-espia-20261201152459-nt.html",
+   "https://www.20minutos.es/internacional/jensen-huang-dice-que-no-creia-que-alice-huang-fuera-una-espia-china_7068234_0.html",
+   "https://www.clarin.com/mundo/caso-nvidia-jensen-huang-responde-congreso-escandalo-espionaje-chino-amante_0_5icY1aCKWx.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/jensen-huang-niega-ante-el-congreso-de-ee-uu-haber-desviado-chips-a-china-o-cometido-irregularidades-esto-dijo-sobre-su-relacion-con-presunta-espia-3605963"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/01/1521073045-k3L-U40656286446JqG-1200x840@diario_abc.jpg",
+  "huella": "34181c4c48ac3434",
+  "figuras": []
  }
 ]
