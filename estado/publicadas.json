@@ -796,5 +796,26 @@
   "foto": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962265882190.jpg",
   "huella": "6969333373e9a617",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-02T19:12:27+00:00",
+  "tema": "Marco Rubio advierte sobre el riesgo de que la guerra en Ucrania se extienda y se convierta en una 'metástasis' global",
+  "titulo": "Marco Rubio advierte que el conflicto en Ucrania puede extenderse y metastatizarse a otros países",
+  "urls": [
+   "https://www.dw.com/es/marco-rubio-la-guerra-de-ucrania-puede-metastatizarse/a-80118984?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/video/20261202-otan-dividida-sobre-derribar-misiles-rusos-en-ucrania-rubio-teme-que-la-guerra-se-extienda",
+   "https://www.france24.com/es/europa/20261202-la-otan-discute-en-bruselas-los-pr%C3%B3ximos-pasos-en-ucrania-ante-una-amenaza-de-met%C3%A1stasis-de-la-guerra",
+   "https://www.europapress.es/internacional/noticia-eeuu-advierte-metastasis-guerra-ucrania-riesgo-extienda-otros-paises-20261202101320.html",
+   "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
+   "https://www.elmundo.es/internacional/2026/12/02/6b0fe9d4e85ece085f8b45b4.html",
+   "https://www.abc.es/internacional/eeuu-advierte-riesgo-guerra-ucrania-extienda-paises-20261202111409-nt.html",
+   "https://www.20minutos.es/internacional/eeuu-alerta-riesgo-que-guerra-ucrania-se-extienda-otros-paises-otan-los-peligros-son-casi-inimaginables_7068807_0.html",
+   "https://www.clarin.com/mundo/advertencia-marco-rubio-europa-guerra-ucrania-puede-extenderse-miembros-otan-peligros-inimaginables_0_A3Nhjyy4xZ.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261202101320_1200.jpg",
+  "huella": "cbe6cecac3c382df",
+  "figuras": []
  }
 ]
