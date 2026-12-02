@@ -817,5 +817,20 @@
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261202101320_1200.jpg",
   "huella": "cbe6cecac3c382df",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-02T21:19:09+00:00",
+  "tema": "El jefe de Nvidia, Jensen Huang, admite el desvío de chips hacia China ante el Congreso de EE. UU.",
+  "titulo": "El director de Nvidia admite desvío de chips a China tras comparecer en el Congreso de EE. UU.",
+  "urls": [
+   "https://www.dw.com/es/el-jefe-de-nvidia-reconoció-el-desvío-de-chips-hacia-china-algo-que-hasta-ahora-había-negado-y-tachado-de-desinformación/a-80124176?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/video/20261202-jensen-huang-de-nvidia-niega-ante-el-congreso-de-ee-uu-haber-sabido-de-desv%C3%ADos-de-chips-a-china",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/vicepresidente-de-nvidia-comparece-ante-el-congreso-de-ee-uu-luego-de-que-el-ceo-jensen-huang-reconociera-desvios-de-chips-a-china-3606305"
+  ],
+  "foto": "https://s.france24.com/media/display/a20200fa-ee60-11f1-ae51-f3f429403790/w:1024/p:16x9/ES-20261202-073818-074011-CS.jpg",
+  "huella": "71696dccdacecece",
+  "figuras": []
  }
 ]
