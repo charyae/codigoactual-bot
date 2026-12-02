@@ -759,5 +759,23 @@
   "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/01/1521073045-k3L-U40656286446JqG-1200x840@diario_abc.jpg",
   "huella": "34181c4c48ac3434",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-02T13:21:00+00:00",
+  "tema": "Estados Unidos denuncia que China probó una nueva arma espacial con capacidad para atacar satélites",
+  "titulo": "El Pentágono denuncia que China realizó una prueba con un arma espacial",
+  "urls": [
+   "https://www.dw.com/es/pentágono-afirma-que-china-probó-un-arma-espacial/a-80115139?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-eeuu-asegura-china-llevo-cabo-recientemente-prueba-armamento-espacio-20261202105955.html",
+   "https://www.elmundo.es/internacional/2026/12/02/6b0fa937e4d4d85e268b45b7.html",
+   "https://www.infobae.com/america/mundo/2026/12/02/el-pentagono-aseguro-que-el-regimen-chino-probo-un-arma-espacial-con-capacidad-para-atacar-satelites/",
+   "https://www.clarin.com/mundo/pentagono-denuncia-china-probo-nueva-arma-espacio-amenaza-seguridad-nacional-estados-unidos_0_M6qGOE2ehA.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/el-pentagono-alerta-sobre-pruebas-de-china-con-una-nueva-arma-espacial-estan-desarrollando-capacidades-armamentistas-que-amenazan-la-seguridad-3606183"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261202105955_1200.jpg",
+  "huella": "292925ad05491fca",
+  "figuras": []
  }
 ]
