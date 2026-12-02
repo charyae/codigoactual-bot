@@ -777,5 +777,24 @@
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261202105955_1200.jpg",
   "huella": "292925ad05491fca",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-02T16:30:06+00:00",
+  "tema": "Ataques rusos con drones y misiles impactan Kiev y Járkiv, afectando la Embajada de Alemania y una estación de autobuses",
+  "titulo": "Ataques rusos contra Kiev y Járkiv dejan más de una decena de muertos y dañan la Embajada de Alemania",
+  "urls": [
+   "https://www.dw.com/es/un-dron-ruso-se-estrella-frente-a-la-embajada-de-alemania-en-kiev-en-un-nuevo-ataque-contra-las-delegaciones-diplomáticas-europeas/a-80121373?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-menos-seis-muertos-doce-heridos-ataque-rusia-contra-autobus-noreste-ucrania-20261202121454.html",
+   "https://www.elmundo.es/internacional/2026/12/02/6b103e55e85eceb5278b45b3.html",
+   "https://www.elmundo.es/internacional/2026/12/02/6b0fe9e7e4d4d846418b45a3.html",
+   "https://www.20minutos.es/internacional/un-nuevo-ataque-ruso-con-drones-contra-kiev-deja-ocho-muertos-causa-danos-embajada-alemania_7068831_0.html",
+   "https://www.20minutos.es/internacional/rusia-sufre-una-nueva-crisis-combustible-largas-colas-las-gasolineras-pais-tras-los-ataques-ucranianos-sus-refinerias_7068788_0.html",
+   "https://www.20minutos.es/internacional/matanza-putin-una-estacion-autobuses-jarkov-menos-seis-muertos-diez-heridos-un-ataque-con-misiles-crucero_7068653_0.html"
+  ],
+  "foto": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962265882190.jpg",
+  "huella": "6969333373e9a617",
+  "figuras": []
  }
 ]
