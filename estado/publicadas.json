@@ -2,22 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-26T23:14:15+00:00",
-  "tema": "Trump pide a Putin que detenga toda agresión militar contra Europa para facilitar el fin de la guerra en Ucrania",
-  "titulo": "Donald Trump pide a Vladímir Putin que retire toda agresión militar contra Europa",
-  "urls": [
-   "https://www.dw.com/es/trump-pide-a-putin-que-retire-toda-agresión-militar-contra-europa/a-80068205?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.elmundo.es/internacional/2026/11/26/6b086103e85ece9f088b4589.html",
-   "https://www.20minutos.es/internacional/trump-rutte-piden-rusia-evitar-acciones-que-amplien-guerra-ucrania-destacan-importancia-una-resolucion-pacifica_7066279_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/trump-cambia-de-postura-frente-a-putin-y-le-pide-que-detenga-toda-agresion-militar-contra-europa-para-facilitar-el-fin-de-la-guerra-en-ucrania-3604609"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/06/25/netherlands-nato-summit.jpeg",
-  "huella": "0c1133d7e9494d89",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-27T12:08:44+00:00",
   "tema": "Bloqueo y desavenencias en la Unión Europea para acordar el presupuesto plurianual 2028-2034",
   "titulo": "Cumbre de la Unión Europea concluye sin acuerdo sobre el presupuesto tras fuertes discrepancias entre sus líderes",
@@ -886,6 +870,21 @@
   ],
   "foto": "https://www.clarin.com/img/2026/12/03/yVim3JVX3_2000x1500__1.jpg",
   "huella": "dbd75bcda362b317",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-03T23:56:40+00:00",
+  "tema": "Edmundo González regresa a Venezuela tras su exilio",
+  "titulo": "Edmundo González regresa a Venezuela tras más de dos años de exilio en España",
+  "urls": [
+   "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
+   "https://www.20minutos.es/internacional/edmundo-gonzalez-regresa-venezuela-con-mucha-alegria-esperanza-tras-mas-dos-anos-exilio_7069469_0.html",
+   "https://www.eltiempo.com/mundo/venezuela/edmundo-gonzalez-regresa-a-venezuela-junto-a-maria-corina-machado-su-llegada-pone-a-prueba-al-chavismo-y-el-rumbo-de-la-transicion-en-el-pais-3606607"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/04/1521170356-km6F-U40709452124dBF-1200x840@diario_abc.jpg",
+  "huella": "acad4d4f6b2bb3a5",
   "figuras": []
  }
 ]
