@@ -873,5 +873,19 @@
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261203102418_1200_v2.jpg",
   "huella": "566094125fcb9b6f",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-03T21:17:22+00:00",
+  "tema": "El fenómeno de El Niño 2026 alcanza niveles históricos de intensidad según la ONU",
+  "titulo": "La ONU advierte que el fenómeno de El Niño de 2026 es el más intenso de la historia",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c6m25jee3xgxo?at_medium=RSS&at_campaign=rss",
+   "https://www.clarin.com/mundo/nino-seguira-mayo-experta-argentina-advierte-hara-dano-haciendo_0_Ha1xis0Tdg.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/03/yVim3JVX3_2000x1500__1.jpg",
+  "huella": "dbd75bcda362b317",
+  "figuras": []
  }
 ]
