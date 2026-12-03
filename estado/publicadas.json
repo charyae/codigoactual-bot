@@ -832,5 +832,21 @@
   "foto": "https://s.france24.com/media/display/a20200fa-ee60-11f1-ae51-f3f429403790/w:1024/p:16x9/ES-20261202-073818-074011-CS.jpg",
   "huella": "71696dccdacecece",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-03T00:06:11+00:00",
+  "tema": "Imputación y detención de la esposa del expresidente paraguayo Santiago Peña por lavado de dinero y enriquecimiento ilícito vinculado al caso Ueno Bank",
+  "titulo": "La fiscalía de Paraguay imputa a la ex primera dama Leticia Ocampos y al expresidente Santiago Peña",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss",
+   "https://www.abc.es/internacional/detenida-primera-dama-paraguay-escandalo-ueno-bank-20261202105048-nt.html",
+   "https://www.20minutos.es/internacional/imputan-expresidente-paragua-santiago-pena-su-esposa-por-enriquecimiento-ilicito-caso-ueno-bank_7068890_0.html",
+   "https://www.clarin.com/mundo/escandalo-paraguay-imputaron-enriquecimiento-ilicito-lavados-activos-esposa-santiago-pena_0_c6n4O9bp7B.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b10587c5f73d1-85092157.jpeg",
+  "huella": "02d63232333633d3",
+  "figuras": []
  }
 ]
