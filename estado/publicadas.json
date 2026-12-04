@@ -2,44 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-27T13:29:39+00:00",
-  "tema": "La OTAN despliega aviones de combate tras la incursión de un dron en el espacio aéreo de Letonia",
-  "titulo": "La OTAN despliega cazas de combate tras la incursión de un dron en Letonia",
-  "urls": [
-   "https://es.euronews.com/2026/11/27/la-otan-moviliza-sus-cazas-tras-detectar-un-dron-en-el-espacio-aereo-de-letonia",
-   "https://www.europapress.es/internacional/noticia-otan-despliega-aviones-combate-incursion-dron-espacio-aereo-letonia-20261127111953.html",
-   "https://www.abc.es/internacional/otan-despliega-varios-aviones-combate-ante-incursion-20261127113724-nt.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261127111953_1200.jpg",
-  "huella": "07070f071919070f",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-11-27T15:09:52+00:00",
-  "tema": "El debate electoral en España marca la agenda política ante los comicios del 29 de noviembre",
-  "titulo": "La violencia machista y la inmigración marcan el cierre de campaña para las elecciones generales de España",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cxdd13p8nr3eo?at_medium=RSS&at_campaign=rss",
-   "https://www.dw.com/es/cierre-de-campaña-en-españa-feijóo-en-sevilla-abascal-en-valencia-y-sánchez-y-colau-eligen-madrid/a-80071186?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/video/20261127-qui%C3%A9n-gan%C3%B3-y-qui%C3%A9n-perdi%C3%B3-en-el-debate-entre-s%C3%A1nchez-feij%C3%B3o-abascal-y-colau",
-   "https://www.france24.com/es/programas/el-debate/20261127-espa%C3%B1a-ante-las-urnas-qu%C3%A9-tan-fragmentado-llega-el-tablero-pol%C3%ADtico-al-29n",
-   "https://www.france24.com/es/video/20261127-espa%C3%B1a-el-calladita-de-feij%C3%B3o-marca-el-m%C3%A1s-reciente-debate-electoral",
-   "https://www.france24.com/es/europa/20261127-el-calladita-de-feij%C3%B3o-a-colau-marca-el-%C3%BAltimo-debate-antes-de-las-elecciones-en-espa%C3%B1a",
-   "https://www.france24.com/es/europa/20261127-el-calladita-de-feij%C3%B3o-a-colau-marca-el-%C3%BAltimo-debate-antes-de-las-elecciones-en-espa%C3%B1a",
-   "https://www.rfi.fr/es/europa/20261127-espa%C3%B1a-la-corrupci%C3%B3n-la-econom%C3%ADa-y-el-malestar-social-claves-en-la-decisi%C3%B3n-del-votante-seg%C3%BAn-experto",
-   "https://www.rfi.fr/es/europa/20261127-elecciones-en-espa%C3%B1a-el-bloque-de-izquierda-gana-el-debate-en-el-que-feij%C3%B3o-tuvo-un-desliz-machista",
-   "https://www.clarin.com/mundo/elecciones-espana-2026-vivo-48-horas-comicios-junta-electoral-tomo-decision-podria-clave_0_1We5Ydeey8.html",
-   "https://www.clarin.com/mundo/guia-elecciones-espana-candidatos-dicen-encuestas-elige-nuevo-presidente_0_QeepdFljxq.html"
-  ],
-  "foto": "https://s.france24.com/media/display/50fc6582-e970-11f1-b4bd-77d069279b82/w:1024/p:16x9/2026-11-24T225654Z-1079459035-RC2AUOA4MA2P-RTRMADP-3-SPAIN-ELECTION.jpg",
-  "huella": "cccccc8c8ccccc0c",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-27T16:14:41+00:00",
   "tema": "Zelenski compara la amistad entre Trump y Putin con la que alguien podría tener con Hitler",
   "titulo": "Volodímir Zelenski compara la cercanía entre Donald Trump y Vladímir Putin con tratar con Adolf Hitler",
@@ -891,6 +853,23 @@
   ],
   "foto": "https://images.euronews.com/articles/stories/10/02/02/03/1200x675_cmsv2_a00cb28b-cbc1-5c58-9003-3347aba96550-10020203.jpg",
   "huella": "90889a922226362f",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-04T16:14:33+00:00",
+  "tema": "Francia y el Reino Unido desmienten una supuesta filtración difundida por Rusia sobre un plan para escalar la guerra en Ucrania",
+  "titulo": "Moscú convoca a diplomáticos de Francia y Reino Unido por una supuesta conversación filtrada",
+  "urls": [
+   "https://www.dw.com/es/falsa-filtración-pone-a-rusia-contra-ue-en-negociación-sobre-ucrania/a-80141276?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/europa/20261204-rusia-convoca-a-embajadores-de-francia-y-reino-unido-por-una-filtraci%C3%B3n-tachada-de-falsificaci%C3%B3n-por-par%C3%ADs",
+   "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html",
+   "https://www.elmundo.es/internacional/2026/12/04/6b12886ffc6c83b0028b457e.html",
+   "https://www.abc.es/internacional/crisis-diplomatica-francia-rusia-tras-difusion-supuesta-20261204093931-nt.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/3f0cd57b9d703bddb364ec55c98031d0/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/04/17963784267105.jpg",
+  "huella": "091cdadbdecadbc9",
   "figuras": []
  }
 ]
