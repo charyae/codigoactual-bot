@@ -2,19 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-27T22:05:49+00:00",
-  "tema": "Lukashenko cuestiona abiertamente la justificación histórica de Rusia para la invasión de Ucrania",
-  "titulo": "El presidente de Bielorrusia cuestiona los argumentos históricos de Moscú sobre Ucrania",
-  "urls": [
-   "https://es.euronews.com/2026/11/27/lukashenko-cuestiona-los-argumentos-de-moscu-sobre-ucrania-entonces-habria-que-dar-rusia-a"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/01/17/51/1200x675_cmsv2_76268fc1-2310-5f2b-8e4a-aa5367c75751-10011751.jpg",
-  "huella": "bf373769e9cdcde4",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-27T23:07:40+00:00",
   "tema": "Putin presenta un nuevo submarino nuclear para reforzar la tríada atómica rusa",
   "titulo": "Rusia incorpora el submarino nuclear Perm y planea sumar cinco sumergibles más para 2030",
@@ -861,6 +848,21 @@
   ],
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261204144320_1200.jpg",
   "huella": "555109363636b4f4",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-04T23:04:37+00:00",
+  "tema": "El Tribunal Supremo de EE. UU. rechaza frenar la ejecución por fusilamiento de Nidal Hasan, autor de la masacre de Fort Hood",
+  "titulo": "La Corte Suprema de Estados Unidos da vía libre a la ejecución de Nidal Hasan",
+  "urls": [
+   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261203-el-ej%C3%A9rcito-de-ee-uu-fija-para-el-s%C3%A1bado-la-ejecuci%C3%B3n-de-hasan-quien-pide-suspenderla-a-la-corte-suprema",
+   "https://www.france24.com/es/video/20261204-ee-uu-tribunal-anula-aplazamiento-de-fusilamiento-de-hasan-y-fija-la-fecha-para-el-5-de-diciembre",
+   "https://www.20minutos.es/internacional/supremo-eeuu-deja-via-libre-fusilamiento-nidal-hasan-autor-matanza-2009_7070068_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/10/09/6ac873a2304649-68206512.r_d.1419-571-6711.jpeg",
+  "huella": "c8c8d8c8b2904d54",
   "figuras": []
  }
 ]
