@@ -2,22 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-27T12:08:44+00:00",
-  "tema": "Bloqueo y desavenencias en la Unión Europea para acordar el presupuesto plurianual 2028-2034",
-  "titulo": "Cumbre de la Unión Europea concluye sin acuerdo sobre el presupuesto tras fuertes discrepancias entre sus líderes",
-  "urls": [
-   "https://www.france24.com/es/europa/20261127-a-a%C3%B1os-luz-la-ue-no-logra-acercar-posiciones-sobre-el-presupuesto-hasta-2034",
-   "https://www.rfi.fr/es/europa/20261127-la-ue-no-acuerda-su-presupuesto-de-2028-2034-con-desavencencias-sobre-ucrania",
-   "https://es.euronews.com/2026/11/27/macron-y-le-pen-chocan-por-el-presupuesto-de-la-ue-tras-acusar-la-ultraderecha-a-bruselas-",
-   "https://es.euronews.com/2026/11/27/cumbre-del-presupuesto-ue-acaba-bloqueo-boicots-ante-choque-lineas-rojas-lideres"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/01/02/41/1200x675_cmsv2_07a9d9cc-401e-5f06-a56c-ec8852ac9ea0-10010241.jpg",
-  "huella": "e4c232369e272e0c",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-27T13:29:39+00:00",
   "tema": "La OTAN despliega aviones de combate tras la incursión de un dron en el espacio aéreo de Letonia",
   "titulo": "La OTAN despliega cazas de combate tras la incursión de un dron en Letonia",
@@ -885,6 +869,28 @@
   ],
   "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/04/1521170356-km6F-U40709452124dBF-1200x840@diario_abc.jpg",
   "huella": "acad4d4f6b2bb3a5",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-04T12:17:36+00:00",
+  "tema": "Mueren cinco trabajadores tras un grave incendio en el principal centro de desarrollo de armas nucleares de Rusia en Sarov",
+  "titulo": "Un incendio deja cinco fallecidos en el Centro Nuclear de Sarov en Rusia",
+  "urls": [
+   "https://www.dw.com/es/centro-nuclear-ruso-informa-de-emergencia-con-consecuencias-graves/a-80138278?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/europa/20261204-rusia-cinco-muertos-en-incendio-en-un-centro-nuclear",
+   "https://es.euronews.com/2026/12/04/incidente-mortal-en-el-centro-nuclear-ruso-de-rosatom-con-victimas-entre-el-personal",
+   "https://www.europapress.es/internacional/noticia-rusia-confirma-emergencia-centro-investigacion-nuclear-descarta-amenazas-poblacion-20261204091644.html",
+   "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
+   "https://www.elmundo.es/internacional/2026/12/04/6b128374fc6c8357328b4579.html",
+   "https://www.abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html",
+   "https://www.20minutos.es/internacional/centro-nuclear-federal-ruso-informa-una-situacion-emergencia-con-victimas-mortales-entre-los-empleados_7069631_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/04/rusia-confirmo-una-emergencia-con-consecuencias-graves-en-su-principal-centro-de-investigacion-de-armas-nucleares/",
+   "https://www.eltiempo.com/mundo/europa/cinco-empleados-murieron-en-un-grave-incendio-en-el-centro-nuclear-federal-de-sarov-el-principal-complejo-de-investigacion-de-armas-atomicas-de-rusia-3606873"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/02/02/03/1200x675_cmsv2_a00cb28b-cbc1-5c58-9003-3347aba96550-10020203.jpg",
+  "huella": "90889a922226362f",
   "figuras": []
  }
 ]
