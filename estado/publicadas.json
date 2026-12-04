@@ -2,20 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-27T20:09:52+00:00",
-  "tema": "Corea del Norte suspende temporalmente su ayuda militar a Rusia",
-  "titulo": "Corea del Norte suspende temporalmente su ayuda militar a Rusia por diferencias diplomáticas sobre Corea del Sur",
-  "urls": [
-   "https://www.rfi.fr/es/asia-pacifico/20261127-corea-del-norte-suspende-temporalmente-su-ayuda-militar-a-rusia",
-   "https://es.euronews.com/2026/11/27/corea-norte-frenaria-apoyo-militar-moscu-giro-ruso-seul"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/01/11/80/1200x675_cmsv2_f1b4f471-d54b-577b-b43d-41cb16f5ccd1-10011180.jpg",
-  "huella": "0f3f3755656daf28",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-27T21:06:55+00:00",
   "tema": "Alemania aprueba un presupuesto con gasto récord en defensa ante la amenaza rusa",
   "titulo": "Alemania aprueba un presupuesto récord para 2027 con un fuerte aumento en defensa",
@@ -856,6 +842,23 @@
   ],
   "foto": "https://e01-phantom-elmundo.uecdn.es/bcd58dbc35bce5f5ba144d29cfbd4954/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/04/17964100720873.jpg",
   "huella": "2726262765cccece",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-04T21:03:12+00:00",
+  "tema": "Duro choque entre Lula da Silva y Javier Milei en la cumbre del Mercosur por negociaciones comerciales unilaterales",
+  "titulo": "Lula da Silva y Javier Milei chocan en la cumbre del Mercosur por pactos comerciales unilaterales",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261204-mercosur-realiza-en-montevideo-una-cumbre-marcada-por-las-diferencias-entre-sus-l%C3%ADderes",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261204-mercosur-realiza-en-montevideo-una-cumbre-marcada-por-las-diferencias-entre-sus-l%C3%ADderes",
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261204-brasil-aumenta-la-presi%C3%B3n-sobre-argentina-y-uruguay-en-medio-de-la-crisis-del-mercosur",
+   "https://es.euronews.com/2026/12/04/lula-milei-tensiones-mercosur-acuerdos-comerciales",
+   "https://www.eltiempo.com/mundo/latinoamerica/duro-choque-en-la-cumbre-del-mercosur-tras-acusaciones-entre-lula-da-silva-y-javier-milei-por-negociaciones-comerciales-con-terceros-paises-3607043"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/02/13/74/1200x675_cmsv2_e0cd6e61-6d92-5f99-b44b-b02e8a9ff2ef-10021374.jpg",
+  "huella": "e5edc9ccc4f4d8c8",
   "figuras": []
  }
 ]
