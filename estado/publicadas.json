@@ -2,21 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-27T21:06:55+00:00",
-  "tema": "Alemania aprueba un presupuesto con gasto récord en defensa ante la amenaza rusa",
-  "titulo": "Alemania aprueba un presupuesto récord para 2027 con un fuerte aumento en defensa",
-  "urls": [
-   "https://www.dw.com/es/alemania-aprueba-el-presupuesto-para-2027-tras-larga-pulseada-dando-luz-verde-a-un-mayor-gasto-y-endeudamiento/a-80077862?maca=spa-rss-sp-all-1122-rdf",
-   "https://elpais.com/internacional/2026-11-27/alemania-aprueba-el-mayor-presupuesto-de-su-historia-tras-una-dura-batalla-de-merz-con-los-socialdemocratas.html",
-   "https://www.abc.es/internacional/alemania-sube-carro-deuda-20261127185636-nt.html"
-  ],
-  "foto": "https://imagenes.elpais.com/resizer/v2/G2P5RWDAGVMV7BBR5HK4RUZJ2I.jpg?auth=3d0cf9328045c54b75575250cd9bf850c7c3413d371c5fb7cd4e3fc5a7d98d77&width=1200",
-  "huella": "4b4949ade5e5e9ed",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-27T22:05:49+00:00",
   "tema": "Lukashenko cuestiona abiertamente la justificación histórica de Rusia para la invasión de Ucrania",
   "titulo": "El presidente de Bielorrusia cuestiona los argumentos históricos de Moscú sobre Ucrania",
@@ -859,6 +844,23 @@
   ],
   "foto": "https://images.euronews.com/articles/stories/10/02/13/74/1200x675_cmsv2_e0cd6e61-6d92-5f99-b44b-b02e8a9ff2ef-10021374.jpg",
   "huella": "e5edc9ccc4f4d8c8",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-04T22:00:36+00:00",
+  "tema": "Netanyahu propone una comisión estatal sobre los fallos del 7 de octubre para formar un gobierno de unidad en Israel, pero la oposición rechaza la propuesta",
+  "titulo": "Netanyahu propone un Gobierno de unidad en Israel y acepta investigar los ataques del 7-O",
+  "urls": [
+   "https://www.france24.com/es/video/20261204-%C3%BAltimo-intento-de-netanyahu-acepta-investigar-el-7-de-octubre-a-cambio-de-unidad-con-eisenkot",
+   "https://www.france24.com/es/medio-oriente/20261204-eisenkot-se-re%C3%BAne-con-herzog-concluir%C3%A1-a-tiempo-las-negociaciones-para-formar-gobierno-en-israel",
+   "https://www.europapress.es/internacional/noticia-netanyahu-ofrece-comision-estatal-investigacion-marco-gobierno-unidad-israel-20261204144320.html",
+   "https://www.clarin.com/new-york-times-international-weekly/eisenkot-supera-obstaculo-politico-israel-intento-derrocar-netanyahu_0_9PykJ1hdHG.html",
+   "https://www.eltiempo.com/mundo/medio-oriente/el-lider-opositor-gadi-eisenkot-rechaza-el-llamado-de-unidad-de-benjamin-netanyahu-para-formar-gobierno-en-israel-3607108"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261204144320_1200.jpg",
+  "huella": "555109363636b4f4",
   "figuras": []
  }
 ]
