@@ -2,38 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-27T16:14:41+00:00",
-  "tema": "Zelenski compara la amistad entre Trump y Putin con la que alguien podría tener con Hitler",
-  "titulo": "Volodímir Zelenski compara la cercanía entre Donald Trump y Vladímir Putin con tratar con Adolf Hitler",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cqvg2vv9mzmwo?at_medium=RSS&at_campaign=rss",
-   "https://elpais.com/internacional/2026-11-27/zelenski-compara-la-amistad-entre-trump-y-putin-con-la-que-alguien-podria-tener-con-hitler.html",
-   "https://www.abc.es/internacional/zelenski-compara-trump-tildara-amigo-putin-llamarselo-20261127095646-nt.html"
-  ],
-  "foto": "https://imagenes.elpais.com/resizer/v2/RET2IH3IDVJR7IZRKSE3B3SCX4.jpg?auth=e6fa282afab073428051ce28307e87566d6ecf804469b0889329e7bb91fec8e7&width=1200",
-  "huella": "4555335345d2c0e3",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-11-27T18:02:25+00:00",
-  "tema": "Una megatormenta azota Estados Unidos en Día de Acción de Gracias provocando cortes de luz a casi un millón de personas y graves alteraciones en los vuelos",
-  "titulo": "Un poderoso temporal en Estados Unidos provoca apagones masivos y caos aéreo durante Acción de Gracias",
-  "urls": [
-   "https://www.france24.com/es/video/20261127-inundaciones-lluvias-y-apagones-golpean-estados-unidos-en-pleno-d%C3%ADa-de-acci%C3%B3n-de-gracias",
-   "https://www.europapress.es/internacional/noticia-temporal-azota-eeuu-deja-millon-personas-luz-medio-celebraciones-accion-gracias-20261127124555.html",
-   "https://www.infobae.com/estados-unidos/2026/11/27/mas-de-900000-hogares-se-quedaron-sin-electricidad-en-eeuu-durante-accion-de-gracias-por-una-tormenta/",
-   "https://www.clarin.com/mundo/accion-gracias-luz-vuelos-alterados-cientos-miles-personas-sufren-eeuu-embates-super-tormenta-feriado-esperado-ano_0_z5uwWdOTlh.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/emergencia-por-tormentas-en-estados-unidos-ultimas-noticias-reportes-de-las-autoridades-y-actualizaciones-de-la-situacion-3604769"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261127124555_1200.jpg",
-  "huella": "1f1777360e476735",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-27T19:09:43+00:00",
   "tema": "Costa Rica niega la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos",
   "titulo": "Costa Rica deniega el ingreso a la relatora de la ONU Francesca Albanese alegando seguridad nacional",
@@ -870,6 +838,26 @@
   ],
   "foto": "https://e01-phantom-elmundo.uecdn.es/3f0cd57b9d703bddb364ec55c98031d0/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/04/17963784267105.jpg",
   "huella": "091cdadbdecadbc9",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-04T18:11:32+00:00",
+  "tema": "Una avioneta sobrevuela La Habana y lanza miles de panfletos exigiendo libertad y el fin del régimen cubano",
+  "titulo": "Gobierno de Cuba denuncia incursión aérea en La Habana tras lanzamiento de panfletos desde una avioneta",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261204-cuba-denuncia-una-violaci%C3%B3n-de-su-espacio-a%C3%A9reo-tras-el-sobrevuelo-de-una-avioneta-sobre-la-habana",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261204-cuba-denuncia-una-violaci%C3%B3n-de-su-espacio-a%C3%A9reo-tras-el-sobrevuelo-de-una-avioneta-sobre-la-habana",
+   "https://www.elmundo.es/internacional/2026/12/04/6b12e9bce4d4d863268b4570.html",
+   "https://www.abc.es/internacional/avioneta-sobrevuela-capitolio-habana-lanza-octavillas-regimen-20261204162752-nt.html",
+   "https://www.infobae.com/cuba/2026/12/04/asi-entro-la-avioneta-que-sobrevolo-la-habana-y-lanzo-panfletos-por-la-libertad-de-cuba/",
+   "https://www.infobae.com/cuba/2026/12/04/la-reaccion-del-dictador-miguel-diaz-canel-tras-la-lluvia-de-panfletos-que-pidieron-libertad-en-cuba/",
+   "https://www.eltiempo.com/mundo/latinoamerica/esto-dice-uno-de-los-panfletos-que-lanzaron-aviones-desde-el-aire-en-cuba-cuba-pertenece-al-pueblo-el-gobierno-debe-rendir-cuentas-ante-su-pueblo-3606992",
+   "https://www.eltiempo.com/mundo/latinoamerica/reportan-sobrevuelo-de-aviones-en-inmediaciones-de-la-habana-en-cuba-presidente-miguel-diaz-canel-aseguro-que-es-violacion-del-espacio-aereo-3606982"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/04/45264510-k0ID--1200x630@diario_abc.jpg",
+  "huella": "9393d3f3d25217b3",
   "figuras": []
  }
 ]
