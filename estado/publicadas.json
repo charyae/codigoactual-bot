@@ -2,23 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-27T19:09:43+00:00",
-  "tema": "Costa Rica niega la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos",
-  "titulo": "Costa Rica deniega el ingreso a la relatora de la ONU Francesca Albanese alegando seguridad nacional",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261127-onu-insta-a-costa-rica-a-reconsiderar-la-denegaci%C3%B3n-de-entrada-a-la-relatora-para-los-palestinos",
-   "https://elpais.com/america/2026-11-27/costa-rica-niega-el-ingreso-a-francesca-albanese-relatora-de-la-onu-para-territorios-palestinos.html",
-   "https://www.infobae.com/costa-rica/2026/11/27/el-gobierno-respondera-francesca-albanese-recibe-doctorado-de-la-ucr-a-traves-de-videoconferencia-desde-el-aeropuerto-y-arremete-contra-costa-rica-por-impedir-su-ingreso/",
-   "https://www.eltiempo.com/mundo/latinoamerica/costa-rica-niega-el-ingreso-a-francesca-albanese-relatora-de-la-onu-que-acusa-a-israel-de-genocidio-3604837"
-  ],
-  "foto": "https://imagenes.elpais.com/resizer/v2/SC4QVC5SP5A2BL3BDETIXZ5Z4M.jpg?auth=e31909804073f9b878a74de16db19cf3890a1be1ec2a84402ef22438526c70b3&width=1200",
-  "huella": "0b0b0a0b0b0a0a1b",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-27T20:09:52+00:00",
   "tema": "Corea del Norte suspende temporalmente su ayuda militar a Rusia",
   "titulo": "Corea del Norte suspende temporalmente su ayuda militar a Rusia por diferencias diplomáticas sobre Corea del Sur",
@@ -858,6 +841,21 @@
   ],
   "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/04/45264510-k0ID--1200x630@diario_abc.jpg",
   "huella": "9393d3f3d25217b3",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-04T19:21:48+00:00",
+  "tema": "John Bolton, exasesor de Seguridad Nacional de EE. UU., es condenado a seis meses de cárcel por manejo de información clasificada",
+  "titulo": "Condenan a John Bolton, exasesor de seguridad de EE. UU., a seis meses de cárcel por manejo de secretos",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-condenado-seis-meses-carcel-exasesor-seguridad-nacional-eeuu-john-bolton-20261204200538.html",
+   "https://www.elmundo.es/internacional/2026/12/04/6b130b3efc6c83927d8b458d.html",
+   "https://www.abc.es/internacional/condenado-seis-meses-carcel-john-bolton-exasesor-20261204194157-nt.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/bcd58dbc35bce5f5ba144d29cfbd4954/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/04/17964100720873.jpg",
+  "huella": "2726262765cccece",
   "figuras": []
  }
 ]
