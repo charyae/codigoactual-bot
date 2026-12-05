@@ -2,22 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-28T13:09:36+00:00",
-  "tema": "Un ataque israelí en Gaza mata a dos empleados de Médicos Sin Fronteras, a quienes el Ejército acusa de pertenecer a Hamás",
-  "titulo": "Israel mató a dos empleados de Médicos Sin Fronteras en Gaza acusándolos de pertenecer a Hamás",
-  "urls": [
-   "https://www.dw.com/es/israel-afirma-que-mató-a-dos-terroristas-que-trabajaban-para-médicos-sin-fronteras-en-gaza/a-80083372?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.rfi.fr/es/oriente-medio/20261128-gaza-un-ataque-mata-a-dos-empleados-de-msf-calificados-por-israel-como-terroristas-de-ham%C3%A1s",
-   "https://www.elmundo.es/internacional/2026/11/28/6b0aa1fce85ece86398b4574.html",
-   "https://www.abc.es/internacional/ataque-israeli-mata-dos-empleados-medicos-fronteras-20261128122736-nt.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/85f9f3b192eb235aa6ee8b10cd3a633d/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/28/17958588765376.jpg",
-  "huella": "7cfa495c4e4eca02",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-28T14:19:00+00:00",
   "tema": "El Tribunal del Mar rechaza el pedido de Argentina para frenar las perforaciones petroleras británicas en las islas Malvinas",
   "titulo": "El Tribunal del Mar rechaza el pedido de Argentina para frenar proyecto petrolero en las Malvinas",
@@ -849,6 +833,27 @@
   ],
   "foto": "https://e01-phantom-elmundo.uecdn.es/258096cfdaf295886193c9fb63c977c0/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964632695007.jpg",
   "huella": "2231c3e67c9ca7c1",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T13:16:11+00:00",
+  "tema": "Donald Trump nombra al embajador ante la ONU, Mike Waltz, como nuevo secretario de Prensa de la Casa Blanca",
+  "titulo": "Donald Trump nombra al embajador ante la ONU Mike Waltz como nuevo portavoz de la Casa Blanca",
+  "urls": [
+   "https://www.dw.com/es/mike-waltz-es-nombrado-nuevo-portavoz-de-la-casa-blanca/a-80147791?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/video/20261205-qui%C3%A9n-es-mike-waltz-el-nuevo-portavoz-de-la-casa-blanca",
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261205-donald-trump-nombra-nuevo-portavoz-de-la-casa-blanca",
+   "https://www.europapress.es/internacional/noticia-trump-nombra-embajador-onu-mike-waltz-secretario-prensa-casa-blanca-20261205070931.html",
+   "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
+   "https://www.elmundo.es/internacional/2026/12/05/6b13b8c2fdddffe05e8b457a.html",
+   "https://www.abc.es/internacional/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205080109-nt.html",
+   "https://www.20minutos.es/internacional/trump-nombra-embajador-ante-onu-mike-waltz-secretario-prensa-casa-blanca_7070093_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-nombra-a-mike-waltz-como-nuevo-portavoz-de-la-casa-blanca-asumira-el-cargo-el-1-de-enero-de-3607228"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261205070931_1200.jpg",
+  "huella": "d7dcca98c8d8b8f8",
   "figuras": []
  }
 ]
