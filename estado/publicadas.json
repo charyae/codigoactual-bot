@@ -2,21 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-28T21:00:29+00:00",
-  "tema": "Netanyahu propone a Eisenkot un gobierno de unidad con primer ministro rotatorio",
-  "titulo": "Benjamin Netanyahu propone a Gadi Eisenkot ser el primero en una rotación de gobierno en Israel",
-  "urls": [
-   "https://www.france24.com/es/medio-oriente/20261128-netanyahu-le-propone-a-eisenkot-que-sea-el-primero-en-gobernar-en-una-rotaci%C3%B3n-del-cargo-de-primer-ministro",
-   "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html",
-   "https://www.elmundo.es/internacional/2026/11/28/6b0b040ee9cf4a2d348b456d.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/fa8cdc073b53996a77bc6dc4ee99ace6/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/28/17958840730088.jpg",
-  "huella": "5353495a5a7a7c3c",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-28T21:57:51+00:00",
   "tema": "El Superniño o meganiño azota con inundaciones gigantescas a Perú y Ecuador",
   "titulo": "Las inundaciones del fenómeno 'Superniño' azotan con fuerza a Perú y Ecuador dejando miles de afectados",
@@ -863,6 +848,21 @@
   ],
   "foto": "https://www.infobae.com/resizer/v2/V5YUPZR2YNCV7PPM2RFK7VATPY.jpg?auth=20606f056280c2ca3ed90105925c1d47b599c3744c8876260e8640235bf7ab53&smart=true&width=1200&height=630&quality=85",
   "huella": "b2939b93d3a32d8d",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T21:58:30+00:00",
+  "tema": "Irán reporta explosiones e incendios en cinco petroleros en el estrecho de Ormuz",
+  "titulo": "Reportan explosiones e incendios en varios buques petroleros en el estrecho de Ormuz",
+  "urls": [
+   "https://www.dw.com/es/tres-petroleros-son-atacados-en-el-estrecho-de-ormuz/a-80150199?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/medio-oriente/20261205-en-directo-un-piloto-estadounidense-es-rescatado-tras-estrellarse-un-avi%C3%B3n-de-combate-en-ormuz",
+   "https://www.europapress.es/internacional/noticia-iran-informa-explosiones-cinco-petroleros-ormuz-20261205213642.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261205213642_1200.jpg",
+  "huella": "3f3f7f7ecade7fff",
   "figuras": []
  }
 ]
