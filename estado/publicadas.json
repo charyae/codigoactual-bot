@@ -2,22 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-28T17:57:53+00:00",
-  "tema": "Explosión accidental junto a una escuela en Afganistán deja varios muertos y heridos",
-  "titulo": "Al menos diez muertos y 110 heridos por una explosión accidental junto a una escuela en Afganistán",
-  "urls": [
-   "https://www.dw.com/es/siete-muertos-y-casi-un-centenar-de-heridos-en-una-explosión-accidental-junto-a-una-escuela-en-afganistán/a-80084073?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-menos-siete-muertos-mas-90-heridos-explosion-registrada-cerca-escuela-afganistan-20261128112750.html",
-   "https://elpais.com/internacional/2026-11-28/varios-estudiantes-muertos-y-casi-un-centenar-de-heridos-tras-una-explosion-accidental-cerca-de-un-instituto-en-afganistan.html",
-   "https://www.elmundo.es/internacional/2026/11/28/6b0aa8ebe9cf4ab7248b45b9.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128112750_1200.jpg",
-  "huella": "37b416cc8989392d",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-28T19:04:10+00:00",
   "tema": "Ataques y enfrentamientos en Tirana contra edificios del gobierno de Albania",
   "titulo": "Policía de Albania dispersa con gas lacrimógeno protestas antigubernamentales en Tirana",
@@ -866,6 +850,22 @@
   ],
   "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/05/6b14094bce4f59-78217338.jpeg",
   "huella": "a4d692a2868a2a26",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T19:03:36+00:00",
+  "tema": "El CEO de Nvidia comparece ante el Congreso de EE. UU. por el presunto desvío de chips a China",
+  "titulo": "El CEO de Nvidia enfrentará una tercera citación en el Congreso de EE. UU. por sospechas de espionaje",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/programas/una-semana-en-el-mundo/20261205-nvidia-es-realmente-un-peligro-para-ee-uu",
+   "https://www.20minutos.es/internacional/jesen-huang-nvidia-dijo-no-se-recuerdo-veces-comparecencia-ante-congreso-eeuu_7070171_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/ceo-de-nvidia-jensen-huang-es-citado-por-tercera-vez-ante-el-congreso-de-estados-unidos-por-el-escandalo-del-desvio-de-chips-a-china-3607252"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b118e18eb8e58-56972574.jpeg",
+  "huella": "8d2a2aebe9cdc9cd",
   "figuras": []
  }
 ]
