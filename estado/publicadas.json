@@ -2,24 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-28T15:56:41+00:00",
-  "tema": "Rechazo de Costa Rica a la entrada de la relatora de la ONU Francesca Albanese y su posterior viaje a México",
-  "titulo": "Costa Rica niega la entrada a Francesca Albanese, relatora de la ONU, alegando supuestos vínculos terroristas",
-  "urls": [
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261128-costa-rica-niega-la-entrada-a-la-relatora-de-la-onu-francesca-albanese",
-   "https://www.rfi.fr/es/programas/noticias-de-am%C3%A9rica/20261128-costa-rica-ya-no-es-una-democracia-estima-el-exfiscal-dall-anese-tras-el-rechazo-a-francesca-albanese",
-   "https://es.euronews.com/2026/11/28/francesca-albanese-onu-retenida-costa-rica-viaja-mexico",
-   "https://www.europapress.es/internacional/noticia-albanese-abandona-costa-rica-promete-regresar-cuando-pais-vuelva-ser-libre-20261128145437.html",
-   "https://www.elmundo.es/internacional/2026/11/28/6b0ade7a21efa05d7d8b45a9.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/francesca-albanese-relatora-de-la-onu-que-acusa-a-israel-de-genocidio-llega-a-mexico-luego-de-que-costa-rica-le-rechazo-el-ingreso-al-pais-3605143"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/01/22/91/1200x675_cmsv2_51ba9197-ef81-5c6a-86d6-29472af67fe7-10012291.jpg",
-  "huella": "494d4b9595161693",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-28T17:01:11+00:00",
   "tema": "Elecciones locales en Taiwán marcadas por la presión de China",
   "titulo": "El opositor Kuomintang conserva la alcaldía de Taipéi tras disputadas elecciones locales en Taiwán",
@@ -872,6 +854,20 @@
   ],
   "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/05/6b142cb41c4741-70673992.jpeg",
   "huella": "262627b933664191",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T17:01:02+00:00",
+  "tema": "Grupos chavistas agreden la caravana de María Corina Machado durante una peregrinación religiosa en Venezuela",
+  "titulo": "Atacan la caravana de María Corina Machado durante un recorrido religioso en Venezuela",
+  "urls": [
+   "https://www.abc.es/internacional/grupos-chavistas-agreden-caravana-machado-peregrinacion-20261205173447-nt.html",
+   "https://www.eltiempo.com/mundo/venezuela/caravana-de-maria-corina-machado-es-agredida-por-grupos-chavistas-durante-la-peregrinacion-por-la-virgen-de-coromoto-en-venezuela-3607259"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/05/corina-ki5C--1200x630@diario_abc.jpg",
+  "huella": "3ed6ceaca58c2e72",
   "figuras": []
  }
 ]
