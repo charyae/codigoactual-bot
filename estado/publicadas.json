@@ -2,20 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-28T19:04:10+00:00",
-  "tema": "Ataques y enfrentamientos en Tirana contra edificios del gobierno de Albania",
-  "titulo": "Policía de Albania dispersa con gas lacrimógeno protestas antigubernamentales en Tirana",
-  "urls": [
-   "https://www.dw.com/es/manifestantes-atacan-edificios-del-gobierno-en-nuevas-protestas-en-albania/a-80087223?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.elmundo.es/internacional/2026/11/28/6b0ae1a9fc6c832e7e8b458b.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/f80df7f1d56ebcbba21877ffe7d4642d/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/28/17958755021772.jpg",
-  "huella": "b8326d6d514e4e4c",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-28T20:03:01+00:00",
   "tema": "Un terremoto de magnitud cercana a 5 sacude el sur de California y causa alarma en la zona de Los Ángeles",
   "titulo": "Un sismo de magnitud 5 sacude la costa del sur de California y causa afectaciones en Los Ángeles",
@@ -866,6 +852,20 @@
   ],
   "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b118e18eb8e58-56972574.jpeg",
   "huella": "8d2a2aebe9cdc9cd",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T20:05:19+00:00",
+  "tema": "Luigi Mangione pide al juez limitar a 25 años su condena por el homicidio del CEO de UnitedHealthcare",
+  "titulo": "Luigi Mangione pide limitar su condena a 25 años y asegura que no es un héroe",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-mangione-pide-limitar-25-anos-carcel-condena-asesinato-consejero-delegado-unitedhealtcare-20261205181049.html",
+   "https://www.20minutos.es/internacional/luigi-mangione-pide-juez-juzga-matar-ceo-no-imponga-mas-25-anos-no-soy-heroe_7070241_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261205181049_1200.jpg",
+  "huella": "e56d6dcedce6c607",
   "figuras": []
  }
 ]
