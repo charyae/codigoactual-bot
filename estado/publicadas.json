@@ -2,20 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-28T21:57:51+00:00",
-  "tema": "El Superniño o meganiño azota con inundaciones gigantescas a Perú y Ecuador",
-  "titulo": "Las inundaciones del fenómeno 'Superniño' azotan con fuerza a Perú y Ecuador dejando miles de afectados",
-  "urls": [
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261128-per%C3%BA-y-ecuador-azotados-por-inundaciones-gigantescas-atribuidas-a-el-ni%C3%B1o",
-   "https://www.elmundo.es/internacional/2026/11/28/6b0ae51621efa08e3e8b458b.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/acddb383cc4679376abe9599dc35ab47/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/28/17958769264357.jpg",
-  "huella": "b24f8c990c15d1f8",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-28T22:56:54+00:00",
   "tema": "Un ciberataque a gran escala contra el Ministerio de Trabajo y Pensiones del Reino Unido deja fuera de servicio los sistemas de pensiones y ayudas sociales",
   "titulo": "El Gobierno británico confirma un ataque informático contra su sistema de pensiones y ayudas sociales",
@@ -863,6 +849,21 @@
   ],
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261205213642_1200.jpg",
   "huella": "3f3f7f7ecade7fff",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T22:55:26+00:00",
+  "tema": "Giorgia Meloni reúne en Roma a Marine Le Pen y Santiago Abascal para articular una alianza de la derecha europea",
+  "titulo": "Giorgia Meloni convoca a Le Pen y Abascal en Roma para proyectar su influencia en Europa",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-05/el-avance-de-vox-en-espana-apuntala-la-normalizacion-de-le-pen-y-la-ultraderecha-europea.html",
+   "https://www.elmundo.es/internacional/2026/12/05/6b145e1bfc6c839f1e8b45bd.html",
+   "https://www.abc.es/internacional/meloni-empieza-precampana-2027-roma-tendiendo-puentes-20261205212901-nt.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/0c302a7889fcf690254f17a723e432f6/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964977363789.jpg",
+  "huella": "6c6c9974169f1c9d",
   "figuras": []
  }
 ]
