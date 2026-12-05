@@ -2,36 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-27T23:07:40+00:00",
-  "tema": "Putin presenta un nuevo submarino nuclear para reforzar la tríada atómica rusa",
-  "titulo": "Rusia incorpora el submarino nuclear Perm y planea sumar cinco sumergibles más para 2030",
-  "urls": [
-   "https://www.dw.com/es/putin-presenta-un-nuevo-submarino-nuclear/a-80082825?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.20minutos.es/internacional/putin-refuerza-triada-nuclear-rusa-con-incorporacion-un-nuevo-submarino-atomico_7066915_0.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/27/6b09ce34074b29-74807695.jpeg",
-  "huella": "6f23236365c08083",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-11-28T11:58:23+00:00",
-  "tema": "Ocho militares mueren al estrellarse un helicóptero de las Fuerzas Armadas de Perú en una zona cocalera",
-  "titulo": "Ocho militares murieron tras el impacto de un helicóptero militar en Perú durante una misión nocturna",
-  "urls": [
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261128-per%C3%BA-ocho-militares-muertos-y-uno-herido-al-caer-un-helic%C3%B3ptero-en-una-zona-cocalera",
-   "https://www.europapress.es/internacional/noticia-menos-ocho-militares-mueren-resulta-herido-estrellarse-helicoptero-fuerzas-aereas-peru-20261128072727.html",
-   "https://www.elmundo.es/internacional/2026/11/28/6b0ab11121efa0f46a8b4573.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/grave-accidente-de-un-helicoptero-militar-en-la-zona-cocalera-de-peru-las-autoridades-buscan-a-sus-tripulantes-e-investigan-causas-del-siniestro-3604945"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128072727_1200.jpg",
-  "huella": "1c71323187bcf8f2",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-28T13:09:36+00:00",
   "tema": "Un ataque israelí en Gaza mata a dos empleados de Médicos Sin Fronteras, a quienes el Ejército acusa de pertenecer a Hamás",
   "titulo": "Israel mató a dos empleados de Médicos Sin Fronteras en Gaza acusándolos de pertenecer a Hamás",
@@ -863,6 +833,22 @@
   ],
   "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/10/09/6ac873a2304649-68206512.r_d.1419-571-6711.jpeg",
   "huella": "c8c8d8c8b2904d54",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T12:00:37+00:00",
+  "tema": "Crece el misterio y la tensión tras la caída de un caza F-16 de EE. UU. en el estrecho de Ormuz",
+  "titulo": "Un caza F-16 de EE. UU. cae en el estrecho de Ormuz entre versiones encontradas",
+  "urls": [
+   "https://www.dw.com/es/irán-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.dw.com/es/eeuu-rescata-a-piloto-de-avión-estrellado-cerca-del-estrecho-de-ormuz/a-80147500?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html",
+   "https://www.20minutos.es/internacional/un-avion-militar-estadounidense-se-estrella-estrecho-ormuz-su-piloto-es-rescatado_7070096_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/258096cfdaf295886193c9fb63c977c0/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964632695007.jpg",
+  "huella": "2231c3e67c9ca7c1",
   "figuras": []
  }
 ]
