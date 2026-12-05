@@ -857,5 +857,21 @@
   "foto": "https://e01-phantom-elmundo.uecdn.es/f129e3afba11e6c5686685f3c0b2e6d7/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964590375983.jpg",
   "huella": "3c3c3a1b44666e57",
   "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T15:58:35+00:00",
+  "tema": "Nuevos ataques masivos con misiles y drones rusos dejan muertos y heridos en Kiev y otras regiones de Ucrania",
+  "titulo": "Una nueva ola de bombardeos rusos deja muertos en Kiev mientras Ucrania pide más misiles antiaéreos",
+  "urls": [
+   "https://www.dw.com/es/ucrania-sufre-nuevo-ataque-nocturno-sobre-kiev-y-otras-regiones/a-80148945?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-ue-acusa-rusia-aterrorizar-poblacion-ucraniana-continuos-ataques-objetivos-civiles-20261205111301.html",
+   "https://www.20minutos.es/internacional/menos-dos-muertos-17-heridos-una-nueva-oleada-ataques-rusos-con-drones-misiles-contra-kiev_7070210_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/05/las-tropas-de-putin-lanzaron-un-nuevo-ataque-masivo-contra-la-poblacion-ucraniana-al-menos-cuatro-muertos-y-17-heridos/"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/05/6b142cb41c4741-70673992.jpeg",
+  "huella": "262627b933664191",
+  "figuras": []
  }
 ]
