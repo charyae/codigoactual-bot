@@ -2,20 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-28T14:19:00+00:00",
-  "tema": "El Tribunal del Mar rechaza el pedido de Argentina para frenar las perforaciones petroleras británicas en las islas Malvinas",
-  "titulo": "El Tribunal del Mar rechaza el pedido de Argentina para frenar proyecto petrolero en las Malvinas",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
-   "https://www.elmundo.es/internacional/2026/11/28/6b0ac4c021efa09a3f8b45a2.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/580f251b57ff97e2c4d06b14d1d72925/f/webp/assets/multimedia/imagenes/2026/11/28/17958680834837.jpg",
-  "huella": "70148b5a07a4410b",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-28T15:56:41+00:00",
   "tema": "Rechazo de Costa Rica a la entrada de la relatora de la ONU Francesca Albanese y su posterior viaje a México",
   "titulo": "Costa Rica niega la entrada a Francesca Albanese, relatora de la ONU, alegando supuestos vínculos terroristas",
@@ -854,6 +840,22 @@
   ],
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261205070931_1200.jpg",
   "huella": "d7dcca98c8d8b8f8",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T14:57:01+00:00",
+  "tema": "Ataque separatista a una mina en Pakistán deja cinco muertos y decenas de rehenes",
+  "titulo": "Un ataque insurgente contra una mina en Pakistán deja al menos cinco muertos y decenas de rehenes",
+  "urls": [
+   "https://www.dw.com/es/al-menos-5-muertos-y-14-heridos-en-ataque-a-mina-en-pakistán/a-80148170?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.elmundo.es/internacional/2026/12/05/6b13ca43e4d4d85b168b4573.html",
+   "https://www.infobae.com/america/mundo/2026/12/05/un-grupo-de-insurgentes-ataco-una-mina-de-oro-y-cobre-en-pakistan-tomaron-30-rehenes-y-piden-mediacion-de-la-onu/",
+   "https://www.eltiempo.com/mundo/medio-oriente/ataque-armado-contra-una-mina-en-pakistan-deja-al-menos-cinco-muertos-y-24-rehenes-hay-trabajadores-extranjeros-entre-los-secuestrados-3607229"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/f129e3afba11e6c5686685f3c0b2e6d7/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964590375983.jpg",
+  "huella": "3c3c3a1b44666e57",
   "figuras": []
  }
 ]
