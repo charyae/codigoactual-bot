@@ -2,22 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-28T20:03:01+00:00",
-  "tema": "Un terremoto de magnitud cercana a 5 sacude el sur de California y causa alarma en la zona de Los Ángeles",
-  "titulo": "Un sismo de magnitud 5 sacude la costa del sur de California y causa afectaciones en Los Ángeles",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-terremoto-magnitud-sacude-angeles-20261128192751.html",
-   "https://www.20minutos.es/internacional/terremoto-los-angeles-tierra-empieza-temblar-obliga-un-piloto-levantar-avion-justo-cuando-iba-aterrizar_7067126_0.html",
-   "https://www.20minutos.es/internacional/un-potente-terremoto-sacude-costa-sur-california-cerca-los-angeles_7067113_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/temblor-en-los-angeles-un-sismo-de-magnitud-4-7-movio-la-costa-del-sur-de-california-3605189"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128192751_1200.jpg",
-  "huella": "062c8c8c1c667fd7",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-28T21:00:29+00:00",
   "tema": "Netanyahu propone a Eisenkot un gobierno de unidad con primer ministro rotatorio",
   "titulo": "Benjamin Netanyahu propone a Gadi Eisenkot ser el primero en una rotación de gobierno en Israel",
@@ -866,6 +850,19 @@
   ],
   "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261205181049_1200.jpg",
   "huella": "e56d6dcedce6c607",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T20:58:26+00:00",
+  "tema": "República Dominicana suspende las exportaciones de mango hacia la Unión Europea por la plaga de la mosca de la fruta",
+  "titulo": "República Dominicana suspende la exportación de mangos a la Unión Europea por plaga de insectos",
+  "urls": [
+   "https://www.infobae.com/republica-dominicana/2026/12/05/republica-dominicana-suspende-las-exportaciones-de-mango-a-la-union-europea-hasta-febrero-de-2027/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/V5YUPZR2YNCV7PPM2RFK7VATPY.jpg?auth=20606f056280c2ca3ed90105925c1d47b599c3744c8876260e8640235bf7ab53&smart=true&width=1200&height=630&quality=85",
+  "huella": "b2939b93d3a32d8d",
   "figuras": []
  }
 ]
