@@ -2,23 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-28T17:01:11+00:00",
-  "tema": "Elecciones locales en Taiwán marcadas por la presión de China",
-  "titulo": "El opositor Kuomintang conserva la alcaldía de Taipéi tras disputadas elecciones locales en Taiwán",
-  "urls": [
-   "https://www.dw.com/es/el-kuomintang-retiene-las-alcaldías-de-taipéi-y-nuevo-taipéi-en-las-elecciones-municipales-de-taiwán/a-80085629?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.dw.com/es/taiwán-vota-en-unas-disputadas-elecciones-locales-que-podrían-adelantar-indicios-del-futuro-político-del-país/a-80084273?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/asia-pac%C3%ADfico/20261128-la-oposici%C3%B3n-conserva-sus-bastiones-mientras-el-oficialismo-logra-avances-en-las-elecciones-locales-de-taiw%C3%A1n",
-   "https://www.france24.com/es/video/20261128-taiw%C3%A1n-vota-en-elecciones-locales-marcadas-por-la-presi%C3%B3n-de-china",
-   "https://www.rfi.fr/es/asia-pacifico/20261128-taiw%C3%A1n-el-alcalde-de-taip%C3%A9i-es-reelegido-en-re%C3%B1idos-comicios-locales"
-  ],
-  "foto": "https://s.france24.com/media/display/d7ca493e-eb38-11f1-9a2e-81bc2b1dcd65/w:1024/p:16x9/2026-11-28T132253Z-944004735-RC20XOA9EGBB-RTRMADP-3-TAIWAN-ELECTION.jpg",
-  "huella": "397dd2d22f3733b3",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-28T17:57:53+00:00",
   "tema": "Explosión accidental junto a una escuela en Afganistán deja varios muertos y heridos",
   "titulo": "Al menos diez muertos y 110 heridos por una explosión accidental junto a una escuela en Afganistán",
@@ -868,6 +851,21 @@
   ],
   "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/05/corina-ki5C--1200x630@diario_abc.jpg",
   "huella": "3ed6ceaca58c2e72",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-05T17:56:55+00:00",
+  "tema": "Al menos 26 personas mueren tras incendiarse y explotar un camión dentro de un túnel en China",
+  "titulo": "Al menos 26 personas murieron tras el incendio de un camión en un túnel en China",
+  "urls": [
+   "https://es.euronews.com/2026/12/05/china-investiga-el-incendio-en-un-tunel-que-ha-dejado-26-muertos",
+   "https://www.20minutos.es/internacional/mueren-26-personas-tras-incendiarse-un-camion-dentro-un-tunel-china_7070179_0.html",
+   "https://www.clarin.com/mundo/autos-atrapados-decenas-muertos-incendio-explosion-camion-tunel-china_0_Z8d4xuscuq.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/05/6b14094bce4f59-78217338.jpeg",
+  "huella": "a4d692a2868a2a26",
   "figuras": []
  }
 ]
