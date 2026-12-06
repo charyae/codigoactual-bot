@@ -853,5 +853,23 @@
   "foto": "https://e01-phantom-elmundo.uecdn.es/a79001dc6f15276c0eee7adf703748fd/f/webp/assets/multimedia/imagenes/2026/12/06/17965499642894.jpg",
   "huella": "e92e2d2432313132",
   "figuras": []
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T16:59:01+00:00",
+  "tema": "Ataque con dron de rebeldes hutíes impacta rascacielos en Riad",
+  "titulo": "Un dron atribuido a los hutíes impacta contra un rascacielos en Riad",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261206-en-directo-ham%C3%A1s-confirma-la-muerte-de-su-jefe-militar-en-un-ataque-israel%C3%AD-en-gaza",
+   "https://www.elmundo.es/internacional/2026/12/06/6b158509fc6c83d82d8b457d.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/f2edf4b723ec3bacbbdbd4102cfa835a/f/webp/assets/multimedia/imagenes/2026/12/06/17965726573422.jpg",
+  "huella": "003215131706071f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
