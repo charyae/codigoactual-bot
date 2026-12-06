@@ -2,22 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-29T14:19:58+00:00",
-  "tema": "Ataque masivo de Ucrania a Rusia con un millar de drones que alcanza una planta química",
-  "titulo": "Ucrania lanza más de mil drones contra territorio ruso y alcanza una planta química",
-  "urls": [
-   "https://www.dw.com/es/ucrania-ataca-masivamente-a-rusia-con-un-millar-de-drones-y-alcanza-una-planta-química/a-80090261?maca=spa-rss-sp-all-1122-rdf",
-   "https://es.euronews.com/2026/11/29/rusia-afirma-haber-derribado-mas-de-1000-drones-ucranianos-este-domingo-cientos-de-ellos-d",
-   "https://www.europapress.es/internacional/noticia-rusia-derriba-mas-1000-drones-ucranianos-sola-noche-20261129093456.html",
-   "https://www.elmundo.es/internacional/2026/11/29/6b0bd757fdddff2d1d8b4575.html"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/01/28/21/1200x675_cmsv2_c450a5bc-903a-5b9e-8711-0dedda56b1d8-10012821.jpg",
-  "huella": "a3b3a7e32061660d",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-29T15:59:00+00:00",
   "tema": "La epidemia de ébola en la República Democrática del Congo supera los 6.000 muertos y 12.000 contagios",
   "titulo": "El brote de ébola causa más de 6.000 muertos en la República Democrática del Congo",
@@ -865,6 +849,23 @@
   ],
   "foto": "https://e01-phantom-elmundo.uecdn.es/109846ad944d46a1c05b0c256f781c24/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965601161248.jpg",
   "huella": "4b8a8696e3e1069e",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T15:58:31+00:00",
+  "tema": "Gadi Eisenkot avanza en la formación de un nuevo Gobierno en Israel para desplazar a Netanyahu",
+  "titulo": "El líder opositor Gadi Eisenkot agota las últimas horas para definir si logra formar Gobierno en Israel",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261206-israel-eisenkot-tiene-hasta-medianoche-del-domingo-para-formar-gobierno-a-14-esca%C3%B1os-de-la-mayor%C3%ADa-absoluta",
+   "https://www.france24.com/es/video/20261206-carrera-contrarreloj-en-israel-para-que-eisenkot-forme-gobierno-y-releve-a-netanyahu",
+   "https://www.france24.com/es/video/20261206-gadi-eisenkot-prev%C3%A9-anunciar-este-domingo-un-nuevo-gobierno-en-israel-que-destronar%C3%ADa-a-netanyahu",
+   "https://www.elmundo.es/internacional/2026/12/06/6b152cece9cf4a2d7a8b4573.html",
+   "https://www.infobae.com/america/mundo/2026/12/06/expectativa-en-israel-eisenkot-anuncia-hoy-si-puede-formar-gobierno-y-desplazar-a-netanyahu/"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/a79001dc6f15276c0eee7adf703748fd/f/webp/assets/multimedia/imagenes/2026/12/06/17965499642894.jpg",
+  "huella": "e92e2d2432313132",
   "figuras": []
  }
 ]
