@@ -2,20 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-28T22:56:54+00:00",
-  "tema": "Un ciberataque a gran escala contra el Ministerio de Trabajo y Pensiones del Reino Unido deja fuera de servicio los sistemas de pensiones y ayudas sociales",
-  "titulo": "El Gobierno británico confirma un ataque informático contra su sistema de pensiones y ayudas sociales",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-gobierno-britanico-confirma-ataque-informatico-contra-ministerio-trabajo-pensiones-20261128181214.html",
-   "https://www.20minutos.es/internacional/un-incidente-cibernetico-deja-fuera-servicio-los-sistemas-pensiones-prestaciones-sociales-reino-unido_7067042_0.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261128181214_1200.jpg",
-  "huella": "d474c40696d7d6c7",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-29T12:00:31+00:00",
   "tema": "España acude a las urnas en unas elecciones generales clave para definir el futuro del Gobierno",
   "titulo": "Más de 38 millones de españoles votan en elecciones generales que definirán el futuro del Gobierno",
@@ -864,6 +850,26 @@
   ],
   "foto": "https://e01-phantom-elmundo.uecdn.es/0c302a7889fcf690254f17a723e432f6/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964977363789.jpg",
   "huella": "6c6c9974169f1c9d",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T12:00:52+00:00",
+  "tema": "Israel confirma que abatió al jefe del brazo militar de Hamás durante un bombardeo en Gaza",
+  "titulo": "Israel anuncia la muerte de Nafez Sabih, jefe del brazo armado de Hamás, en Gaza",
+  "urls": [
+   "https://www.dw.com/es/israel-mata-a-líder-del-brazo-armado-de-hamás-en-el-norte-de-gaza/a-80152204?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/oriente-medio/20261206-israel-anuncia-haber-asesinado-al-jefe-militar-de-ham%C3%A1s-en-gaza",
+   "https://es.euronews.com/2026/12/06/israel-confirma-la-muerte-del-jefe-militar-de-hamas-en-gaza",
+   "https://www.europapress.es/internacional/noticia-ejercito-israeli-anuncia-muerte-jefe-brazo-militar-hamas-franja-gaza-20261206094055.html",
+   "https://www.elmundo.es/internacional/2026/12/06/6b150339fdddffb03a8b456d.html",
+   "https://www.20minutos.es/internacional/ejercito-israeli-anuncia-muerte-jefe-brazo-militar-hamas-franja-gaza_7070294_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/06/el-ejercito-de-israel-lanzo-una-ofensiva-contra-jefe-militar-de-hamas-en-gaza/",
+   "https://www.eltiempo.com/mundo/medio-oriente/israel-mata-al-jefe-del-brazo-armado-de-hamas-en-un-ataque-en-gaza-que-tambien-dejo-cinco-muertos-entre-ellos-dos-ninos-3607374"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/02/24/14/1200x675_cmsv2_08b63ea5-5773-5fd7-ab8e-df743714a3ef-10022414.jpg",
+  "huella": "0f0f2b3e1927cf5f",
   "figuras": []
  }
 ]
