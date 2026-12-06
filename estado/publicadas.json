@@ -2,24 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-29T20:59:01+00:00",
-  "tema": "Resultados de las elecciones generales en España con el PP y Vox a la cabeza",
-  "titulo": "Elecciones generales en España: el PP lidera el recuento y buscaría la mayoría con Vox",
-  "urls": [
-   "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
-   "https://www.dw.com/es/elecciones-en-españa-el-pp-lidera-un-recuento-de-votos-de-infarto-que-permanece-muy-ajustado/live-80089302?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.rfi.fr/es/europa/20261129-espa%C3%B1a-llegan-los-resultados-de-las-elecciones-generales-del-29n-el-pp-favorito",
-   "https://www.rfi.fr/es/europa/20261129-espa%C3%B1a-seg%C3%BAn-el-sondeo-de-rtve-el-pp-ganar%C3%ADa-las-elecciones-y-podr%C3%ADa-gobernar-con-el-apoyo-de-vox",
-   "https://www.rfi.fr/es/europa/20261129-espa%C3%B1a-el-miedo-de-los-migrantes-ante-la-perspectiva-de-la-extrema-derecha-en-el-gobierno"
-  ],
-  "foto": "https://s.rfi.fr/media/display/b78410ce-e4c6-11f1-a2aa-1bac47ab2f5d/w:1024/p:16x9/AP26323746593101.jpg",
-  "huella": "d9dececccccccecc",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-29T22:01:23+00:00",
   "tema": "Israel aprueba la entrada de la Fuerza de Estabilización en Gaza para desarmar a Hamás",
   "titulo": "Israel aprueba el ingreso de la Fuerza Internacional de Estabilización a Gaza para desarmar a Hamás",
@@ -923,5 +905,40 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T21:56:07+00:00",
+  "tema": "Devastadores tornados golpean el sur de Estados Unidos causando graves destrozos",
+  "titulo": "Poderosos tornados arrasan Texas y Arkansas y dejan viviendas destrozadas",
+  "urls": [
+   "https://es.euronews.com/video/2026/12/06/tornados-arrasan-texas-y-arkansas-y-dejan-viviendas-destruidas",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/emergencia-en-estados-unidos-por-tornados-en-el-sur-del-pais-viviendas-y-negocios-afectados-y-miles-de-personas-sin-electricidad-3607435"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/02/28/64/1200x675_cmsv2_c9dc0c75-51cd-521c-bcc1-d49085f83458-10022864.jpg",
+  "huella": "5f591b1300000b07",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-06T21:57:42+00:00",
+  "tema": "Devastadores tornados golpean el sur de Estados Unidos causando graves destrozos",
+  "titulo": "Tornados en Texas y Arkansas destruyen viviendas y dejan a miles sin electricidad",
+  "urls": [
+   "https://es.euronews.com/video/2026/12/06/tornados-arrasan-texas-y-arkansas-y-dejan-viviendas-destruidas",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/emergencia-en-estados-unidos-por-tornados-en-el-sur-del-pais-viviendas-y-negocios-afectados-y-miles-de-personas-sin-electricidad-3607435"
+  ],
+  "figuras": [],
+  "video": "https://x.com/ben_williams_wx/status/2129578937650970746",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
