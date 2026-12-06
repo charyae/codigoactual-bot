@@ -2,23 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-29T17:58:53+00:00",
-  "tema": "Histórica y masiva participación en las elecciones generales en España",
-  "titulo": "España registra récord histórico de participación en unas elecciones generales muy polarizadas",
-  "urls": [
-   "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-   "https://www.dw.com/es/elecciones-en-españa-la-participación-a-las-18h-dos-horas-antes-del-cierre-sigue-como-la-más-alta-registrada/live-80089302?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/video/20261129-informe-desde-madrid-as%C3%AD-avanza-la-decisiva-jornada-electoral-en-espa%C3%B1a",
-   "https://www.rfi.fr/es/europa/20261129-espa%C3%B1a-r%C3%A9cord-hist%C3%B3rico-de-participaci%C3%B3n-en-unas-elecciones-muy-polarizadas",
-   "https://www.eltiempo.com/mundo/europa/elecciones-en-espana-en-vivo-hoy-la-participacion-llega-a-un-record-de-45-7-a-cuatro-horas-del-cierre-de-las-urnas-3605326"
-  ],
-  "foto": "https://s.rfi.fr/media/display/6e9247bc-ec0c-11f1-9ba2-77d069279b82/w:1024/p:16x9/AP26333478360608.jpg",
-  "huella": "4bb62744d45454d5",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-29T19:05:29+00:00",
   "tema": "La Fiscalía del Ejército de Israel pide por primera vez la pena de muerte para un palestino acusado de matar a un colono",
   "titulo": "La Fiscalía Militar de Israel pide por primera vez la pena de muerte para un palestino",
@@ -897,5 +880,43 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T18:56:10+00:00",
+  "tema": "Supremo de Brasil valida ley que beneficiaría a Bolsonaro",
+  "titulo": "Supremo de Brasil avanza hacia ley que reduciría pena a Jair Bolsonaro",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261206-el-supremo-de-brasil-avanza-hacia-la-validaci%C3%B3n-de-una-ley-que-beneficiar%C3%ADa-a-bolsonaro",
+   "https://www.clarin.com/mundo/corte-suprema-brasil-alcanzo-mayoria-avalar-ley-puede-reducir-condena-jair-bolsonaro_0_a58gHPnAR6.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/10/26/si2ygzJSl_2000x1500__1.jpg",
+  "huella": "1e3e2f8dad293d87",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-06T18:57:25+00:00",
+  "tema": "Ataque con dron de hutíes impacta rascacielos en Riad",
+  "titulo": "Un dron de los hutíes impacta la emblemática Torre Al Faisaliá en Riad sin dejar heridos",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261206-en-directo-ham%C3%A1s-confirma-la-muerte-de-su-jefe-militar-en-un-ataque-israel%C3%AD-en-gaza",
+   "https://www.europapress.es/internacional/noticia-proyectil-huties-impacta-torre-faisalia-riad-20261206184059.html",
+   "https://www.elmundo.es/internacional/2026/12/06/6b158509fc6c83d82d8b457d.html",
+   "https://www.20minutos.es/internacional/los-huties-atacan-con-un-dron-torre-faisalia-riad_7070391_0.html",
+   "https://www.eltiempo.com/mundo/medio-oriente/emblematico-rascacielos-en-riad-arabia-saudita-es-impactado-por-un-proyectil-durante-ataque-de-rebeldes-huties-en-yemen-3607422"
+  ],
+  "figuras": [],
+  "video": "https://x.com/daviddelapaz/status/2129632376708104665",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
