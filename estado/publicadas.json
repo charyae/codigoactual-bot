@@ -2,23 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-29T19:05:29+00:00",
-  "tema": "La Fiscalía del Ejército de Israel pide por primera vez la pena de muerte para un palestino acusado de matar a un colono",
-  "titulo": "La Fiscalía Militar de Israel pide por primera vez la pena de muerte para un palestino",
-  "urls": [
-   "https://www.dw.com/es/fiscalía-israelí-pedirá-por-primera-vez-la-pena-de-muerte-para-un-palestino/a-80092034?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-autoridades-israelies-presentan-primera-peticion-pena-muerte-ahorcamiento-contra-palestino-20261129181047.html",
-   "https://www.elmundo.es/internacional/2026/11/29/6b0c484821efa036388b456f.html",
-   "https://www.infobae.com/america/mundo/2026/11/29/la-fiscalia-del-ejercito-israeli-pidio-la-pena-de-muerte-para-el-terrorista-palestino-que-perpetro-un-atentado-en-la-vispera-de-yom-kipur/",
-   "https://www.clarin.com/mundo/primera-vez-israel-pide-aplicar-pena-muerte-palestino_0_EAKJRLgN1R.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261129181047_1200.jpg",
-  "huella": "676f01314c131f7f",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-29T20:07:08+00:00",
   "tema": "Suizos avalan en referéndum flexibilizar las exportaciones de armas y rechazan subir el IVA para pensiones",
   "titulo": "Suiza aprueba en un referéndum flexibilizar las exportaciones de armas a 36 países socios",
@@ -918,5 +901,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T20:02:17+00:00",
+  "tema": "La empresa que halló el ARA San Juan buscará el avión desaparecido del vuelo MH370",
+  "titulo": "Reanudan la búsqueda del vuelo MH370 de Malaysia Airlines en el océano Índico tras doce años",
+  "urls": [
+   "https://www.clarin.com/mundo/empresa-hallo-ara-san-juan-intentara-develar-mayores-misterios-aviacion-desaparicion-vuelo-mh370_0_Lx03Tc4Izt.html",
+   "https://www.eltiempo.com/mundo/asia/como-sera-la-nueva-busqueda-del-avion-mh370-de-malaysia-airlines-lo-que-se-sabe-del-operativo-para-resolver-el-misterio-tras-12-anos-3607431",
+   "https://www.eltiempo.com/mundo/asia/comienza-nueva-busqueda-de-vuelo-mh370-de-malaysia-airlines-desaparecido-hace-12-anos-con-239-personas-a-bordo-cuando-viajaba-de-kuala-lumpur-y-pekin-3607397"
+  ],
+  "foto": "https://www.clarin.com/img/2018/07/28/SkSpdSnNQ_1256x620__1.jpg",
+  "huella": "2939190804060602",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
