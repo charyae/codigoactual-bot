@@ -1,23 +1,29 @@
 #!/usr/bin/env python3
-"""Bot de Código Actual TV.
+"""Bot de Código Actual TV (noticias internacionales).
 
 Cada ronda:
-  1. Lee medios internacionales en español (RSS) y escoge con Gemini la noticia más fuerte
-     que aparezca en al menos 2 medios y que no se haya publicado ya.
-  2. Lee los artículos y busca una foto limpia (sin logos ni marcas de agua de otros
-     medios, sin texto encima, sin menores ni contenido gráfico).
+  1. Lee medios internacionales en español (RSS) y escoge con Gemini las noticias que más van a dar de qué
+     hablar (olfato viral, tendencias de Google y lo que de verdad le funcionó a la página), que salgan en
+     al menos 2 medios y que no se hayan publicado ya.
+  2. Lee los artículos y busca una foto limpia (sin logos ni marcas de agua de otros medios, sin texto
+     encima, sin menores ni contenido gráfico).
   3. Redacta el título y el pie con reglas legales y éticas de periodismo.
-  4. Arma la imagen con la plantilla negra y naranja de Código Actual TV.
-  5. La manda a Telegram con su texto y la publica en la página de Facebook y en Instagram
-     (avisa en Telegram con los enlaces, o el motivo si algo falla).
+  4. Arma la imagen con la plantilla negra y naranja. Además, casi cada ronda sale un REEL: con video real
+     de la noticia si lo encuentra (YouTube, TikTok, X, Instagram, Facebook), y si no, con las fotos de la
+     noticia, voz y subtítulos. Al final del reel, la tarjeta «SÍGUENOS».
+  5. Publica en Facebook, Instagram (feed si es muy fuerte, historia si no) y TikTok, le da like como página
+     y manda a Telegram el aviso con los enlaces (con APROBAR=true, en vez de publicar, manda botones).
 
 Variables de entorno:
   GEMINI_API_KEY    (obligatoria)
   TELEGRAM_TOKEN    (obligatoria)
   TELEGRAM_CHAT_ID  (opcional; si falta, la toma del último mensaje que le mandaste al bot)
-  GEMINI_MODEL      (opcional; modelo de Gemini a usar primero)
   META_PAGE_TOKEN   (opcional; token de la página de Facebook de Código Actual TV)
   META_PAGE_ID / META_IG_ID (opcionales; si faltan, se sacan del token)
+  META_STATS_TOKEN  (opcional; token con permiso de likes y estadísticas)
+  ZERNIO_API_KEY    (opcional; para publicar en TikTok)
+  YT_COOKIES / IG_COOKIES (opcionales; sesión de una cuenta secundaria para bajar videos)
+  REELS=no, IG_IMAGENES=feed|no, REEL_VIRAL_MIN, REELS_MAX_DIA, APROBAR=true (opcionales)
 """
 import argparse
 import base64
@@ -27,19 +33,26 @@ import io
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 import time
 import traceback
 import unicodedata
 from argparse import Namespace
 from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import quote_plus
 
 import feedparser
 import requests
 import trafilatura
 from PIL import Image
 
+import ca_clip
+import ca_reel
+import ca_olfato
 import ca_render
+import ca_video
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 ESTADO = os.path.join(AQUI, "estado")
@@ -87,6 +100,33 @@ MARCA = "Código Actual TV"
 ETIQUETA = "#CodigoActualTV"
 CATEGORIAS = ["INTERNACIONALES", "EE. UU.", "EUROPA", "MEDIO ORIENTE", "LATINOAMÉRICA", "ASIA",
               "ÁFRICA", "FE Y RELIGIÓN", "CIENCIA Y TECNOLOGÍA"]
+# Reels (Remotion): solo con las noticias más fuertes, repartidos en el día. REELS=no los apaga.
+REELS = os.getenv("REELS", "").strip().lower() not in ("no", "0", "false", "apagado")
+# Taller de reels (otro repositorio que arma el video): Código Actual no lo usa, los reels se arman aquí
+TALLER_TOKEN = os.getenv("TALLER_TOKEN", "").strip()
+TALLER_REPO = os.getenv("TALLER_REPO", "").strip()
+# Hasta 12 reels al día (uno casi cada ronda), en Facebook, Instagram y TikTok
+REELS_MAX_DIA = int(os.getenv("REELS_MAX_DIA", "") or 12)
+REEL_HORAS_ENTRE = float(os.getenv("REEL_HORAS_ENTRE", "") or 0.75)
+REEL_FUERZA = int(os.getenv("REEL_FUERZA", "") or 8)  # una noticia urgente así de fuerte no espera su turno
+REEL_MUESTRA = os.getenv("REEL_MUESTRA", "").strip().lower() == "true"
+REEL_EN_RONDA = [0]
+# Imágenes en Instagram: encendidas. IG_IMAGENES=no las apaga.
+IG_IMAGENES = os.getenv("IG_IMAGENES", "").strip().lower() not in ("no", "0", "false", "apagado")
+# Las imágenes van a Instagram como HISTORIAS (la cuenta se ve activa sin llenar el feed de publicaciones
+# flojas). IG_IMAGENES=feed las vuelve a poner todas en el feed; IG_IMAGENES=no las apaga.
+IG_IMAGENES_FEED = os.getenv("IG_IMAGENES", "").strip().lower() == "feed"
+# Las imágenes que más dan de qué hablar (esta nota o más) van al FEED de Instagram, no a historias
+IG_FEED_VIRAL_MIN = int(os.getenv("IG_FEED_VIRAL_MIN", "") or 7)
+# Solo sale reel si la noticia da de qué hablar (esta nota o más, de 1 a 10).
+REEL_VIRAL_MIN = int(os.getenv("REEL_VIRAL_MIN", "") or 6)
+# Fotos distintas que hacen falta para el reel de fotos (se pueden repetir; una por lo menos del protagonista)
+REEL_FOTOS_MIN = int(os.getenv("REEL_FOTOS_MIN", "") or 3)
+# Noticias que el reel prueba como máximo en cada ronda (cada intento gasta cupo de Gemini)
+REEL_INTENTOS = int(os.getenv("REEL_INTENTOS", "") or 8)
+# Temas, según lo que les funcionó y les fracasó a los reels de la cuenta
+TEMAS_BUENOS = {"seguridad", "conflicto", "desastre", "indignacion", "famosos", "curiosidad"}
+TEMAS_MALOS = {"acto_oficial"}
 
 
 def log(*a):
@@ -95,6 +135,7 @@ def log(*a):
 
 # Por qué se descartó cada noticia en la ronda (se manda en el aviso de Telegram si no sale ninguna)
 MOTIVOS = {}
+FALLIDOS = []  # medios que no respondieron en la ronda
 
 
 def contar(motivo):
@@ -127,6 +168,11 @@ def cargar_historial():
 
 
 def guardar_historial(datos):
+    # el historial es público: las personas de la cuota se guardan como códigos (c1, c2…), no con su nombre
+    linea = cargar_linea()
+    for h in datos:
+        if h.get("figuras"):
+            h["figuras"] = [codigo_figura(linea, f) or f for f in h["figuras"]]
     os.makedirs(ESTADO, exist_ok=True)
     with open(HISTORIAL, "w", encoding="utf-8") as f:
         json.dump(datos, f, ensure_ascii=False, indent=1)
@@ -163,7 +209,7 @@ def _modelos(rapido):
     return ([preferido] if preferido else []) + [m for m in lista if m != preferido]
 
 
-def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False):
+def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False, media=None):
     """Llama a Gemini y devuelve el JSON de la respuesta.
 
     rapido=True usa primero los modelos Lite (para tareas simples como revisar fotos).
@@ -175,6 +221,8 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False)
     if imagen_jpg:
         partes.append({"inlineData": {"mimeType": "image/jpeg",
                                       "data": base64.b64encode(imagen_jpg).decode()}})
+    for tipo, datos in ([media] if isinstance(media, tuple) else (media or [])):  # videos para el reel
+        partes.append({"inlineData": {"mimeType": tipo, "data": base64.b64encode(datos).decode()}})
     cuerpo = {
         "contents": [{"role": "user", "parts": partes}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": temperatura},
@@ -248,6 +296,99 @@ def _fecha(e):
     return dt.datetime(*t[:6], tzinfo=dt.timezone.utc)
 
 
+_NO_ARTICULO = {"tag", "tags", "etiqueta", "etiquetas", "categoria", "category", "seccion", "secciones",
+                "autor", "autores", "author", "page", "pagina", "video", "videos", "fotos", "galeria",
+                "galerias", "buscar", "search", "taxonomy", "institucion", "localidad", "podcast", "envivo"}
+
+
+def _fecha_en_url(url):
+    """Fecha escrita en la dirección de la noticia (…/20261126/… o …/2026/11/26/…), si la tiene."""
+    m = re.search(r"/(20\d{2})(\d{2})(\d{2})/", url) or re.search(r"/(20\d{2})/(\d{1,2})/(\d{1,2})/", url)
+    if not m:
+        return None
+    try:
+        return dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    except ValueError:
+        return None
+
+
+_MESES = {m: i for i, m in enumerate(["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+                                       "septiembre", "octubre", "noviembre", "diciembre"], 1)}
+_MESES["setiembre"] = 9
+_FECHA_TEXTO = re.compile(r"(?<!\d)(\d{1,2})\s+de\s+(" + "|".join(_MESES) + r")\s+(?:de\s+|del\s+)?(20\d{2})", re.I)
+
+
+def _fecha_cerca(a):
+    """Fecha escrita junto al enlace en la página (por ejemplo «24 de Junio 2026 | 10:03»)."""
+    nodo = a
+    for _ in range(4):
+        nodo = nodo.getparent()
+        if nodo is None:
+            return None
+        halladas = _FECHA_TEXTO.findall(nodo.text_content())
+        if len(set(halladas)) == 1:
+            d, mes, anio = halladas[0]
+            try:
+                return dt.date(int(anio), _MESES[mes.lower()], int(d))
+            except ValueError:
+                return None
+        if len(halladas) > 1:  # ya abarca varias noticias
+            return None
+    return None
+
+
+def _parece_noticia(ruta):
+    partes = [x for x in ruta.lower().split("/") if x]
+    if not partes or any(x in _NO_ARTICULO for x in partes):
+        return False
+    slug = re.sub(r"\.(html?|php|aspx?)$", "", partes[-1])
+    separadores = len(re.findall(r"[-_]", slug))
+    if re.search(r"\d{5,}", slug) and separadores >= 2:  # …/proponen-ley-vecinos_931549.html
+        return True
+    return separadores >= 4 and len(slug) >= 25            # …/noticias/presidente-abinader-inaugura-…
+
+
+def extraer_de_portada(contenido, url_pagina, maximo=None):
+    """Saca los titulares de una portada o página de noticias (para medios sin RSS)."""
+    from urllib.parse import urljoin, urlparse
+    if isinstance(contenido, bytes):
+        try:
+            contenido = contenido.decode("utf-8")
+        except UnicodeDecodeError:
+            contenido = contenido.decode("cp1252", errors="replace")
+    contenido = re.sub(r"^\s*<\?xml[^>]*\?>", "", contenido)
+    try:
+        from lxml import html as lxml_html
+        doc = lxml_html.fromstring(contenido)
+    except Exception:  # noqa: BLE001
+        return []
+    dominio = urlparse(url_pagina).netloc.lower().removeprefix("www.")
+    hoy = ahora_rd().date()
+    textos, orden = {}, []
+    for a in doc.iter("a"):
+        href = (a.get("href") or "").strip()
+        if not href or href.startswith(("#", "javascript:", "mailto:", "tel:", "whatsapp:")):
+            continue
+        url = urljoin(url_pagina, href).split("#")[0]
+        p = urlparse(url)
+        host = p.netloc.lower().removeprefix("www.")
+        if p.scheme not in ("http", "https") or not (host == dominio or host.endswith("." + dominio)):
+            continue
+        if not _parece_noticia(p.path):
+            continue
+        fecha = _fecha_en_url(url) or _fecha_cerca(a)
+        if fecha and (hoy - fecha).days > 1:  # de anteayer para atrás, no sirve
+            continue
+        texto = " ".join(a.text_content().split()) or " ".join((a.get("title") or "").split())
+        if url not in textos:
+            textos[url] = ""
+            orden.append(url)
+        if 25 <= len(texto) <= 250 and len(texto.split()) >= 5 and len(texto) > len(textos[url]):
+            textos[url] = texto
+    entradas = [{"title": textos[u], "link": u, "summary": ""} for u in orden if textos[u]]
+    return entradas[:maximo or POR_MEDIO]
+
+
 def _bajar(url):
     """Descarga una página o feed; devuelve los bytes o la excepción (para leer todos a la vez)."""
     try:
@@ -260,24 +401,32 @@ def _bajar(url):
 
 def leer_medios(urls_publicadas):
     ahora = dt.datetime.now(dt.timezone.utc)
-    urls = list(dict.fromkeys([u for _, us in FUENTES for u in us] + [GOOGLE_NEWS]))
+    urls = list(dict.fromkeys([u.removeprefix("html:") for _, us in FUENTES for u in us] + [GOOGLE_NEWS]))
     with ThreadPoolExecutor(max_workers=16) as ex:
         bajados = dict(zip(urls, ex.map(_bajar, urls)))
-    items = []
+    items, vistos = [], set()
+    FALLIDOS.clear()
     for medio, opciones in FUENTES:
-        entradas, fallo = None, ""
+        entradas, fallo, de_donde = None, "", ""
         for url in opciones:
-            contenido = bajados[url]
+            real = url.removeprefix("html:")
+            contenido = bajados[real]
             if isinstance(contenido, Exception):
                 fallo = str(contenido)[:120]
                 continue
-            ent = feedparser.parse(contenido).entries
+            if url.startswith("html:"):
+                ent = extraer_de_portada(contenido, real)
+                de_donde = " (de la página, sin RSS)"
+            else:
+                ent = feedparser.parse(contenido).entries
             if ent:
                 entradas = ent[:POR_MEDIO]
                 break
             fallo = "la dirección no trae titulares"
+        etiqueta = medio if medio != "Presidencia" else f"Presidencia {opciones[0].split('gob.do', 1)[-1]}"
         if not entradas:
-            log(f"  {medio}: no se pudo leer ({fallo})")
+            log(f"  {etiqueta}: no se pudo leer ({fallo})")
+            FALLIDOS.append(etiqueta)
             continue
         fechas = [_fecha(e) for e in entradas]
         # Algunos medios ponen la misma hora a todo; en ese caso la hora no sirve.
@@ -286,10 +435,11 @@ def leer_medios(urls_publicadas):
         for e, f in zip(entradas, fechas):
             link = e.get("link", "")
             titulo = limpiar_html(e.get("title", ""))
-            if not link or not titulo or link in urls_publicadas:
+            if not link or not titulo or link in urls_publicadas or link in vistos:
                 continue
             if horas_utiles and f and ahora - f > dt.timedelta(hours=HORAS_VENTANA):
                 continue
+            vistos.add(link)
             items.append({
                 "medio": medio, "titulo": titulo, "link": link,
                 "fecha": f if horas_utiles else None,
@@ -298,7 +448,7 @@ def leer_medios(urls_publicadas):
                 "directo": True,
             })
             n += 1
-        log(f"  {medio}: {n} titulares")
+        log(f"  {etiqueta}: {n} titulares{de_donde}")
     # Google Noticias (solo para confirmar)
     try:
         contenido = bajados[GOOGLE_NEWS]
@@ -328,14 +478,27 @@ LINEA_FILE = os.path.join(AQUI, "linea_editorial.json")
 
 
 def cargar_linea():
+    """La línea editorial está en el secreto LINEA_EDITORIAL (el repositorio es público: no se guarda en
+    ningún archivo). Si no está, se busca linea_editorial.json (por si se corre en una copia privada)."""
+    crudo = os.getenv("LINEA_EDITORIAL", "").strip()
     try:
+        if crudo:
+            return json.loads(crudo)
         with open(LINEA_FILE, encoding="utf-8") as f:
             return json.load(f)
     except FileNotFoundError:
-        return {}
+        return {}  # Código Actual no tiene línea editorial
     except json.JSONDecodeError as e:
-        log(f"  línea editorial: no se pudo leer ({e}); se sigue sin ella")
+        log(f"  línea editorial: no se pudo leer ({type(e).__name__}); se sigue sin ella")
         return {}
+
+
+def codigo_figura(linea, nombre):
+    """En el historial (que es público) las personas de la cuota se guardan como c1, c2…, no con su nombre."""
+    for i, d in enumerate(linea.get("destacar_cada_semana", []), 1):
+        if d.get("nombre") == nombre:
+            return f"c{i}"
+    return None
 
 
 def inicio_semana():
@@ -348,9 +511,11 @@ def inicio_semana():
 def conteo_semana(historial, linea):
     desde = inicio_semana()
     cuenta = {d["nombre"]: 0 for d in linea.get("destacar_cada_semana", [])}
+    por_codigo = {codigo_figura(linea, n): n for n in cuenta}
     for h in historial:
         if dt.datetime.fromisoformat(h["fecha"]) >= desde:
-            for nombre in h.get("figuras", []):
+            for f in h.get("figuras", []):
+                nombre = por_codigo.get(f, f)  # el historial guarda códigos (c1, c2…)
                 if nombre in cuenta:
                     cuenta[nombre] += 1
     return cuenta
@@ -359,7 +524,7 @@ def conteo_semana(historial, linea):
 def bloque_linea(linea, cuenta):
     if not linea:
         return ""
-    texto = [f"Línea editorial de {MARCA} (obligatoria):"]
+    texto = ["Línea editorial de Código Actual TV (obligatoria):"]
     protegidos = linea.get("no_publicar_negativo_de", [])
     if protegidos:
         texto.append("- NO escojas noticias que dejen mal parados a: " + "; ".join(protegidos) + ". "
@@ -368,7 +533,7 @@ def bloque_linea(linea, cuenta):
         texto.append("- OJO: los sucesos, accidentes, crímenes, el clima, los deportes, la farándula, las noticias "
                      "internacionales, las de empresas y las noticias generales del país NO son desfavorables "
                      "solo por pasar en RD. Solo es desfavorable si la noticia critica o culpa directamente "
-                     "al Gobierno, al PRM o a esas personas.")
+                     "a alguien de esa lista.")
     if linea.get("oposicion"):
         texto.append("- " + linea["oposicion"])
     destacar = linea.get("destacar_cada_semana", [])
@@ -384,9 +549,10 @@ def bloque_linea(linea, cuenta):
 
 
 SISTEMA_EDITOR = (
-    "Eres el editor jefe de Código Actual TV, un medio digital que publica noticias internacionales "
-    "en imagen en Instagram y Facebook para público hispanohablante (Latinoamérica, EE. UU. y España). "
-    "Escoges qué noticia se publica en cada ronda horaria: las que más impactan y más se comparten."
+    "Eres el editor jefe de Código Actual TV, un medio digital de noticias internacionales para público "
+    "hispanohablante (Latinoamérica, EE. UU. y España) en Facebook, Instagram y TikTok. Tienes olfato para lo "
+    "que la gente va a comentar y compartir, y la meta es crecer en seguidores y monetizar. Escoges qué "
+    "noticias se publican en cada ronda."
 )
 
 
@@ -394,8 +560,9 @@ def seleccionar(items, historial, cantidad):
     linea = cargar_linea()
     cuenta = conteo_semana(historial, linea)
     nombres = [d["nombre"] for d in linea.get("destacar_cada_semana", [])]
-    temas = [h["tema"] for h in historial
-             if dt.datetime.fromisoformat(h["fecha"]) > dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=48)]
+    hace48 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=48)
+    temas = [h["tema"] for h in historial if h.get("reel") and dt.datetime.fromisoformat(h["fecha"]) > hace48]
+    temas_img = [h["tema"] for h in historial if not h.get("reel") and dt.datetime.fromisoformat(h["fecha"]) > hace48]
     lineas = []
     for i, it in enumerate(items):
         hora = it["fecha"].astimezone(RD).strftime("%d/%m %I:%M %p") if it["fecha"] else "?"
@@ -403,22 +570,32 @@ def seleccionar(items, historial, cantidad):
     prompt = (
         f"Hora actual (República Dominicana): {ahora_rd().strftime('%d/%m/%Y %I:%M %p')}.\n\n"
         "Titulares recientes (id | medio | hora | titular):\n" + "\n".join(lineas) + "\n\n"
-        "Temas ya publicados en las últimas 48 horas (no los repitas, ni con otro enfoque):\n"
+        "Temas que ya salieron en REEL en las últimas 48 horas (no los repitas, ni con otro enfoque):\n"
         + ("\n".join(f"- {t}" for t in temas) if temas else "(ninguno)") + "\n\n"
+        "Temas que ya salieron solo en IMAGEN en las últimas 48 horas. Inclúyelos otra vez SOLO si son de "
+        "7/10 o más de potencial viral (pueden salir en reel); si no, no los repitas:\n"
+        + ("\n".join(f"- {t}" for t in temas_img) if temas_img else "(ninguno)") + "\n\n"
         f"Escoge hasta {cantidad + 7} noticias para publicar, ordenadas de la mejor a la peor. Reglas:\n"
         "- Cada noticia tiene que aparecer en al menos 2 medios distintos (agrupa los titulares "
         "que hablan del mismo hecho y pon todos sus ids).\n"
+        "- Ordénalas por lo que más va a dar de qué hablar (ver el olfato viral de abajo), y entre "
+        "parecidas, la más reciente.\n"
         "- Solo noticias internacionales: conflictos y política mundial, EE. UU., Europa, Medio Oriente, "
         "Latinoamérica, Asia y África, fe y religión, ciencia y tecnología, y historias humanas que "
         "impactan. Nada de deportes, farándula ni noticias locales de un solo país sin interés afuera.\n"
-        "- Prioriza lo más reciente, lo de mayor impacto y lo que la gente más comenta y comparte.\n"
         "- Descarta columnas de opinión, editoriales, contenido patrocinado, horóscopos, obituarios, "
         "noticias de suicidios y noticias centradas en abuso sexual o en menores víctimas.\n"
-        "- No repitas temas ya publicados.\n\n"
+        "- No repitas temas ya publicados (salvo lo dicho arriba de los que salieron solo en imagen).\n\n"
+        + ca_olfato.instrucciones_editor()
         + bloque_linea(linea, cuenta) +
         'Responde solo con JSON: {"noticias": [{"tema": "resumen corto del hecho", '
         '"ids": [ids], "categoria": una de ' + json.dumps(CATEGORIAS, ensure_ascii=False) + ', '
-        '"figuras": []}]}'
+        '"efecto_linea": "favorable" o "neutral" o "desfavorable" (desfavorable SOLO si critica o culpa '
+        'directamente a alguien de la línea editorial; si no, neutral), '
+        '"figuras": [nombres de la cuota relacionados con la noticia, o lista vacía], '
+        '"viral": de 1 a 10 (qué tanto va a dar de qué hablar; 9-10 = todo el mundo lo va a '
+        'comentar; 5 = normal; 1-3 = ruedas de prensa, anuncios, actos), '
+        '"porque": "en 8 palabras o menos, por qué da de qué hablar (o por qué no)"}]}'
     )
     datos = gemini(prompt, sistema=SISTEMA_EDITOR, temperatura=0.2)
     lista = datos if isinstance(datos, list) else datos.get("noticias", []) if isinstance(datos, dict) else []
@@ -433,7 +610,7 @@ def seleccionar(items, historial, cantidad):
         if len(medios) < 2 or not directos:
             contar("no salió en 2 medios")
             continue
-        if linea and str(n.get("efecto_gobierno", "")).lower().startswith("desfavorable"):
+        if linea and str(n.get("efecto_linea", "")).lower().startswith("desfavorable"):
             log(f"  descartada por la línea editorial: {n.get('tema')}")
             contar("línea editorial")
             continue
@@ -444,16 +621,25 @@ def seleccionar(items, historial, cantidad):
             log(f"  saltada (ya se llegó al máximo de la semana de {', '.join(llenas)}): {n.get('tema')}")
             contar("cuota de la semana llena")
             continue
+        carril = "ambos"  # Código Actual: todo va a Facebook, Instagram y TikTok
+        try:
+            viral = max(1, min(10, int(n.get("viral", 5))))
+        except (TypeError, ValueError):
+            viral = 5
         elegidas.append({"tema": n.get("tema", directos[0]["titulo"]),
-                         "categoria": n.get("categoria", "INTERNACIONALES"), "grupo": grupo, "figuras": figuras})
+                         "categoria": n.get("categoria", "INTERNACIONALES"), "grupo": grupo, "figuras": figuras,
+                         "carril": carril, "viral": viral, "porque": str(n.get("porque", ""))[:80]})
 
     # Las que ayudan a llegar al mínimo de la semana van primero
     def falta(e):
         return any(cuenta.get(f, 0) < next((d.get("minimo", 2) for d in linea.get("destacar_cada_semana", [])
                                              if d["nombre"] == f), 2) for f in e["figuras"])
-    elegidas.sort(key=lambda e: 0 if falta(e) else 1)
+    elegidas.sort(key=lambda e: (0 if falta(e) else 1, -e["viral"]))
+    for e in elegidas[:10]:
+        log(f"  [{e['viral']}/10] {e['tema'][:70]} — {e['porque']}")
     if cuenta:
-        log("  cuota de la semana: " + ", ".join(f"{k} {v}" for k, v in cuenta.items()))
+        # sin nombres: los registros de las rondas son públicos
+        log("  cuota de la semana: " + ", ".join(f"{codigo_figura(linea, k)} {v}" for k, v in cuenta.items()))
     return elegidas
 
 
@@ -465,7 +651,7 @@ def leer_articulo(url):
         r.raise_for_status()
     except requests.RequestException as e:
         log(f"    no se pudo abrir {url[:80]} ({e})")
-        return {"texto": "", "imagen": None}
+        return {"texto": "", "imagen": None, "videos": []}
     pagina = r.text
     texto = trafilatura.extract(pagina, url=url, include_comments=False, include_tables=False,
                                 favor_precision=True) or ""
@@ -474,7 +660,50 @@ def leer_articulo(url):
         or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', pagina)
     if m:
         imagen = html.unescape(m.group(1))
-    return {"texto": texto[:6000], "imagen": imagen}
+    publicada = None
+    try:
+        meta = trafilatura.extract_metadata(pagina, default_url=url)
+        if meta and meta.date:
+            publicada = dt.date.fromisoformat(meta.date[:10])
+    except Exception:  # noqa: BLE001
+        pass
+    reproductor = bool(re.search(r'og:video|<video[\s>]|jwplayer|jwplatform|brightcove|player\.vimeo|'
+                                 r'dailymotion\.com/(?:embed|video)|"@type"\s*:\s*"VideoObject"', pagina, re.I))
+    return {"texto": texto[:6000], "imagen": imagen, "publicada": publicada,
+            "videos": ca_clip.videos_en_pagina(pagina, texto), "reproductor": reproductor,
+            "imagenes_cuerpo": fotos_del_cuerpo(pagina, url, imagen)}
+
+
+_NO_FOTO = re.compile(r"logo|avatar|icon|banner|publicidad|anuncio|(?<![a-z])ads?[-_/]|sprite|placeholder|gravatar|"
+                      r"emoji|pixel|button|whatsapp|facebook|twitter|instagram|share|\.svg|\.gif", re.I)
+
+
+def fotos_del_cuerpo(pagina, url, principal=None, maximo=8):
+    """Las fotos que trae el cuerpo de la noticia (galerías incluidas), para que el reel de fotos tenga
+    variedad. Se saltan logos, íconos, avatares y anuncios; el tamaño real lo revisa fotos_extra."""
+    from urllib.parse import urljoin
+    cuerpo = pagina
+    m = re.search(r"<article[\s>].*?</article>", pagina, re.S | re.I)
+    if m:
+        cuerpo = m.group(0)
+    out = []
+    for tag in re.findall(r"<img\b[^>]*>", cuerpo, re.I):
+        src = (re.search(r'(?:data-src|data-lazy-src|src)=["\']([^"\']+)', tag) or [None, None])[1]
+        srcset = re.search(r'(?:data-srcset|srcset)=["\']([^"\']+)', tag)
+        if srcset:  # la versión más grande
+            partes = [x.strip().split(" ")[0] for x in srcset.group(1).split(",") if x.strip()]
+            src = partes[-1] if partes else src
+        if not src or src.startswith("data:") or _NO_FOTO.search(src):
+            continue
+        ancho = re.search(r'width=["\']?(\d+)', tag)
+        if ancho and int(ancho.group(1)) < 400:
+            continue
+        src = urljoin(url, html.unescape(src))
+        if src != principal and src not in out:
+            out.append(src)
+        if len(out) >= maximo:
+            break
+    return out
 
 
 def descargar_imagen(url, referer):
@@ -490,8 +719,13 @@ def descargar_imagen(url, referer):
         return None
 
 
-def revisar_foto(img, titular):
-    """Pide a Gemini que revise la foto. Devuelve (apta, foco_x, foco_y, motivo)."""
+PROTAGONISTA = [True]  # si la última foto revisada muestra a la persona o el hecho principal
+
+
+def revisar_foto(img, titular, protagonista=False):
+    """Pide a Gemini que revise la foto. Devuelve (apta, foco_x, foco_y, motivo).
+    Además deja en PROTAGONISTA[0] si sale la persona o el hecho principal del titular (para que el reel
+    de fotos tenga por lo menos una del protagonista, no solo del público)."""
     vista = img.copy()
     vista.thumbnail((1024, 1024))
     buf = io.BytesIO()
@@ -508,14 +742,20 @@ def revisar_foto(img, titular):
         'o un montaje en vez de una foto?),\n'
         '"menor_identificable": true/false,\n'
         '"contenido_grafico": true/false (sangre, cadáveres o heridas),\n'
-        '"foco_x": número de 0 a 1 (posición horizontal del sujeto principal),\n'
-        '"foco_y": número de 0 a 1 (posición vertical del sujeto principal)}'
+        '"muestra_al_protagonista": true/false (¿sale la persona principal del titular, o el hecho principal? '
+        'Responde false si solo salen público, fanáticos, asistentes o personas secundarias, o si no se '
+        'puede saber quién es),\n'
+        '"foco_x": número de 0 a 1 (posición horizontal de la CARA del sujeto principal si es una persona; '
+        'si no, del sujeto),\n'
+        '"foco_y": número de 0 a 1 (posición vertical de la CARA del sujeto principal si es una persona; '
+        'si no, del sujeto)}'
     )
     d = como_objeto(gemini(prompt, imagen_jpg=buf.getvalue(), temperatura=0.0, rapido=True))
     problemas = [k for k in ("logo_o_marca_de_agua", "texto_encima", "es_arte_o_montaje",
                              "menor_identificable", "contenido_grafico") if d.get(k)]
     if not d.get("relacionada", True):
         problemas.append("no_relacionada")
+    PROTAGONISTA[0] = bool(d.get("muestra_al_protagonista", True))
 
     def num(v, defecto):
         try:
@@ -578,13 +818,50 @@ def buscar_foto(candidatas, titular, destino, usadas=None):
             log(f"    foto descartada ({medio}): {motivo}")
             continue
         recortar(img, fx, fy).save(destino, "JPEG", quality=95)
+        ULTIMA_FOTO.update(img=img, fx=fx, fy=fy, url=url, referer=referer)
         return destino, medio, url, h
     return None, None, None, None
 
 
+ULTIMA_FOTO = {}
+ULTIMA_EXTRA = []  # las fotos extra del último reel, con su dirección (para el taller)
+
+
+def fotos_extra(candidatas, titular, principal_url, huella_principal, maximo=2, protagonista=False):
+    """Más fotos limpias de la misma noticia (de otros medios) para los cortes del reel."""
+    out, vistas, revisadas = [], {principal_url}, 0
+    huellas = [huella_principal]
+    ULTIMA_EXTRA.clear()
+    for url, medio, referer in candidatas:
+        if len(out) >= maximo or revisadas >= maximo + (4 if protagonista else 1):
+            break
+        if not url or url in vistas:
+            continue
+        vistas.add(url)
+        img = descargar_imagen(url, referer)
+        if img is None or img.height < 450 or img.width < 600:
+            continue
+        h = huella(img)
+        if any(misma_foto(h, x) for x in huellas):
+            continue
+        revisadas += 1
+        try:
+            apta, fx, fy, motivo = revisar_foto(img, titular, protagonista)
+        except ErrorGemini:
+            continue
+        if not apta:
+            log(f"    foto extra descartada ({medio}): {motivo}")
+            continue
+        huellas.append(h)
+        out.append((img, fx, fy))
+        ULTIMA_EXTRA.append({"url": url, "referer": referer, "fx": fx, "fy": fy,
+                             "protagonista": PROTAGONISTA[0]})
+    return out
+
+
 # ----------------------------------------------------------------------------- redacción
 
-SISTEMA_REDACCION = """Eres el equipo de redacción de Código Actual TV, un medio digital que publica noticias internacionales en imagen en Instagram y Facebook para público hispanohablante. Escribes en español neutro, correcto, claro y directo, con el tono neutral de una agencia de noticias.
+SISTEMA_REDACCION = """Eres el equipo de redacción de Código Actual TV, un medio digital que publica noticias internacionales en imagen y en video en Instagram, Facebook y TikTok para público hispanohablante. Escribes en español neutro, correcto, claro y directo, con el tono neutral de una agencia de noticias.
 
 Redacción:
 - Escribe todo con palabras propias. No copies frases de los medios: reescribe cada idea.
@@ -614,8 +891,19 @@ alerta: true solo si es una noticia fuerte o de última hora.
 urgente: true solo si el hecho acaba de pasar (en las últimas 2 horas) y es de alto impacto.
 Hashtags: de 4 a 5 sobre el tema, sin tildes ni espacios (por ejemplo #Ucrania, #MedioOriente, #EEUU, #Vaticano). No incluyas #CodigoActualTV; ese se agrega solo.
 
+Reel (un video de 15 a 20 segundos que tiene que atrapar en el primer segundo):
+- "guion": lo que leerá el locutor. Entre 40 y 50 palabras. Las primeras 6 palabras son el dato más fuerte (sin "atención", sin "hoy te contamos", sin saludos). Frases cortas, ritmo rápido de noticiero. Sin cierre ni llamados a seguir la página.
+- En el guion escribe las cifras con números y la palabra de la unidad ("4 dólares", "30 detenidos", "15 mil viviendas", "2.5 por ciento"). Sin símbolos ($, US$, €, %, #) y sin emojis.
+- "gancho": de 2 a 5 palabras (máximo 24 letras) que se ven en pantalla en el primer segundo, como un titular de última hora ("¡ATAQUE EN KIEV!", "¡15 MIL EVACUADOS!"). Fiel a los hechos.
+- "cifra": la cifra más importante para mostrarla en grande: {"valor": "15 mil", "texto": "personas evacuadas"} (texto de 2 a 4 palabras). Si la noticia no tiene una cifra clave, null.
+- "claves": de 1 a 3 palabras sueltas del guion que se deben resaltar (nombres o palabras fuertes).
+- "fuerza": de 1 a 10, qué tan fuerte es la noticia para el público hispanohablante (10 = la noticia del día en el mundo; 8 = muy fuerte; 5 = normal).
+- "tema": uno de "seguridad" (crímenes, operativos, pandillas, cárceles), "conflicto" (guerras, ataques, choques armados), "desastre" (temblores, huracanes, inundaciones, emergencias), "indignacion" (algo que indigna a la gente: abusos, privilegios, injusticias), "famosos", "curiosidad" (algo raro o llamativo), "politica_conflicto" (pleitos, acusaciones o choques entre políticos o gobiernos), "acto_oficial" (cumbres, reuniones, firmas, anuncios sin conflicto), "tragedia" (accidentes, muertes), "religion", "ciencia", "economia" u "otro".
+- "busqueda_video": de 3 a 6 palabras para encontrar un video de este hecho en TikTok o X (nombres propios y lugar, sin fechas ni signos).
+- Las mismas reglas legales de arriba.
+
 Responde solo con JSON con esta forma:
-{"categoria": "...", "titulo": "...", "alerta": false, "urgente": false, "pie": "párrafo 1\\n\\npárrafo 2", "hashtags": ["#...", "#..."]}""".replace(
+{"categoria": "...", "titulo": "...", "alerta": false, "urgente": false, "pie": "párrafo 1\\n\\npárrafo 2", "hashtags": ["#...", "#..."], "guion": "...", "gancho": "...", "cifra": {"valor": "...", "texto": "..."}, "claves": ["..."], "fuerza": 7, "tema": "...", "busqueda_video": "..."}""".replace(
     "CATEGORIAS_AQUI", ", ".join(f'"{c}"' for c in CATEGORIAS))
 
 
@@ -648,18 +936,40 @@ def redactar(noticia, articulos):
             etiquetas.append(h)
     alerta = bool(d.get("alerta"))
     guion = limpiar_guion(str(d.get("guion", "")), pie)
+    gancho = " ".join(re.sub(r"[\U0001F300-\U0001FAFF\u2600-\u27BF#]", "", str(d.get("gancho") or "")).split())
+    if not gancho or len(gancho) > 30:
+        gancho = " ".join(re.sub(r"</?a>", "", titulo, flags=re.I).split()[:4])
+    cifra = d.get("cifra") if isinstance(d.get("cifra"), dict) else None
+    if cifra and str(cifra.get("valor", "")).strip() and len(str(cifra["valor"])) <= 12:
+        cifra = {"valor": str(cifra["valor"]).strip(), "texto": " ".join(str(cifra.get("texto", "")).split()[:5])}
+    else:
+        cifra = None
+    claves = [str(c).strip() for c in (d.get("claves") or []) if str(c).strip()][:3]
+    try:
+        fuerza = max(1, min(10, int(d.get("fuerza", 5))))
+    except (TypeError, ValueError):
+        fuerza = 5
+    tema = sin_tildes(str(d.get("tema") or "otro").strip().lower()).replace(" ", "_")
+    busqueda_video = " ".join(re.sub(r"[^\w\s]", " ", str(d.get("busqueda_video") or "")).split()[:6])
     return {
         "guion": guion,
+        "gancho": gancho,
+        "cifra": cifra,
+        "claves": claves,
+        "fuerza": fuerza,
+        "tema": tema,
+        "busqueda_video": busqueda_video,
         "categoria": categoria,
         "titulo": titulo,
         "titulo_limpio": re.sub(r"</?a>", "", titulo, flags=re.I).strip(),
         "alerta": alerta,
         "urgente": alerta and bool(d.get("urgente")),
-        "pie": ajustar_pie(pie, " ".join(etiquetas[:6])),
+        # las marcas <a> son para resaltar el título en naranja; si Gemini las pone en el texto, se quitan
+        "pie": ajustar_pie(re.sub(r"</?a\b[^>]*>", "", pie, flags=re.I),
+                           " ".join(etiquetas[:5])),  # Instagram ya no deja más de 5 hashtags
     }
 
 
-CIERRE = "Sigue a Código Actual TV."
 LIMITE_PIE = 1024  # Telegram no acepta más en el texto de una foto o un video
 
 
@@ -685,19 +995,23 @@ def ajustar_pie(cuerpo, etiquetas):
 def limpiar_guion(guion, pie):
     """Deja el guion listo para leer en voz alta; si Gemini no lo dio, lo arma con el pie."""
     g = " ".join(guion.split())
-    if len(g.split()) < 30:  # sin guion útil: se toman las primeras oraciones del pie
+    if len(g.split()) < 25:  # sin guion útil: se toman las primeras oraciones del pie
         texto = re.sub(r"#\w+", "", pie)
         oraciones, g = re.split(r"(?<=[.!?])\s+", " ".join(texto.split())), ""
         for o in oraciones:
-            if len((g + " " + o).split()) > 65:
+            if len((g + " " + o).split()) > 50:
                 break
             g = (g + " " + o).strip()
-    g = re.sub(r"RD\$\s?", "", g)
-    g = g.replace("%", " por ciento").replace("US$", "").replace("#", "")
+    def moneda(nombre):
+        return lambda m: f"{m.group(1)}{' de' if m.group(1).endswith('millones') else ''} {nombre}"
+    g = re.sub(r"RD\$\s?([\d.,]+(?:\s(?:mil millones|millones|mil))?)", moneda("pesos"), g)
+    g = re.sub(r"US\$\s?([\d.,]+(?:\s(?:mil millones|millones|mil))?)", moneda("dólares"), g)
+    g = re.sub(r"RD\$\s?|US\$\s?", "", g)
+    g = g.replace("%", " por ciento").replace("#", "")
+    g = re.sub(r"(\d)[.,]00\b", r"\1", g)  # «4.00 pesos» se lee «4 pesos»
     g = re.sub(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", "", g)
     g = " ".join(g.split())
-    if "código actual" not in g.lower():
-        g = f"{g} {CIERRE}"
+    g = re.sub(r"\s*Sigue a Código Actual(?: TV)?\.?$", "", g, flags=re.I)
     return g
 
 
@@ -734,6 +1048,260 @@ def chat_id():
                        "que te dio BotFather, escríbele /start y vuelve a correr la ronda.")
 
 
+LEIDOS_RONDA = {}  # artículos ya leídos en la ronda (por enlace), para no leerlos dos veces
+
+
+def leer_noticia(noticia):
+    """Los artículos de una noticia (hasta 4 medios), leídos una sola vez por ronda."""
+    directos = [g for g in noticia["grupo"] if g["directo"]][:4]
+    faltan = [g["link"] for g in directos if g["link"] not in LEIDOS_RONDA]
+    if faltan:
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            for url, art in zip(faltan, ex.map(leer_articulo, faltan)):
+                LEIDOS_RONDA[url] = art
+    return [{**g, **LEIDOS_RONDA[g["link"]]} for g in directos]
+
+
+def carril_del_reel(historial):
+    """Código Actual tiene un solo carril: todos los reels van a Facebook, Instagram y TikTok."""
+    return "ambos"
+
+
+def redes_del_reel(carril):
+    return {"global": {"facebook"}, "dominicano": {"instagram"}}.get(carril, {"facebook", "instagram"})
+
+
+def pool_del_reel(candidatas, carril):
+    """Todas las noticias que dan de qué hablar (REEL_VIRAL_MIN o más): primero las del carril que le toca a
+    la ronda y después las del otro, cada grupo de la más viral a la menos. Así el bot busca video real entre
+    todas (no solo en un carril) y el reel sale en la red que le corresponde a la noticia que lo tenga."""
+    buenas = [c for c in candidatas if c.get("viral", 5) >= REEL_VIRAL_MIN]
+    return sorted(buenas, key=lambda c: (0 if c.get("carril") in (carril, "ambos") else 1, -c.get("viral", 5))), carril
+
+
+def reel_de_la_ronda(candidatas, historial, cid):
+    """Busca, entre las noticias más fuertes del momento, la que tenga VIDEO REAL, y la publica como reel
+    en la plantilla de Código Actual (Facebook, Instagram y TikTok). Primero las que traen el video dentro de la
+    noticia; después, para las 3 más fuertes, lo busca en TikTok, Facebook y YouTube. Si ninguna tiene
+    un video que sirva, sale el reel con las fotos de la noticia en movimiento y la voz del locutor, también en
+    la plantilla (REEL_FOTOS=no lo apaga: entonces solo salen reels con video real)."""
+    inicio = time.time()
+    pool, carril = pool_del_reel(candidatas, carril_del_reel(historial))
+    pool = pool[:10]
+    if not pool:
+        log(f"\n🎬 Sin reel en esta ronda: ninguna noticia llega a {REEL_VIRAL_MIN}/10 de potencial viral")
+        return
+    log(f"\n🎬 Reel de la ronda (carril {carril}): busco entre {len(pool)} noticias la que tenga video…")
+    ya_con_reel = {u for h in historial if h.get("reel") for u in h.get("urls", [])}
+    pool = [c for c in pool if not ({g["link"] for g in c["grupo"]} & ya_con_reel)]
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        list(ex.map(leer_noticia, pool))
+    bajables = {"X", "Facebook", "TikTok"} | ({"YouTube"} if os.getenv("YT_COOKIES") else set()) \
+        | ({"Instagram"} if os.getenv("IG_COOKIES") else set())
+
+    # un video que sale en las páginas de varias noticias distintas es de la barra lateral del medio
+    veces = {}
+    for c in pool:
+        for v in {v for a in leer_noticia(c) for v in a.get("videos", [])}:
+            veces[v] = veces.get(v, 0) + 1
+
+    def de_la_cuenta_del_medio(v, medio):
+        """Un tuit o video de la propia cuenta del medio (barra lateral), no de la noticia."""
+        m = re.search(r"(?:x\.com/|tiktok\.com/@|facebook\.com/)([\w.]+)", v[1])
+        cuenta = re.sub(r"[^a-z0-9]", "", (m.group(1) if m else "").lower())
+        nombre = re.sub(r"[^a-z0-9]", "", sin_tildes(medio.lower()))
+        return bool(cuenta and len(nombre) >= 4 and (nombre in cuenta or cuenta in nombre))
+
+    def todos(c):
+        return list(dict.fromkeys(v for a in leer_noticia(c) for v in a.get("videos", [])
+                                  if veces.get(v, 0) < 2 and not de_la_cuenta_del_medio(v, a["medio"])))
+
+    def videos(c):
+        return [v for v in todos(c) if v[0] in bajables]
+    con_video = [c for c in pool if videos(c) or any(a.get("reproductor") for a in leer_noticia(c))]
+    for c in pool:
+        redes = sorted({r for r, _ in todos(c)})
+        pagina = any(a.get("reproductor") for a in leer_noticia(c))
+        if redes or pagina:
+            nota_r = ", ".join(r if r in bajables else f"{r} (no se puede bajar sin cuenta)" for r in redes)
+            log(f"  🎥 {c['tema'][:80]}: {nota_r or ''}{' + reproductor en la página' if pagina else ''}")
+    sin_video = [c for c in pool if c not in con_video][:3]
+    orden = [(c, False) for c in con_video] + [(c, True) for c in sin_video]
+    if not orden:
+        log("  no hay noticias nuevas para reel")
+        return
+    intentos = 0
+    for noticia, buscar in orden:
+        if time.time() - inicio > 9 * 60:
+            log("  se acabó el tiempo del reel de esta ronda")
+            break
+        if intentos >= REEL_INTENTOS:
+            log(f"  ya se probaron {REEL_INTENTOS} noticias para el reel en esta ronda")
+            break
+        articulos = leer_noticia(noticia)
+        if not any(len(a["texto"]) >= 300 for a in articulos):
+            continue
+        intentos += 1
+        log(f"\n  → {noticia['tema']}")
+        try:
+            nota = redactar(noticia, articulos)
+        except ErrorGemini as e:
+            log(f"    no se pudo redactar: {e}")
+            continue
+        candidatos = videos(noticia) + [(f"{a['medio']} (página)", a["link"]) for a in articulos if a.get("reproductor")]
+        resumen = " ".join(a["texto"][:600] for a in articulos if a["texto"])[:1500]
+        salida = os.path.join(SALIDA, "reel_ronda.mp4")
+        ruta, dur, clip = ca_clip.reel_con_video(
+            candidatos, nota["titulo_limpio"], resumen, nota["titulo"], nota["categoria"], salida,
+            os.path.join(SALIDA, "video_ronda"), gemini, nota.get("busqueda_video", "") if buscar else "",
+            noticia.get("figuras") or nota.get("claves", []), "", nota.get("guion", ""), nota.get("claves", []),
+            "", bool(nota.get("alerta")))
+        nota["clip"] = clip
+        if ruta:
+            publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril)
+            return
+    # Sin video real: el reel con las fotos de la noticia y la voz del locutor, en la plantilla (REEL_FOTOS=no lo apaga)
+    if os.getenv("REEL_FOTOS", "").strip().lower() not in ("no", "0", "false", "apagado") and pool:
+        noticia = pool[0]
+        articulos = leer_noticia(noticia)
+        try:
+            nota = redactar(noticia, articulos)
+            fotos = [(a["imagen"], a["medio"], a["link"]) for a in articulos if a.get("imagen")]
+            fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes", [])]
+            fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes_cuerpo", [])]
+            ruta_foto, _, url_foto, huella_foto = buscar_foto(fotos, noticia["grupo"][0]["titulo"],
+                                                             os.path.join(SALIDA, "foto_reel.jpg"),
+                                                             {"urls": set(), "huellas": set()})
+            if ruta_foto:
+                principal = (ULTIMA_FOTO["img"], ULTIMA_FOTO["fx"], ULTIMA_FOTO["fy"])
+                principal_protagonista = PROTAGONISTA[0]
+                extra = fotos_extra(fotos, noticia["grupo"][0]["titulo"], url_foto, huella_foto,
+                                    maximo=REEL_FOTOS_MIN + 2, protagonista=True)
+                # Con 2 fotos repetidas en todo el video se ve mal (Carlos, 6/12/2026): hacen falta 3.
+                if 1 + len(extra) < REEL_FOTOS_MIN:
+                    log(f"  reel de fotos: solo {1 + len(extra)} foto(s) buena(s) (hacen falta "
+                        f"{REEL_FOTOS_MIN}); no se hace")
+                    return
+                # Puede llevar fotos del público o del lugar, pero por lo menos una tiene que ser del
+                # protagonista (Carlos: la noticia hablaba de Yailin y solo salieron fanáticos).
+                marcas = [principal_protagonista] + [e.get("protagonista", True) for e in ULTIMA_EXTRA]
+                if not any(marcas):
+                    log("  reel de fotos: ninguna foto muestra al protagonista de la noticia; no se hace")
+                    return
+                if not principal_protagonista:  # que el reel empiece con la del protagonista
+                    i = next(i for i, m in enumerate(marcas[1:]) if m)
+                    principal, extra[i] = extra[i], principal
+                ruta, dur = ca_clip.reel_de_fotos([principal] + extra, nota, os.path.join(SALIDA, "reel_ronda.mp4"),
+                                                   os.path.join(SALIDA, "fotos_ronda"), bool(nota.get("alerta")))
+                nota["clip"] = {"motivos": ["ninguna noticia de la ronda trajo un video que sirva"]}
+                publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril)
+                return
+        except Exception as e:  # noqa: BLE001
+            log(f"  el reel de fotos falló ({e})")
+    log("  ninguna noticia de esta ronda trajo un video que sirva: no hay reel")
+
+
+def publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril="ambos"):
+    """Manda el reel a Telegram y lo publica en la red de su carril (salvo en las muestras):
+    Código Actual: Facebook, Instagram y TikTok."""
+    # Cierre «SÍGUENOS» al final de cada reel: el 98 % de las vistas son de gente que no sigue la página
+    # (Asistente de Meta, 6/12/2026), y el cierre la invita a seguir. SIGUENOS=no lo apaga.
+    if os.getenv("SIGUENOS", "").strip().lower() not in ("no", "0", "false", "apagado"):
+        ruta, extra = ca_clip.agregar_siguenos(ruta)
+        dur += extra
+    carril_noticia = noticia.get("carril", "ambos")
+    redes = redes_del_reel(carril_noticia)
+    if carril_noticia != "ambos":
+        carril = carril_noticia  # para turnar bien el carril de la próxima ronda
+    if REEL_MUESTRA:  # hoja con un cuadro cada 2.5 s, para revisar la muestra sin abrir Telegram
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", ruta, "-vf",
+                        "fps=1/2.5,scale=216:-2,tile=6x3:padding=6:color=white", "-frames:v", "1",
+                        os.path.join(SALIDA, "hoja1.jpg")], check=False, timeout=120)
+        with open(os.path.join(SALIDA, "noticia1.txt"), "w", encoding="utf-8") as f:
+            f.write(nota["titulo_limpio"] + "\n\n" + nota["pie"] + aviso_video(nota) + "\n")
+    with open(ruta, "rb") as f:
+        enviado = tg("sendVideo", data={"chat_id": cid, "caption": nota["pie"][:1000], "supports_streaming": "true",
+                                        "width": 1080, "height": 1350, "duration": int(dur)},
+                     files={"video": ("codigoactual.mp4", f, "video/mp4")}, timeout=300)
+    if REEL_MUESTRA:
+        _responder(cid, enviado["message_id"], "🎬 Reel de muestra: no se publicó nada.\n"
+                   f"Se habría publicado en: {' y '.join(sorted(redes | ({'tiktok'} if 'instagram' in redes else set()))).title()} "
+                   f"(carril {carril_noticia}, {noticia.get('viral', '?')}/10: {noticia.get('porque', '')})"
+                   + aviso_video(nota))
+        return
+    lineas, info = [], {}
+    if meta_activo() and not APROBAR:
+        with open(ruta, "rb") as f:
+            video = f.read()
+        hace24 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
+        if "facebook" in redes and sum(
+                1 for h in historial if h.get("fb_reel") and dt.datetime.fromisoformat(h["fecha"]) > hace24) \
+                < LIMITE_REELS_FB - 1:
+            try:
+                lineas.append(f"🎬 Reel en Facebook: {publicar_facebook_reel(video, nota['pie'], ca_reel.ruta_portada(ruta))}")
+                info["fb_reel"] = True
+            except Exception as e:  # noqa: BLE001
+                log(f"  reel en Facebook falló: {e}")
+                lineas.append(f"⚠️ Reel en Facebook no salió: {str(e)[:250]}")
+        if "instagram" in redes and cupo_instagram() > 0:
+            try:
+                lineas.append(f"🎬 Reel en Instagram: {publicar_instagram_reel(video, nota['pie'])}")
+                info["ig_reel"] = True
+            except Exception as e:  # noqa: BLE001
+                log(f"  reel en Instagram falló: {e}")
+                lineas.append(f"⚠️ Reel en Instagram no salió: {str(e)[:250]}")
+        # Los reels también van a TikTok
+        if "instagram" in redes and tiktok_activo():
+            if tiktoks_24h(historial) < LIMITE_TIKTOK:
+                try:
+                    lineas.append(f"🎵 Reel en TikTok: "
+                                  f"{publicar_tiktok(video, nota['pie'], nota.get('titulo_limpio'), video=True)}")
+                    info["tiktok_reel"] = True
+                except Exception as e:  # noqa: BLE001
+                    log(f"  reel en TikTok falló: {e}")
+                    lineas.append(f"⚠️ Reel en TikTok no salió: {str(e)[:250]}")
+            else:
+                lineas.append(f"⏸️ Reel en TikTok: ya salieron {LIMITE_TIKTOK} en 24 horas, que es lo más que deja.")
+    _responder(cid, enviado["message_id"], "\n".join(lineas) + aviso_video(nota))
+    REEL_EN_RONDA[0] += 1
+    historial.append({
+        "reel": True, **info,
+        "fecha": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "tema": noticia["tema"], "titulo": nota["titulo_limpio"],
+        "urls": [g["link"] for g in noticia["grupo"] if g["directo"]],
+        "figuras": noticia.get("figuras", []), "video": (nota.get("clip") or {}).get("url"),
+        "carril_reel": carril, "carril": carril_noticia, "viral": noticia.get("viral"),
+    })
+    guardar_historial(historial)
+    log(f"  ✔ reel publicado ({', '.join(sorted(redes))}): {nota['titulo_limpio']}")
+
+
+def aviso_video(nota):
+    """De dónde salió el video del reel (para revisarlo), o por qué salió el de fotos."""
+    c = nota.get("clip")
+    if c is None:
+        return ""
+    if c.get("url"):
+        return "\n\n" + "\n".join([f"🎥 Reel con video real de {c['red']}: {c['url']}", c.get("pronostico", "")]
+                                    + [f"• {r}" for r in c.get("razones", [])])
+    motivos = c.get("motivos") or ["no había videos de la noticia"]
+    return "\n\n📷 Reel de fotos (no encontré un video que sirva):\n" + "\n".join(f"• {m}" for m in motivos[:4])
+
+
+def enlaces_video(nota):
+    """Para los temas que mejor le funcionan a la cuenta: enlaces que abren la búsqueda de videos del hecho."""
+    q = nota.get("busqueda_video", "")
+    if not q or nota.get("tema") not in TEMAS_BUENOS | {"politica_conflicto"}:
+        return ""
+    sitios = [("TikTok", f"https://www.tiktok.com/search/video?q={quote_plus(q)}"),
+              ("X", f"https://x.com/search?q={quote_plus(q + ' filter:videos')}&f=live"),
+              ("YouTube", f"https://www.youtube.com/results?search_query={quote_plus(q)}&sp=EgIIAg%253D%253D"),
+              ("Facebook", f"https://www.facebook.com/search/videos/?q={quote_plus(q)}")]
+    botones = " · ".join(f'<a href="{html.escape(u, quote=True)}">{s}</a>' for s, u in sitios)
+    return ("\n\n🎥 Este tema pega en video. Busca uno: " + botones +
+            "")
+
+
 def enviar(cid, nota, n, ruta_img, ruta_video=None, dur=0):
     """Manda la imagen y el reel, cada uno con el texto como pie y (si Meta está listo) con sus botones.
 
@@ -755,8 +1323,9 @@ def enviar(cid, nota, n, ruta_img, ruta_video=None, dur=0):
                 datos["reply_markup"] = _botones("🎬 Reel")
             enviados.append(tg("sendVideo", data=datos, files={"video": ("codigoactual.mp4", f, "video/mp4")},
                                timeout=300))
-    tg("sendMessage", data={"chat_id": cid, "parse_mode": "HTML",
-                            "text": f"🗞️ Noticia {n} · {nota['categoria']}\n<code>{html.escape(nota['titulo_limpio'])}</code>"})
+    tg("sendMessage", data={"chat_id": cid, "parse_mode": "HTML", "disable_web_page_preview": True,
+                            "text": f"🗞️ Noticia {n} · {nota['categoria']}\n<code>{html.escape(nota['titulo_limpio'])}</code>"
+                                    + enlaces_video(nota)})
     if botones:
         pendientes = _leer_json(PENDIENTES, [])
         ahora = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
@@ -827,9 +1396,9 @@ def _botones(que="Publicar"):
     ]})
 
 
-def graph(metodo, ruta, params=None, files=None):
+def graph(metodo, ruta, params=None, files=None, token=None):
     p = dict(params or {})
-    p["access_token"] = os.environ["META_PAGE_TOKEN"].strip()
+    p["access_token"] = (token or os.environ["META_PAGE_TOKEN"]).strip()
     if metodo == "GET":
         r = requests.get(f"{GRAPH}/{ruta}", params=p, timeout=60)
     else:
@@ -852,9 +1421,64 @@ def bajar_de_telegram(file_id):
     return r.content
 
 
+# Like de la página apenas se publica: así ninguna publicación sale con 0 reacciones (prueba social).
+# LIKE_PROPIO=no lo apaga. Instagram y TikTok no dejan dar likes por la API: para esos, Telegram
+# trae botones "❤️ Dale like" que abren la publicación.
+LIKE_PROPIO = os.getenv("LIKE_PROPIO", "").strip().lower() not in ("no", "0", "false", "apagado")
+NOTAS_LIKE = []  # resultado de los likes, se agrega al mensaje de Telegram de la publicación
+
+
+_TOKEN_LIKES = []
+
+
+def token_de_likes():
+    """Token con permiso para reaccionar como la página. META_STATS_TOKEN puede ser de usuario: en ese caso se
+    saca de él el token de la página. Si no hay, se usa el token normal."""
+    if _TOKEN_LIKES:
+        return _TOKEN_LIKES[0]
+    t = os.getenv("META_STATS_TOKEN", "").strip()
+    out = None
+    if t:
+        out = t
+        try:
+            for c in graph("GET", "me/accounts", params={"fields": "id,access_token"}, token=t).get("data", []):
+                if c.get("id") == META_PAGE_ID and c.get("access_token"):
+                    out = c["access_token"]
+                    break
+        except Exception as e:  # noqa: BLE001
+            log(f"  token de likes: {e}")
+    _TOKEN_LIKES.append(out)
+    return out
+
+
+def dar_like_facebook(*objetos, intentos=3, pausa=10):
+    """La página le da "Me gusta" a su propia publicación. Prueba con cada id (post, foto o video)."""
+    if not LIKE_PROPIO:
+        return False
+    ultimo = None
+    for n in range(intentos):
+        for obj in [o for o in objetos if o]:
+            try:
+                # el like necesita el permiso pages_manage_engagement, que tiene META_STATS_TOKEN
+                graph("POST", f"{obj}/likes", token=token_de_likes())
+                log(f"  like de la página puesto ({obj})")
+                NOTAS_LIKE.append("👍 La página le dio like en Facebook.")
+                return True
+            except Exception as e:  # noqa: BLE001
+                if "already" in str(e).lower():
+                    return True
+                ultimo = e
+        if n < intentos - 1:
+            time.sleep(pausa)  # un reel recién subido puede estar procesándose todavía
+    log(f"  no se pudo dar el like de la página ({ultimo})")
+    NOTAS_LIKE.append(f"⚠️ El like automático de la página no salió: {str(ultimo)[:160]}")
+    return False
+
+
 def publicar_facebook(img, texto):
     d = graph("POST", f"{META_PAGE_ID}/photos", params={"message": texto, "published": "true"},
               files={"source": ("codigoactual.jpg", img, "image/jpeg")})
+    dar_like_facebook(d.get("post_id"), d["id"])
     return d["id"], f"https://www.facebook.com/{d.get('post_id', d['id'])}"
 
 
@@ -882,6 +1506,35 @@ def _ig_publicar(cont, intentos, pausa):
         return "https://www.instagram.com/codigoactualtv/"
 
 
+def imagen_historia(ruta_img):
+    """La imagen de la noticia (4:5) en formato de historia (9:16): la imagen al centro y, detrás, la misma
+    imagen ampliada, desenfocada y oscurecida. Devuelve los bytes en JPG."""
+    from PIL import ImageEnhance, ImageFilter
+    img = Image.open(ruta_img).convert("RGB")
+    W, H = 1080, 1920
+    esc = max(W / img.width, H / img.height)
+    fondo = img.resize((int(img.width * esc) + 1, int(img.height * esc) + 1))
+    fondo = fondo.crop(((fondo.width - W) // 2, (fondo.height - H) // 2, (fondo.width - W) // 2 + W,
+                        (fondo.height - H) // 2 + H)).filter(ImageFilter.GaussianBlur(40))
+    fondo = ImageEnhance.Brightness(fondo).enhance(0.45)
+    frente = img.resize((W, int(img.height * W / img.width)))
+    fondo.paste(frente, (0, (H - frente.height) // 2))
+    out = io.BytesIO()
+    fondo.save(out, "JPEG", quality=92)
+    return out.getvalue()
+
+
+def publicar_historia_instagram(ruta_img):
+    """Sube la noticia como HISTORIA de Instagram. Instagram pide la imagen por enlace: se sube primero a
+    Facebook sin publicarla (no sale en la página) y se le pasa ese enlace."""
+    foto = graph("POST", f"{META_PAGE_ID}/photos", params={"published": "false"},
+                 files={"source": ("historia.jpg", imagen_historia(ruta_img), "image/jpeg")})["id"]
+    cont = graph("POST", f"{META_IG_ID}/media", params={"image_url": url_foto_facebook(foto),
+                                                         "media_type": "STORIES"})["id"]
+    _ig_publicar(cont, 20, 3)
+    return "https://www.instagram.com/stories/codigoactualtv/"
+
+
 def publicar_instagram(url_imagen, texto):
     cont = graph("POST", f"{META_IG_ID}/media", params={"image_url": url_imagen, "caption": texto})["id"]
     return _ig_publicar(cont, 20, 3)
@@ -902,28 +1555,90 @@ def _rupload(url, datos):
         raise RuntimeError(f"Meta no recibió el video: {detalle}")
 
 
-def publicar_facebook_reel(video, texto):
+def poner_portada_facebook(vid, portada, intentos=4, pausa=15):
+    """Le pone al reel de Facebook la portada con el gancho. Si no, Facebook escoge un cuadro cualquiera."""
+    ultimo = None
+    for _ in range(intentos):
+        try:
+            with open(portada, "rb") as f:
+                graph("POST", f"{vid}/thumbnails", params={"is_preferred": "true"},
+                      files={"source": ("portada.jpg", f.read(), "image/jpeg")})
+            log("  portada del reel de Facebook puesta")
+            return True
+        except Exception as e:  # noqa: BLE001  (el video puede estar procesándose todavía)
+            ultimo = e
+            time.sleep(pausa)
+    log(f"  no se pudo poner la portada del reel de Facebook ({ultimo})")
+    return False
+
+
+def publicar_facebook_reel(video, texto, portada=None):
     try:
         ini = graph("POST", f"{META_PAGE_ID}/video_reels", params={"upload_phase": "start"})
         vid = ini["video_id"]
         _rupload(ini.get("upload_url") or f"https://rupload.facebook.com/video-upload/v27.0/{vid}", video)
         graph("POST", f"{META_PAGE_ID}/video_reels", params={
             "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": texto})
+        if portada and os.path.exists(portada):
+            poner_portada_facebook(vid, portada)
+        _like_reel(vid)
         return f"https://www.facebook.com/reel/{vid}"
     except RuntimeError as e:
         # si los Reels fallan, se publica como video normal de la página
         log(f"  reel de Facebook falló ({e}); se intenta como video normal")
         d = graph("POST", f"{META_PAGE_ID}/videos", params={"description": texto},
                   files={"source": ("codigoactual.mp4", video, "video/mp4")})
+        _like_reel(d["id"])
         return f"https://www.facebook.com/{META_PAGE_ID}/videos/{d['id']}"
 
 
-def publicar_instagram_reel(video, texto):
-    c = graph("POST", f"{META_IG_ID}/media", params={
-        "media_type": "REELS", "upload_type": "resumable", "caption": texto, "share_to_feed": "true"})
-    cont = c["id"]
-    _rupload(c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v27.0/{cont}", video)
-    return _ig_publicar(cont, 30, 10)  # Instagram tarda un poco procesando videos
+def _like_reel(vid):
+    """Like al reel: primero al video y, si no, a la publicación que Facebook le crea."""
+    if not LIKE_PROPIO:
+        return
+    post = None
+    try:
+        post = graph("GET", vid, params={"fields": "post_id"}).get("post_id")
+    except Exception:  # noqa: BLE001
+        pass
+    if post and "_" not in str(post):
+        post = f"{META_PAGE_ID}_{post}"
+    dar_like_facebook(vid, post)
+
+
+def _esperar_ig(cont, intentos, pausa):
+    """Espera a que Instagram termine de procesar el archivo (sin publicarlo)."""
+    for _ in range(intentos):
+        estado = graph("GET", cont, params={"fields": "status_code"}).get("status_code")
+        if estado == "FINISHED":
+            return
+        if estado in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram no aceptó el archivo ({estado})")
+        time.sleep(pausa)
+    raise RuntimeError("Instagram tardó demasiado procesando el archivo")
+
+
+def publicar_instagram_reel(video, texto, intentos=3):
+    """A veces Meta rechaza la subida sin motivo ("ProcessingFailedError"): entonces se prueba otra vez
+    con un contenedor nuevo. Nada se publica hasta el final, así que reintentar no duplica el reel."""
+    ultimo = None
+    for n in range(intentos):
+        if n:
+            log(f"  reel en Instagram: intento {n + 1} de {intentos} (el anterior falló: {ultimo})")
+            time.sleep(30)
+        c = graph("POST", f"{META_IG_ID}/media", params={
+            "media_type": "REELS", "upload_type": "resumable", "caption": texto, "share_to_feed": "true",
+            # portada: el cuadro donde ya se ve el gancho (si no, Instagram usa el primer cuadro)
+            "thumb_offset": str(int(ca_reel.PORTADA_SEG * 1000))})
+        cont = c["id"]
+        try:
+            _rupload(c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v27.0/{cont}", video)
+            _esperar_ig(cont, 30, 10)  # Instagram tarda un poco procesando videos
+        except RuntimeError as e:
+            ultimo = e
+            continue
+        return _ig_publicar(cont, 3, 5)
+    raise RuntimeError(f"{ultimo} (después de {intentos} intentos)")
 
 
 def cupo_instagram():
@@ -944,6 +1659,14 @@ LIMITE_TIKTOK = int(os.getenv("TIKTOK_MAX_DIA", "") or 15)      # TikTok deja un
 TIKTOK_POR_RONDA = int(os.getenv("TIKTOK_POR_RONDA", "") or 1)  # así se reparten por todo el día
 _TIKTOK = {}
 TIKTOK_EN_RONDA = [0]
+# Cupo de TikTok que se guarda para los reels (los reels van a Instagram Y a TikTok)
+TIKTOK_RESERVA_REELS = int(os.getenv("TIKTOK_RESERVA_REELS", "") or 6)
+
+
+def tiktoks_24h(historial):
+    hace24 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
+    return sum(1 for h in historial if (h.get("tiktok") or h.get("tiktok_reel"))
+               and dt.datetime.fromisoformat(h["fecha"]) > hace24)
 
 
 def tiktok_activo():
@@ -1006,21 +1729,29 @@ def _titulo_tiktok(titulo, texto):
     return t
 
 
-def publicar_tiktok(imagen, texto, titulo=None):
-    """Publica la imagen de la noticia como foto en TikTok (por Zernio)."""
+def publicar_tiktok(imagen, texto, titulo=None, video=False):
+    """Publica en TikTok (por Zernio) la imagen de la noticia como foto o, con video=True, el reel."""
     cuenta = cuenta_tiktok()
-    p = zernio("POST", "media/presign", json={
-        "filename": "codigoactual.jpg", "contentType": "image/jpeg", "size": len(imagen)})
-    r = requests.put(p["uploadUrl"], data=imagen, headers={"Content-Type": "image/jpeg"}, timeout=300)
+    nombre, tipo = ("codigoactual.mp4", "video/mp4") if video else ("codigoactual.jpg", "image/jpeg")
+    p = zernio("POST", "media/presign", json={"filename": nombre, "contentType": tipo, "size": len(imagen)})
+    r = requests.put(p["uploadUrl"], data=imagen, headers={"Content-Type": tipo}, timeout=600)
     r.raise_for_status()
+    if video:
+        # en los videos el texto completo va en "content" (TikTok deja 2.200 letras)
+        contenido = texto[:2200]
+        ajustes = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True,
+                   "allow_stitch": True, "content_preview_confirmed": True, "express_consent_given": True}
+    else:
+        contenido = _titulo_tiktok(titulo, texto)
+        ajustes = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True,
+                   "media_type": "photo", "photo_cover_index": 0,
+                   "description": texto[:4000], "auto_add_music": True,
+                   "content_preview_confirmed": True, "express_consent_given": True}
     d = zernio("POST", "posts", json={
-        "content": _titulo_tiktok(titulo, texto),
-        "mediaItems": [{"type": "image", "url": p["publicUrl"]}],
+        "content": contenido,
+        "mediaItems": [{"type": "video" if video else "image", "url": p["publicUrl"]}],
         "platforms": [{"platform": "tiktok", "accountId": cuenta}],
-        "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True,
-                           "media_type": "photo", "photo_cover_index": 0,
-                           "description": texto[:4000], "auto_add_music": True,
-                           "content_preview_confirmed": True, "express_consent_given": True},
+        "tiktokSettings": ajustes,
         "publishNow": True,
     })
     post_id = _buscar(d, "_id") or _buscar(d, "id")
@@ -1040,29 +1771,50 @@ def publicar_tiktok(imagen, texto, titulo=None):
             if usuario else "enviada (TikTok la está procesando)")
 
 
-def publicar_noticia(ruta_img, ruta_video, texto, historial, titulo=None):
+def publicar_noticia(ruta_img, ruta_video, texto, historial, titulo=None, carril="ambos", viral=5):
     """Publica la imagen y el reel en Facebook e Instagram. Devuelve (líneas para Telegram, datos)."""
     lineas, info = [], {}
-    try:
-        preparar_meta()
-    except Exception as e:  # noqa: BLE001
-        return [f"⚠️ No se publicó en Facebook ni en Instagram: {str(e)[:250]}"], info
     hace24 = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
     reels_fb = sum(1 for h in historial if h.get("fb_reel") and dt.datetime.fromisoformat(h["fecha"]) > hace24)
     cupo_ig = cupo_instagram()
 
-    # Imagen
+    # Imagen en Facebook
     foto_id = None
-    try:
-        with open(ruta_img, "rb") as f:
-            foto_id, url = publicar_facebook(f.read(), texto)
-        lineas.append(f"🖼️ Imagen en Facebook: {url}")
-        info["fb_img"] = True
-    except Exception as e:  # noqa: BLE001
-        log(f"  imagen en Facebook falló: {e}")
-        lineas.append(f"⚠️ Imagen en Facebook no salió: {str(e)[:250]}")
+    if carril == "dominicano":
+        lineas.append("⏸️ Facebook: noticia de carril dominicano; va a Instagram (historia) y TikTok.")
+    else:
+        try:
+            with open(ruta_img, "rb") as f:
+                foto_id, url = publicar_facebook(f.read(), texto)
+            lineas.append(f"🖼️ Imagen en Facebook: {url}")
+            info["fb_img"] = True
+        except Exception as e:  # noqa: BLE001
+            log(f"  imagen en Facebook falló: {e}")
+            lineas.append(f"⚠️ Imagen en Facebook no salió: {str(e)[:250]}")
     reserva = 1 if ruta_video else 0  # se guarda cupo para el reel
-    if foto_id and cupo_ig > reserva:
+    if not IG_IMAGENES:
+        pass  # las imágenes ya no van a Instagram (ver IG_IMAGENES); los reels sí
+    elif not IG_IMAGENES_FEED and cupo_ig > reserva and carril != "global" and viral >= IG_FEED_VIRAL_MIN:
+        try:  # muy fuerte: al feed de Instagram
+            if not foto_id:
+                with open(ruta_img, "rb") as f:
+                    foto_id = graph("POST", f"{META_PAGE_ID}/photos", params={"published": "false"},
+                                    files={"source": ("codigoactual.jpg", f.read(), "image/jpeg")})["id"]
+            lineas.append(f"🖼️ Imagen en Instagram: {publicar_instagram(url_foto_facebook(foto_id), texto)}")
+            cupo_ig -= 1
+            info["ig_img"] = True
+        except Exception as e:  # noqa: BLE001
+            log(f"  imagen en Instagram falló: {e}")
+            lineas.append(f"⚠️ Imagen en Instagram no salió: {str(e)[:250]}")
+    elif not IG_IMAGENES_FEED and cupo_ig > reserva:
+        try:
+            lineas.append(f"📲 Historia en Instagram: {publicar_historia_instagram(ruta_img)}")
+            cupo_ig -= 1
+            info["ig_historia"] = True
+        except Exception as e:  # noqa: BLE001
+            log(f"  historia en Instagram falló: {e}")
+            lineas.append(f"⚠️ Historia en Instagram no salió: {str(e)[:250]}")
+    elif foto_id and cupo_ig > reserva:
         try:
             lineas.append(f"🖼️ Imagen en Instagram: {publicar_instagram(url_foto_facebook(foto_id), texto)}")
             cupo_ig -= 1
@@ -1074,11 +1826,13 @@ def publicar_noticia(ruta_img, ruta_video, texto, historial, titulo=None):
         lineas.append("⏸️ Imagen en Instagram: no se subió para no pasar el límite de 50 publicaciones al día.")
 
     # Imagen en TikTok (como foto)
-    if tiktok_activo() and TIKTOK_EN_RONDA[0] >= TIKTOK_POR_RONDA:
+    if tiktok_activo() and carril == "global":
+        lineas.append("⏸️ TikTok: esta noticia es de carril global (para Facebook); TikTok queda para lo dominicano.")
+    elif tiktok_activo() and TIKTOK_EN_RONDA[0] >= TIKTOK_POR_RONDA:
         lineas.append("⏸️ TikTok: en cada ronda sube solo la noticia más importante, para repartirlas por todo el día.")
     elif tiktok_activo():
-        tiktoks = sum(1 for h in historial if h.get("tiktok") and dt.datetime.fromisoformat(h["fecha"]) > hace24)
-        if tiktoks < LIMITE_TIKTOK:
+        tiktoks = tiktoks_24h(historial)
+        if tiktoks < LIMITE_TIKTOK - TIKTOK_RESERVA_REELS:
             try:
                 with open(ruta_img, "rb") as f:
                     lineas.append(f"🎵 Imagen en TikTok: {publicar_tiktok(f.read(), texto, titulo)}")
@@ -1088,7 +1842,8 @@ def publicar_noticia(ruta_img, ruta_video, texto, historial, titulo=None):
                 log(f"  TikTok falló: {e}")
                 lineas.append(f"⚠️ Imagen en TikTok no salió: {str(e)[:250]}")
         else:
-            lineas.append(f"⏸️ TikTok: ya salieron {LIMITE_TIKTOK} en las últimas 24 horas, que es lo más que TikTok deja.")
+            lineas.append(f"⏸️ TikTok: ya van {tiktoks} en 24 horas (TikTok deja {LIMITE_TIKTOK}); "
+                          "el cupo que queda se guarda para los reels.")
 
     # Reel
     if ruta_video:
@@ -1096,7 +1851,8 @@ def publicar_noticia(ruta_img, ruta_video, texto, historial, titulo=None):
             video = f.read()
         if reels_fb < LIMITE_REELS_FB - 1:
             try:
-                lineas.append(f"🎬 Reel en Facebook: {publicar_facebook_reel(video, texto)}")
+                lineas.append(f"🎬 Reel en Facebook: "
+                              f"{publicar_facebook_reel(video, texto, ca_reel.ruta_portada(ruta_video))}")
                 info["fb_reel"] = True
             except Exception as e:  # noqa: BLE001
                 log(f"  reel en Facebook falló: {e}")
@@ -1115,10 +1871,30 @@ def publicar_noticia(ruta_img, ruta_video, texto, historial, titulo=None):
     return lineas, info
 
 
+def _botones_like(texto):
+    """Botones "❤️ Dale like" con los enlaces de Instagram, TikTok y Facebook del mensaje."""
+    filas, vistos = [], set()
+    for url in re.findall(r"https?://\S+", texto):
+        url = url.rstrip(").,")
+        red = ("Instagram" if "instagram.com" in url else "TikTok" if "tiktok.com" in url
+               else "Facebook" if "facebook.com" in url else None)
+        if red and url not in vistos and len(filas) < 6:
+            vistos.add(url)
+            filas.append([{"text": f"❤️ Dale like en {red}", "url": url}])
+    return filas
+
+
 def _responder(cid, msg_id, texto):
+    if NOTAS_LIKE:
+        texto = texto + "\n" + "\n".join(NOTAS_LIKE)
+        NOTAS_LIKE.clear()
     try:
-        tg("sendMessage", data={"chat_id": cid, "text": texto, "reply_to_message_id": msg_id,
-                                "disable_web_page_preview": True})
+        datos = {"chat_id": cid, "text": texto, "reply_to_message_id": msg_id,
+                 "disable_web_page_preview": True}
+        botones = _botones_like(texto)
+        if botones:
+            datos["reply_markup"] = json.dumps({"inline_keyboard": botones})
+        tg("sendMessage", data=datos)
     except Exception as e:  # noqa: BLE001
         log(f"  no se pudo responder en Telegram: {e}")
 
@@ -1194,7 +1970,6 @@ def procesar_aprobaciones(cid):
             continue
 
         try:
-            preparar_meta()
             archivo = bajar_de_telegram(file_id)
             if es_video:
                 url_fb = publicar_facebook_reel(archivo, texto)
@@ -1207,7 +1982,9 @@ def procesar_aprobaciones(cid):
             continue
         _quitar_botones(cid, msg_id)  # ya salió: sin botones, para que no se publique doble
         lineas = [f"✅ Publicada en Facebook: {url_fb}"]
-        if accion == "fi":
+        if accion == "fi" and not es_video and not IG_IMAGENES:
+            lineas.append("ℹ️ Las imágenes ya no van a Instagram; solo los reels.")
+        elif accion == "fi":
             try:
                 url_ig = (publicar_instagram_reel(archivo, texto) if es_video
                           else publicar_instagram(url_foto_facebook(foto_id), texto))
@@ -1236,11 +2013,71 @@ def procesar_aprobaciones(cid):
 
 # ----------------------------------------------------------------------------- ronda
 
+def mandar_al_taller(nota, fotos):
+    """Le pide al repositorio público del bot editor que arme y publique el reel. Solo viaja lo que se va a
+    publicar (guion, gancho, cifra, pie, categoría y direcciones de las fotos), nunca la línea editorial."""
+    campos = ("titulo", "titulo_limpio", "categoria", "alerta", "urgente", "guion", "gancho", "cifra", "claves", "pie")
+    pedido = {"nota": {k: nota.get(k) for k in campos}, "fotos": fotos[:3]}
+    r = requests.post(f"https://api.github.com/repos/{TALLER_REPO}/dispatches", timeout=30,
+                      headers={"Authorization": f"Bearer {TALLER_TOKEN}", "Accept": "application/vnd.github+json",
+                               "X-GitHub-Api-Version": "2022-11-28"},
+                      json={"event_type": "reel_noticias", "client_payload": pedido})
+    if r.status_code != 204:
+        raise RuntimeError(f"GitHub respondió {r.status_code}: {r.text[:200]}")
+
+
+def quiere_reel(nota, historial):
+    """¿Esta noticia lleva reel? Cada 2 horas, más o menos, sale uno con la mejor noticia del momento (hasta
+    REELS_MAX_DIA al día), para que la página nunca se quede quieta aunque no haya noticias fuertes.
+    Los temas que no pegan en reels (actos de partido, anuncios de instituciones, desgracias) esperan a otra
+    noticia, salvo que lleve rato sin salir ninguno. Devuelve (sí o no, motivo)."""
+    if REEL_MUESTRA:
+        return True, ""
+    if not REELS:
+        return False, ""
+    if REEL_EN_RONDA[0] >= 1:
+        return False, "ya se hizo uno en esta ronda"
+    ahora = dt.datetime.now(dt.timezone.utc)
+    hoy = ahora_rd().date()
+    del_dia = [dt.datetime.fromisoformat(h["fecha"]) for h in historial
+               if h.get("reel") and dt.datetime.fromisoformat(h["fecha"]).astimezone(RD).date() == hoy]
+    if len(del_dia) >= REELS_MAX_DIA:
+        return False, f"ya salieron {REELS_MAX_DIA} hoy"
+    desde_ultimo = ahora - max(del_dia) if del_dia else None
+    urgente = nota.get("urgente") and nota.get("fuerza", 5) >= REEL_FUERZA
+    if desde_ultimo is not None and desde_ultimo < dt.timedelta(hours=REEL_HORAS_ENTRE):
+        if not (urgente and desde_ultimo >= dt.timedelta(hours=1)):
+            return False, "el último salió hace poco (se reparten en el día)"
+    # «atrasado»: lleva rato sin reel (o ya son las 8 y no ha salido ninguno hoy)
+    atrasado = (ahora_rd().hour >= 8 if desde_ultimo is None
+                else desde_ultimo >= dt.timedelta(hours=REEL_HORAS_ENTRE + 1.5))
+    tema = nota.get("tema", "otro")
+    if tema in TEMAS_MALOS and not nota.get("urgente") and not atrasado:
+        return False, f"es de un tema que no pega en reels ({tema.replace('_', ' ')}); espera otra noticia"
+    return True, ""
+
+
+_VACIAS = {"para", "como", "este", "esta", "estos", "estas", "tras", "sobre", "entre", "desde", "hasta", "pero",
+           "porque", "donde", "cuando", "luego", "ante", "contra", "durante", "segun", "tiene", "tienen", "fueron",
+           "sera", "seran", "hace", "dice", "dijo", "afirma", "asegura", "anuncia", "nuevo", "nueva", "nuevos",
+           "nuevas", "republica", "dominicana", "dominicano", "santo", "domingo", "pais", "años", "anos",
+           "policia", "nacional", "gobierno", "presidente", "ministerio", "ministro", "publico", "personas",
+           "millones", "caso", "informo", "informa", "semana", "hoyo", "este", "otros", "otras", "donde"}
+
+
+def _palabras_clave(texto):
+    return {w for w in re.findall(r"[a-z0-9ñ]+", sin_tildes(texto.lower())) if len(w) > 3 and w not in _VACIAS}
+
+
 def ronda(cantidad, sin_enviar=False, solo_publicar=False):
     TIKTOK_EN_RONDA[0] = 0
+    REEL_EN_RONDA[0] = 0
+    if REEL_MUESTRA:
+        cantidad = 1
     os.makedirs(SALIDA, exist_ok=True)
     inicio = time.time()
     cid = None if sin_enviar else chat_id()  # primero: si no hay chat, no se gasta nada
+    LEIDOS_RONDA.clear()
     if cid and meta_activo():
         try:
             procesar_aprobaciones(cid)
@@ -1251,7 +2088,9 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
         log("Solo se publicaron las aprobadas (no se buscaron noticias nuevas).")
         return []
     historial = cargar_historial()
-    urls_publicadas = {u for h in historial for u in h.get("urls", [])}
+    # Solo se dejan de leer las noticias que ya salieron en REEL: las que salieron solo en imagen siguen
+    # disponibles para un reel después (Carlos: que un reel que puede ser viral no se pierda por eso)
+    urls_publicadas = {u for h in historial if h.get("reel") for u in h.get("urls", [])}
 
     log("Leyendo medios…")
     items = leer_medios(urls_publicadas)
@@ -1269,18 +2108,59 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
     usadas = {"urls": {h["foto"] for h in recientes if h.get("foto")},
               "huellas": {h["huella"] for h in recientes if h.get("huella")}}
 
+    # Una noticia que ya salió en REEL no vuelve a salir después en imagen (al revés sí se vale: Carlos, 6/12/2026)
+    hace2d = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=2)
+    reels_recientes = [h for h in historial if h.get("reel") and dt.datetime.fromisoformat(h["fecha"]) > hace2d]
+    urls_reel = {u for h in reels_recientes for u in h.get("urls", [])}
+    palabras_reel = [_palabras_clave(h.get("tema", "") + " " + h.get("titulo", "")) for h in reels_recientes]
+
+    imagenes_recientes = [h for h in historial if not h.get("reel") and dt.datetime.fromisoformat(h["fecha"]) > hace2d]
+    urls_img = {u for h in imagenes_recientes for u in h.get("urls", [])}
+    palabras_img = [_palabras_clave(h.get("tema", "") + " " + h.get("titulo", "")) for h in imagenes_recientes]
+
+    def _parecida(noticia, urls, palabras):
+        if {g["link"] for g in noticia["grupo"]} & urls:
+            return True
+        p = _palabras_clave(noticia["tema"] + " " + " ".join(g["titulo"] for g in noticia["grupo"][:2]))
+        return any(len(p & r) >= 2 and len(p & r) / max(1, min(len(p), len(r))) >= 0.25 for r in palabras)
+
+    def ya_salio_en_reel(noticia):
+        return _parecida(noticia, urls_reel, palabras_reel)
+
+    def ya_salio_en_imagen(noticia):  # las que salieron en imagen siguen en la lista solo para el reel
+        return _parecida(noticia, urls_img, palabras_img)
+
     hechas = []
-    for noticia in candidatas:
+    for noticia in ([] if REEL_MUESTRA else candidatas):  # en las muestras de reel solo se hace el reel
         if len(hechas) >= cantidad:
             break
+        if ya_salio_en_reel(noticia):
+            log(f"\n→ {noticia['tema']}: ya salió en reel, no se publica en imagen")
+            contar("ya salió en reel")
+            continue
+        if ya_salio_en_imagen(noticia):
+            log(f"\n→ {noticia['tema']}: ya salió en imagen (queda disponible para reel)")
+            continue
         if time.time() - inicio > LIMITE_SEGUNDOS:
             log("\nSe acabó el tiempo de esta ronda; lo demás queda para la próxima.")
             break
         log(f"\n→ {noticia['tema']}")
         directos = [g for g in noticia["grupo"] if g["directo"]][:4]
-        with ThreadPoolExecutor(max_workers=4) as ex:
-            leidos = list(ex.map(leer_articulo, [g["link"] for g in directos]))
-        articulos = [{**g, **art} for g, art in zip(directos, leidos)]
+        articulos = leer_noticia(noticia)
+        # Las sacadas de una portada no traen hora: si el artículo dice que es de anteayer o antes, no sirve
+        hoy_rd = ahora_rd().date()
+        viejos = [a for a in articulos if not a["fecha"] and a.get("publicada")
+                  and (hoy_rd - a["publicada"]).days > 1]
+        if viejos:
+            for a in viejos:
+                log(f"    {a['medio']}: es del {a['publicada'].strftime('%d/%m')}, muy vieja, no se usa")
+            articulos = [a for a in articulos if a not in viejos]
+            links_viejos = {a["link"] for a in viejos}
+            vigentes = {g["medio"].lower() for g in noticia["grupo"] if g["link"] not in links_viejos}
+            if not articulos or len(vigentes) < 2:
+                log("    sin la vieja ya no sale en 2 medios, se salta")
+                contar("noticia vieja")
+                continue
         if not any(len(a["texto"]) >= 300 for a in articulos):
             log("    sin texto suficiente, se salta")
             contar("no se pudo leer el artículo")
@@ -1318,7 +2198,9 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
             titulo=nota["titulo"], categoria=nota["categoria"], foto=ruta_foto, foco=0.5,
             logo=None, sin_logo=False, alerta=nota["alerta"], urgente=nota["urgente"],
             credito=None, dato=None, dato_sub=None, salida=ruta_img))
-        ruta_video, dur = None, 0  # Código Actual publica solo la imagen
+        # El reel ya no sale de cada noticia: al final de la ronda se busca, entre las noticias del momento,
+        # la que tenga VIDEO REAL (reel_de_la_ronda).
+        ruta_video, dur, en_taller = None, 0, False
         with open(os.path.join(SALIDA, f"noticia{n}.txt"), "w", encoding="utf-8") as f:
             f.write(nota["titulo_limpio"] + "\n\n" + nota["pie"] + "\n\nGUION:\n" + nota["guion"] + "\n")
         log(f"    ✔ {nota['titulo_limpio']} ({time.time() - inicio:.0f} s)")
@@ -1327,28 +2209,55 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
         # Se manda enseguida, sin esperar a la otra noticia
         if not sin_enviar:
             enviados = enviar(cid, nota, n, ruta_img, ruta_video, dur)
+            if REEL_MUESTRA:
+                _responder(cid, enviados[-1]["message_id"],
+                           ("🎬 Reel de muestra: no se publicó nada en Facebook, Instagram ni TikTok."
+                            if ruta_video else f"⚠️ El reel de muestra no salió: {nota.get('reel_error', 'sin detalle')}")
+                           + aviso_video(nota))
+                continue
             publicado = {}
             if meta_activo() and not APROBAR:
                 log("    publicando en Facebook e Instagram…")
                 lineas, publicado = publicar_noticia(ruta_img, ruta_video, nota["pie"], historial,
-                                                     nota.get("titulo_limpio"))
+                                                     nota.get("titulo_limpio"), noticia.get("carril", "ambos"),
+                                                     noticia.get("viral", 5))
+                if nota.get("reel_error"):
+                    lineas.append(f"⚠️ El reel no salió (se publicó solo la imagen): {nota['reel_error'][:250]}")
+                elif ruta_video:
+                    lineas.append(aviso_video(nota).strip())
                 _responder(cid, enviados[0]["message_id"], "\n".join(lineas))
             historial.append({
+                "reel": bool(ruta_video) or en_taller,
                 **publicado,
                 "fecha": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                 "tema": noticia["tema"], "titulo": nota["titulo_limpio"],
                 "urls": [g["link"] for g in noticia["grupo"] if g["directo"]],
                 "foto": url_foto, "huella": huella_foto, "figuras": noticia.get("figuras", []),
+                "video": (nota.get("clip") or {}).get("url"),
+                "carril": noticia.get("carril"), "viral": noticia.get("viral"),
             })
             guardar_historial(historial)
 
-    if not hechas and not sin_enviar:
+    # Reel de la ronda: entre las noticias del momento, la que tenga VIDEO REAL
+    if not sin_enviar and candidatas:
+        hacer, motivo = quiere_reel({}, historial)
+        if hacer:
+            try:
+                reel_de_la_ronda(candidatas, historial, cid)
+            except Exception as e:  # noqa: BLE001
+                log(f"\nEl reel de la ronda falló: {e}")
+                traceback.print_exc()
+        elif motivo:
+            log(f"\nSin reel en esta ronda: {motivo}")
+
+    if not hechas and not sin_enviar and not REEL_MUESTRA:
         directos = sum(1 for i in items if i["directo"])
         detalle = "\n".join(f"• {k}: {v}" for k, v in sorted(MOTIVOS.items(), key=lambda x: -x[1]))
         tg("sendMessage", data={"chat_id": cid, "text":
-            f"{MARCA} · ronda de las {ahora_rd().strftime('%I:%M %p')}: no encontré noticias nuevas "
+            f"Código Actual · ronda de las {ahora_rd().strftime('%I:%M %p')}: no encontré noticias nuevas "
             "confirmadas en 2 medios y con foto limpia. Pruebo otra vez en la próxima ronda.\n\n"
             f"Leí {directos} titulares nuevos."
+            + (f" No respondieron: {', '.join(FALLIDOS)}." if FALLIDOS else "")
             + (f" Noticias descartadas y por qué:\n{detalle}" if detalle else
                " Ninguna noticia salió en 2 medios a la vez.")})
     if not sin_enviar:
@@ -1366,12 +2275,14 @@ def main():
                    help="solo publica las noticias ya aprobadas, sin buscar nuevas")
     a = p.parse_args()
     try:
+        if meta_activo() and not a.sin_enviar:
+            preparar_meta()  # de qué página es el token (y frena si es de otra página)
         ronda(a.cantidad, a.sin_enviar, a.solo_publicar)
     except Exception as e:  # noqa: BLE001
         traceback.print_exc()
         if not a.sin_enviar and os.getenv("TELEGRAM_TOKEN"):
             try:
-                tg("sendMessage", data={"chat_id": chat_id(), "text": f"⚠️ El bot de {MARCA} tuvo un error en esta ronda: {str(e)[:300]}"})
+                tg("sendMessage", data={"chat_id": chat_id(), "text": f"⚠️ El bot de Código Actual tuvo un error en esta ronda: {str(e)[:300]}"})
             except Exception:  # noqa: BLE001
                 pass
         sys.exit(1)

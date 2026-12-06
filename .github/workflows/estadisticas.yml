@@ -1,0 +1,44 @@
+name: Estadisticas
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/estadisticas.yml
+  schedule:
+    # cada lunes a las 5:07 a. m. de RD
+    - cron: "7 9 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ronda
+  cancel-in-progress: false
+
+jobs:
+  estadisticas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Sacar estadísticas
+        env:
+          # META_STATS_TOKEN: token con permisos de estadísticas (si no está, usa el de publicar)
+          META_PAGE_TOKEN: ${{ secrets.META_STATS_TOKEN || secrets.META_PAGE_TOKEN }}
+          META_TOKEN_PAGINA: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+          META_IG_ID: ${{ vars.META_IG_ID }}
+        run: python estadisticas.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "codigoactual-bot"
+          git config user.email "codigoactual-bot@users.noreply.github.com"
+          git pull -q --rebase || true
+          git add estado/estadisticas.json
+          git diff --cached --quiet || (git commit -m "Estadísticas" && git push)

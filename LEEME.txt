@@ -1,27 +1,42 @@
 BOT DE CÓDIGO ACTUAL TV
 =======================
 
-Cada hora, de 7:12 a. m. a 6:12 p. m. (hora de RD), 12 veces al día, el bot:
-  1. Lee medios internacionales en español (BBC Mundo, CNN en Español, DW, France 24, RFI,
-     Euronews, EFE, Europa Press, El País, El Mundo, ABC, 20minutos, Infobae, Clarín, El Tiempo
-     y Vatican News) y escoge la noticia internacional más fuerte que salga en al menos 2 medios.
-  2. Toma una foto limpia de la noticia (descarta las que traen logos o marcas de agua de otros
-     medios, texto encima, menores o sangre).
-  3. Redacta el título y el texto con reglas de periodismo (datos atribuidos, presunción de
-     inocencia, nada inventado) y los hashtags con #CodigoActualTV.
-  4. Arma la imagen con la plantilla negra y naranja y el logo de Código Actual TV.
-  5. La publica sola en la página de Facebook y en Instagram.
-  6. Te manda a Telegram la imagen, el título y un aviso con los enlaces (o el motivo si algo
-     no salió). Si en una ronda no encuentra noticia, te dice por qué.
+Cada hora, de 9:12 a. m. a 10:12 p. m. (hora de RD), 14 veces al día, el bot:
+  1. Lee medios internacionales en español (BBC Mundo, CNN en Español, DW, France 24, RFI, Euronews,
+     EFE, Europa Press, El País, El Mundo, ABC, 20minutos, Infobae, Clarín, El Tiempo y Vatican News).
+  2. Escoge la noticia que más va a dar de qué hablar (olfato viral), confirmada en al menos 2 medios.
+     Le da prioridad a lo que la gente está buscando EN ESE MOMENTO en Google en México, EE. UU.,
+     Colombia, Argentina, España, Perú, Chile y Venezuela, y aprende de lo que de verdad le funcionó a la
+     página (estado/estadisticas.json, que se actualiza solo cada lunes).
+  3. Toma una foto limpia, redacta con reglas de periodismo y arma la imagen negra y naranja.
+  4. Publica la imagen en Facebook, en Instagram (al feed si la noticia es muy fuerte; si no, como
+     historia) y en TikTok, y la página le da "Me gusta".
+  5. REEL: casi cada ronda (hasta 12 al día) busca VIDEO REAL de la noticia (en la propia noticia, TikTok,
+     Facebook, X, YouTube, Instagram). Gemini lo ve, confirma que es del hecho, revisa que no tenga
+     menores, sangre ni material con derechos, y escoge el pedazo más fuerte. Si no hay video que sirva,
+     hace el reel con las fotos de la noticia, voz de locutor y subtítulos. Al final del reel sale la
+     tarjeta «SÍGUENOS». Sale en Facebook, Instagram y TikTok.
+  6. Te manda a Telegram todo, con los enlaces (o el motivo si algo no salió).
 No repite noticias: guarda lo que ya publicó en estado/publicadas.json.
 
-Seguridad: si por error pones el token de Coordenada 18 o de Coordenada 18 Farándula, el bot
-no publica nada y te avisa en Telegram.
+Seguridad: si por error pones el token de Coordenada 18 o de Coordenada 18 Farándula, el bot no publica
+nada y te avisa en Telegram.
 
 SECRETOS (Settings → Secrets and variables → Actions → New repository secret)
-  GEMINI_API_KEY   clave de Gemini (mejor una nueva, de un proyecto nuevo, para no gastar el
-                   cupo de los otros bots)
-  TELEGRAM_TOKEN   token del bot de Telegram de Código Actual (de @BotFather)
-  META_PAGE_TOKEN  token de la página de Facebook de Código Actual TV
+  GEMINI_API_KEY    clave de Gemini (obligatoria)
+  TELEGRAM_TOKEN    token del bot de Telegram de Código Actual (obligatorio)
+  META_PAGE_TOKEN   token de la página de Facebook de Código Actual TV (para publicar)
+  Opcionales:
+  META_STATS_TOKEN  token con los permisos pages_manage_engagement (para el "Me gusta" automático),
+                    read_insights e instagram_manage_insights (para las estadísticas de cada lunes)
+  ZERNIO_API_KEY    clave de Zernio, para publicar en TikTok
+  YT_COOKIES        cookies.txt de una cuenta SECUNDARIA de YouTube (para bajar videos de YouTube)
+  IG_COOKIES        cookies.txt de una cuenta SECUNDARIA de Instagram (para bajar videos de Instagram)
 
-Para cambiar el logo: reemplaza logo_ca.png por otro PNG (se pone arriba a la izquierda).
+VARIABLES (Settings → Secrets and variables → Actions → pestaña Variables), todas opcionales:
+  REELS=no              apaga los reels
+  REELS_MAX_DIA         reels al día (12 si no se pone)
+  IG_IMAGENES=feed      todas las imágenes al feed de Instagram (no como historias); =no, ninguna
+  APROBAR=true          en vez de publicar solo, manda botones a Telegram para aprobar
+
+Para cambiar el logo: reemplaza logo_ca.png por otro PNG.

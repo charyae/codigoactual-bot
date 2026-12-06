@@ -2,26 +2,36 @@ name: Ronda de Código Actual
 
 on:
   schedule:
-    # Cada hora de 7:12 a. m. a 6:12 p. m., hora de RD (11:12 a 22:12 UTC): 12 rondas al día, 1 noticia en cada una.
-    # GitHub a veces atrasa las rondas programadas unos minutos.
-    - cron: "12 11-22 * * *"
+    # Cada hora de 9:12 a. m. a 10:12 p. m., hora de RD (13:12 a 02:12 UTC): 14 rondas al día.
+    # Cubre la tarde y la noche de México, EE. UU. y Centroamérica (8:12 p. m. en México es la última).
+    # GitHub a veces atrasa las rondas unos minutos.
+    - cron: "12 13-23 * * *"
+    - cron: "12 0-2 * * *"
   workflow_dispatch:
     inputs:
       cantidad:
         description: "Cuántas noticias preparar en esta ronda"
         default: "1"
+      solo_publicar:
+        description: "Solo publicar ya lo que aprobaste (sin buscar noticias nuevas)"
+        type: boolean
+        default: false
+      reel_muestra:
+        description: "Reel de muestra: lo manda solo a Telegram, sin publicar nada"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
-  group: ronda-codigo-actual
+  group: ronda
   cancel-in-progress: false
 
 jobs:
   ronda:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
@@ -31,25 +41,56 @@ jobs:
           cache: pip
 
       - name: Instalar
-        run: pip install -r requirements.txt
+        run: |
+          # GitHub cambió sus máquinas a Ubuntu 26.04: si no trae ffmpeg (para el reel), se instala
+          if ! ffmpeg -version >/dev/null 2>&1 || ! ffprobe -version >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -1
+          pip install -r requirements.txt
 
-      - name: Preparar y publicar la noticia
+      - name: Preparar y mandar las noticias
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_STATS_TOKEN: ${{ secrets.META_STATS_TOKEN }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          TIKTOK_MAX_DIA: ${{ vars.TIKTOK_MAX_DIA }}
           META_PAGE_ID: ${{ vars.META_PAGE_ID }}
           META_IG_ID: ${{ vars.META_IG_ID }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           CANTIDAD: ${{ inputs.cantidad || '1' }}
+          SOLO_PUBLICAR: ${{ inputs.solo_publicar && 'true' || 'false' }}
+          REEL_MUESTRA: ${{ inputs.reel_muestra && 'true' || 'false' }}
+          REELS: ${{ vars.REELS }}
+          REELS_MAX_DIA: ${{ vars.REELS_MAX_DIA }}
+          IG_IMAGENES: ${{ vars.IG_IMAGENES }}
+          REEL_FOTOS: ${{ vars.REEL_FOTOS }}
+          APROBAR: ${{ vars.APROBAR }}
+          # opcionales: sesión de una cuenta SECUNDARIA (cookies.txt) para bajar videos de YouTube e Instagram
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+          IG_COOKIES: ${{ secrets.IG_COOKIES }}
         run: python bot.py
+
+      # En los reels de muestra: la hoja de cuadros del reel y su texto quedan en la rama "muestras"
+      - name: Guardar la muestra
+        if: always() && inputs.reel_muestra
+        run: |
+          mkdir -p /tmp/muestra
+          cp salida/hoja*.jpg salida/noticia*.txt /tmp/muestra/ 2>/dev/null || true
+          [ -n "$(ls -A /tmp/muestra)" ] || exit 0
+          cd /tmp/muestra
+          git init -q -b muestras
+          git add -A
+          git -c user.name="codigoactual-bot" -c user.email="codigoactual-bot@users.noreply.github.com" commit -qm "Muestra"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" muestras
 
       - name: Guardar historial (para no repetir noticias)
         if: always()
         run: |
-          mkdir -p estado
           git config user.name "codigoactual-bot"
           git config user.email "codigoactual-bot@users.noreply.github.com"
           git add estado/
-          git diff --cached --quiet || (git commit -m "Historial de la ronda" && git push)
+          git diff --cached --quiet || (git commit -m "Historial de la ronda" && (git push || (git pull -q --rebase && git push)))

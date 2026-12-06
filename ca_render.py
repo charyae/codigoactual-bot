@@ -260,3 +260,35 @@ if __name__ == "__main__":
     p.add_argument("--dato-sub", dest="dato_sub")
     p.add_argument("--salida", default="noticia.png")
     print(render(p.parse_args()))
+
+
+# ----------------------------------------------------------------------------- piezas para los reels
+NAVY_R = NEGRO_R  # los módulos de reels (los mismos de Coordenada 18) piden NAVY_L / NAVY_R
+
+
+def banda_reel(ancho, alto):
+    """Banda negra con degradado y la franja rojo-naranja arriba (como en la imagen)."""
+    banda = Image.new("RGBA", (ancho, alto))
+    db = ImageDraw.Draw(banda)
+    for x in range(ancho):
+        t = x / ancho
+        db.line([(x, 0), (x, alto)], fill=tuple(int(NEGRO_L[i] * (1 - t) + NEGRO_R[i] * t) for i in range(3)) + (255,))
+        db.line([(x, 0), (x, 9)], fill=tuple(int(ROJO[i] * (1 - t) + NARANJA[i] * t) for i in range(3)) + (255,))
+    return banda
+
+
+def pestana_reel(lienzo, tx0, ty0, cat, fc, th, sk, relleno):
+    """Pestaña de categoría con degradado rojo-naranja y letra blanca (como en la imagen)."""
+    wc = ancho_txt(fc, cat, 2.2)
+    tx1 = tx0 + wc + 2 * relleno
+    pest = Image.new("RGBA", (int(tx1 - tx0 + sk + 2), th))
+    dp = ImageDraw.Draw(pest)
+    for x in range(pest.width):
+        t = x / max(1, pest.width - 1)
+        dp.line([(x, 0), (x, th)], fill=tuple(int(ROJO[i] * (1 - t) + NARANJA[i] * t) for i in range(3)) + (255,))
+    forma = Image.new("L", pest.size, 0)
+    ImageDraw.Draw(forma).polygon([(sk, 0), (pest.width - 1, 0), (pest.width - 1 - sk, th), (0, th)], fill=255)
+    lienzo.paste(pest, (int(tx0), int(ty0)), forma)
+    d = ImageDraw.Draw(lienzo)
+    dibujar_txt(d, tx0 + relleno + sk / 2, ty0 + (th - fc.size) / 2 - 2, cat, fc, BLANCO, 2.2)
+    return d
