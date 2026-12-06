@@ -2,25 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-29T12:00:31+00:00",
-  "tema": "España acude a las urnas en unas elecciones generales clave para definir el futuro del Gobierno",
-  "titulo": "Más de 38 millones de españoles votan en elecciones generales que definirán el futuro del Gobierno",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o?at_medium=RSS&at_campaign=rss",
-   "https://www.dw.com/es/38-millones-de-votantes-están-llamados-a-decidir-el-futuro-de-españa/live-80089302?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/europa/20261129-en-directo-espa%C3%B1a-vota-en-unas-elecciones-que-ponen-en-juego-la-continuidad-de-s%C3%A1nchez",
-   "https://elpais.com/internacional/2026-11-29/espana-marca-el-inicio-de-un-superciclo-electoral-en-europa.html",
-   "https://www.clarin.com/mundo/elecciones-espana-2026-vivo-abrieron-urnas-define-futuro-gobierno-pedro-sanchez_0_t4YgV7K3u0.html",
-   "https://www.eltiempo.com/mundo/europa/elecciones-en-espana-pedro-sanchez-fue-el-primer-candidato-en-votar-y-pidio-una-participacion-historica-el-mayor-de-los-poderes-es-el-voto-3605303",
-   "https://www.eltiempo.com/mundo/europa/inician-las-elecciones-generales-en-espana-mas-de-38-millones-de-ciudadanos-elegiran-a-los-nuevos-integrantes-del-congreso-y-el-senado-3605302"
-  ],
-  "foto": "https://s.france24.com/media/display/3344276a-ebea-11f1-89a4-174dac1c1bf0/w:1024/p:16x9/2026-11-29T114209Z-451596209-RC2KXOAS07ZF-RTRMADP-3-SPAIN-ELECTION.jpg",
-  "huella": "c64d59717263e3e3",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-29T13:14:07+00:00",
   "tema": "China advierte que la 'reunificación' con Taiwán es 'inevitable' tras los comicios locales",
   "titulo": "China advierte que la reunificación con Taiwán es inevitable tras comicios locales",
@@ -870,6 +851,20 @@
   ],
   "foto": "https://images.euronews.com/articles/stories/10/02/24/14/1200x675_cmsv2_08b63ea5-5773-5fd7-ab8e-df743714a3ef-10022414.jpg",
   "huella": "0f0f2b3e1927cf5f",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T13:12:05+00:00",
+  "tema": "Ataque con drones de Ucrania a una planta química cerca de Moscú",
+  "titulo": "Ucrania atacó con drones una planta química vinculada a misiles cerca de Moscú",
+  "urls": [
+   "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.elmundo.es/internacional/2026/12/06/6b1515f8e4d4d85b168b459d.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/a6add9799ccf6994e33c43ae7738cd11/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965450943077.jpg",
+  "huella": "764f4e88b0e4c498",
   "figuras": []
  }
 ]
