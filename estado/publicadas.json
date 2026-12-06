@@ -2,21 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-29T20:07:08+00:00",
-  "tema": "Suizos avalan en referéndum flexibilizar las exportaciones de armas y rechazan subir el IVA para pensiones",
-  "titulo": "Suiza aprueba en un referéndum flexibilizar las exportaciones de armas a 36 países socios",
-  "urls": [
-   "https://www.dw.com/es/suizos-avalan-en-referéndum-flexibilizar-las-exportaciones-de-armas/a-80092446?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.elmundo.es/internacional/2026/11/29/6b0c6492fc6c83286c8b4576.html",
-   "https://www.20minutos.es/internacional/suiza-rechaza-referendum-subir-iva-para-financiar-una-paga-extra-los-jubilados_7067245_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/3a94a721295b8438dd7536ccef7f53a2/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959748234897.jpg",
-  "huella": "4f4e1a2e2ab26a6a",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-29T20:59:01+00:00",
   "tema": "Resultados de las elecciones generales en España con el PP y Vox a la cabeza",
   "titulo": "Elecciones generales en España: el PP lidera el recuento y buscaría la mayoría con Vox",
@@ -916,6 +901,24 @@
   ],
   "foto": "https://www.clarin.com/img/2018/07/28/SkSpdSnNQ_1256x620__1.jpg",
   "huella": "2939190804060602",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T20:54:44+00:00",
+  "tema": "Tormentas y deslizamientos de tierra dejan cinco niños muertos en Ecuador",
+  "titulo": "Cinco hermanos mueren soterrados por un deslizamiento en Ecuador debido a lluvias",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-mueren-cinco-ninos-deslizamiento-tierra-tormentas-ecuador-20261206212934.html",
+   "https://www.clarin.com/mundo/tragedia-ecuador-hermanos-incluido-bebe-murieron-deslizamiento-tierras-provocado-nino_0_BN47uwgHrb.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/06/iWAvjbfnd_2000x1500__1.jpg",
+  "huella": "59b1953c2e2f1b03",
   "figuras": [],
   "video": null,
   "carril": "ambos",
