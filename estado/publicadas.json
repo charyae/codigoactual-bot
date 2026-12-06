@@ -2,20 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-29T22:01:23+00:00",
-  "tema": "Israel aprueba la entrada de la Fuerza de Estabilización en Gaza para desarmar a Hamás",
-  "titulo": "Israel aprueba el ingreso de la Fuerza Internacional de Estabilización a Gaza para desarmar a Hamás",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/11/29/6b0c8ff021efa0506d8b4588.html",
-   "https://www.20minutos.es/internacional/israel-aprueba-entrada-fuerza-estabilizacion-gaza-para-desarmar-hamas_7067329_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/ab7926661952608abc08a93d438be0cd/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959856926480.jpg",
-  "huella": "27be6c6cacd46dcd",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-29T22:59:04+00:00",
   "tema": "Donald Trump celebra la derrota electoral de Pedro Sánchez en España",
   "titulo": "Líderes internacionales reaccionan a la derrota de Pedro Sánchez y la victoria de la derecha en España",
@@ -938,6 +924,24 @@
   "figuras": [],
   "video": "https://x.com/ben_williams_wx/status/2129578937650970746",
   "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T22:52:20+00:00",
+  "tema": "Masacre de 80 personas en Nigeria por conflicto entre agricultores y pastores",
+  "titulo": "Al menos 80 muertos deja una serie de ataques armados en aldeas del centro de Nigeria",
+  "urls": [
+   "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-rdf",
+   "https://elpais.com/internacional/2026-12-06/decenas-de-personas-son-asesinadas-en-el-centro-de-nigeria-por-el-conflicto-entre-agricultores-y-pastores.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/3OBA4CAHQNIVTDRKUPWTQRBIVE.jpg?auth=11c0dd0c3440d0075b4b9729223047056105b2560929b955593ec299f5d1c7c9",
+  "huella": "0f9f9f87978a8e9c",
+  "figuras": [],
+  "video": null,
   "carril": "ambos",
   "viral": 8
  }
