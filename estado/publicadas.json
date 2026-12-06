@@ -2,21 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-29T13:14:07+00:00",
-  "tema": "China advierte que la 'reunificación' con Taiwán es 'inevitable' tras los comicios locales",
-  "titulo": "China advierte que la reunificación con Taiwán es inevitable tras comicios locales",
-  "urls": [
-   "https://www.dw.com/es/el-gobierno-de-china-advierte-que-reunificación-con-taiwán-es-inevitable-tras-los-comicios-locales/a-80088947?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.elmundo.es/internacional/2026/11/29/6b0bae5fe4d4d8126d8b456e.html",
-   "https://www.infobae.com/america/mundo/2026/11/29/tras-las-elecciones-en-taiwan-el-regimen-chino-advirtio-que-la-reunificacion-con-la-isla-es-inevitable/"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/59144b70d82d824dfe3ab1b5715e49e1/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959274840779.jpg",
-  "huella": "2020b0506e27a595",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-29T14:19:58+00:00",
   "tema": "Ataque masivo de Ucrania a Rusia con un millar de drones que alcanza una planta química",
   "titulo": "Ucrania lanza más de mil drones contra territorio ruso y alcanza una planta química",
@@ -865,6 +850,21 @@
   ],
   "foto": "https://e01-phantom-elmundo.uecdn.es/a6add9799ccf6994e33c43ae7738cd11/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965450943077.jpg",
   "huella": "764f4e88b0e4c498",
+  "figuras": []
+ },
+ {
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T14:18:52+00:00",
+  "tema": "Ataque armado a proyecto minero en Pakistán deja varios muertos",
+  "titulo": "Confirman ocho muertos tras un ataque insurgente en un yacimiento minero en Pakistán",
+  "urls": [
+   "https://www.dw.com/es/minera-barrick-confirma-8-muertos-tras-ataque-al-proyecto-en-pakistán/a-80151891?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-eeuu-condena-cobarde-ataque-terrorista-contra-mina-oro-pakistan-agradece-intervencion-ejercito-20261206091222.html",
+   "https://www.elmundo.es/internacional/2026/12/06/6b15565521efa0042e8b4582.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/109846ad944d46a1c05b0c256f781c24/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965601161248.jpg",
+  "huella": "4b8a8696e3e1069e",
   "figuras": []
  }
 ]
