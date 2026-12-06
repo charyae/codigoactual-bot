@@ -2,20 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-29T16:59:15+00:00",
-  "tema": "Pakistán enviará tropas a Arabia Saudí para reforzar su defensa tras los ataques de los hutíes",
-  "titulo": "Pakistán desplegará tropas para defender Arabia Saudí tras nueva oleada de ataques hutíes",
-  "urls": [
-   "https://es.euronews.com/2026/11/29/pakistan-desplegara-tropas-para-defender-arabia-saudi-tras-una-nueva-oleada-de-ataques-con",
-   "https://www.elmundo.es/internacional/2026/11/29/6b0c4481e85ece0f428b4570.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/484da60e246b5f1a86da2a59232e1cf4/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959666381022.jpg",
-  "huella": "793f35b9d971ccc6",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-29T17:58:53+00:00",
   "tema": "Histórica y masiva participación en las elecciones generales en España",
   "titulo": "España registra récord histórico de participación en unas elecciones generales muy polarizadas",
@@ -871,5 +857,45 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-06T17:52:55+00:00",
+  "tema": "Hallan restos humanos de surfista atacado por un tiburón en Australia",
+  "titulo": "Policía de Australia halla restos humanos tras ataque de tiburón a un surfista",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/06/6b15250a21efa0c9278b4583.html",
+   "https://www.20minutos.es/internacional/hallan-restos-humanos-durante-busqueda-surfista-atacado-por-un-tiburon-australia_7070376_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/d7049c5654fe6c023c9819c027974783/crop/147x98/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965487180579.jpg",
+  "huella": "4f4f333f3f656467",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-06T17:59:03+00:00",
+  "tema": "Israel confirma que mató al jefe del brazo militar de Hamás en Gaza",
+  "titulo": "Ataque aéreo de Israel en la Franja de Gaza mata a Nafez Sabih, jefe militar de Hamás",
+  "urls": [
+   "https://www.dw.com/es/israel-mata-a-líder-del-brazo-armado-de-hamás-en-el-norte-de-gaza/a-80152204?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/oriente-medio/20261206-israel-anuncia-haber-asesinado-al-jefe-militar-de-ham%C3%A1s-en-gaza",
+   "https://es.euronews.com/2026/12/06/israel-confirma-la-muerte-del-jefe-militar-de-hamas-en-gaza",
+   "https://www.europapress.es/internacional/noticia-ejercito-israeli-anuncia-muerte-jefe-brazo-militar-hamas-franja-gaza-20261206094055.html",
+   "https://www.20minutos.es/internacional/ejercito-israeli-anuncia-muerte-jefe-brazo-militar-hamas-franja-gaza_7070294_0.html",
+   "https://www.clarin.com/mundo/israel-mato-jefe-militar-hamas-gaza-asumido-cargo-mayo_0_ymxFxBPfk6.html",
+   "https://www.eltiempo.com/mundo/medio-oriente/israel-mata-al-jefe-del-brazo-armado-de-hamas-en-un-ataque-en-gaza-que-tambien-dejo-cinco-muertos-entre-ellos-dos-ninos-3607374"
+  ],
+  "figuras": [],
+  "video": "https://www.europapress.es/internacional/noticia-ejercito-israeli-anuncia-muerte-jefe-brazo-militar-hamas-franja-gaza-20261206094055.html",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
