@@ -2,21 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-29T22:59:04+00:00",
-  "tema": "Donald Trump celebra la derrota electoral de Pedro Sánchez en España",
-  "titulo": "Líderes internacionales reaccionan a la derrota de Pedro Sánchez y la victoria de la derecha en España",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/11/29/6b0c9ed2fdddff914d8b458b.html",
-   "https://www.20minutos.es/internacional/trump-se-alegra-derrota-sanchez-hoy-es-un-buen-dia-hizo-un-trabajo-terrible-se-merecia-perder_7067345_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/trump-celebro-la-derrota-de-pedro-sanchez-en-las-elecciones-de-espana-hizo-un-trabajo-horrible-se-lo-merece-3605388"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/22befe45fed6ab881a880526e570b631/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/29/17959891366044.jpg",
-  "huella": "4422303029ccecc0",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-30T12:19:41+00:00",
   "tema": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral en España",
   "titulo": "Pedro Sánchez renuncia a la jefatura del PSOE y no asumirá su escaño tras la derrota electoral",
@@ -944,5 +929,22 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-06T23:54:24+00:00",
+  "tema": "Destrozos y heridos por tornados en el sur de EE. UU.",
+  "titulo": "Varios tornados dejan daños materiales, cortes de luz y heridos en el sur de EE. UU.",
+  "urls": [
+   "https://www.20minutos.es/internacional/varios-tornados-causan-destrozos-estados-sur-eeuu_7070423_0.html",
+   "https://www.clarin.com/mundo/destrozos-decenas-heridos-tornado-sur-estados-unidos-miles-usuarios-luz_0_m3tc2gfzQL.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
