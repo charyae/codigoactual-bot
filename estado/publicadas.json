@@ -2,42 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-30T18:15:02+00:00",
-  "tema": "Terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
-  "titulo": "Un terremoto de magnitud 6,8 sacude el sur de México sin dejar víctimas ni daños graves",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
-   "https://www.europapress.es/internacional/noticia-registrado-terremoto-magnitud-68-sur-mexico-20261130151022.html",
-   "https://www.20minutos.es/internacional/un-terremoto-magnitud-6-8-sacude-estado-chiapas-sur-mexico_7067681_0.html",
-   "https://www.clarin.com/mundo/terremoto-mexico-sismo-magnitud-68-chiapas-activo-alertas_0_4Eo4gFVIPz.html",
-   "https://www.eltiempo.com/mundo/mexico/videos-del-terremoto-de-magnitud-6-8-en-mexico-asi-se-vivio-el-movimiento-telurico-que-sacudio-al-pais-3605535",
-   "https://www.eltiempo.com/mundo/mexico/reportan-temblor-en-mexico-de-magnitud-6-8-este-lunes-30-de-noviembre-conozca-el-epicentro-y-los-detalles-del-sismo-3605508"
-  ],
-  "foto": "https://www.clarin.com/img/2026/11/30/Y0Gocq7NV_2000x1500__1.jpg",
-  "huella": "98d95e52430b8b83",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-11-30T20:13:53+00:00",
-  "tema": "El conservador Ulf Kristersson es reelegido primer ministro de Suecia con el apoyo de la ultraderecha",
-  "titulo": "El conservador Ulf Kristersson revalida su mandato en Suecia con la abstención de la ultraderecha",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-ulf-kristersson-revalida-mandato-primer-ministro-suecia-gracias-abstencion-ultraderecha-20261130150433.html",
-   "https://elpais.com/internacional/2026-11-30/el-conservador-ulf-kristersson-es-reelegido-primer-ministro-en-suecia-tras-el-fracaso-del-centroizquierda-para-formar-gobierno.html",
-   "https://www.elmundo.es/internacional/2026/11/30/6b0d7f39e85eceb6558b458c.html",
-   "https://www.abc.es/internacional/conservadores-reeditan-gobierno-suecia-tras-fracaso-socialdemocrata-20261130142806-nt.html",
-   "https://www.abc.es/internacional/conservador-kristersson-retoma-poder-suecia-apoyado-derecha-20261130153714-nt.html",
-   "https://www.20minutos.es/internacional/conservador-ulf-kristersson-reelegido-como-primer-ministro-suecia-con-abstencion-ultraderecha_7067653_0.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261130150433_1200.jpg",
-  "huella": "c9495d993db7978d",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-30T21:03:17+00:00",
   "tema": "Detienen a 14 atletas franceses en Chile por daños en un sitio arqueológico en Atacama",
   "titulo": "Detienen a 14 atletas franceses en Chile por presunta profanación en el desierto de Atacama",
@@ -983,5 +947,43 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-07T21:02:14+00:00",
+  "tema": "Multimillonario francés Vincent Bolloré es abofeteado por un desconocido al llegar a su juicio por corrupción",
+  "titulo": "Abofetean al magnate Vincent Bolloré a su llegada a un tribunal en París",
+  "urls": [
+   "https://www.france24.com/es/video/20261207-vincent-bollor%C3%A9-es-abofeteado-al-entrar-en-el-tribunal-de-par%C3%ADs",
+   "https://www.rfi.fr/es/francia/20261207-el-multimillonario-vincent-bollor%C3%A9-comparece-ante-la-justicia-por-sospechas-de-corrupci%C3%B3n-en-togo",
+   "https://www.elmundo.es/internacional/2026/12/07/6b16aa39fc6c83c7268b4596.html",
+   "https://www.abc.es/internacional/hombre-abofetea-millonario-frances-vincent-bollore-juicio-20261207185633-nt.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/4aa3ede555555a02bddc0e2e1adc8cf2/f/webp/assets/multimedia/imagenes/2026/12/07/17966475355315.jpg",
+  "huella": "3337667a72633b3a",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-07T21:03:27+00:00",
+  "tema": "Donald Trump amenaza con retirar tropas de la OTAN y cortar toda la ayuda militar a Ucrania",
+  "titulo": "Trump amenaza con retirar tropas y cortar ayuda si ocurre un cierre de gobierno",
+  "urls": [
+   "https://www.dw.com/es/trump-amenaza-con-reducción-de-tropas-y-de-ayuda-a-ucrania/a-80163365?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-trump-avisa-tendra-retirar-fuerzas-otan-cortar-ayuda-kiev-si-gobierno-cierra-cinco-dias-20261207195719.html",
+   "https://www.20minutos.es/internacional/trump-amenaza-con-retirar-las-tropas-europa-otan-ucrania-asia-si-congreso-eeuu-no-aprueba-los-presupuestos_7070641_0.html"
+  ],
+  "figuras": [],
+  "video": "https://x.com/TrumpTruthOnX/status/2130005586981032087",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
