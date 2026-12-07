@@ -946,5 +946,26 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-07T01:24:54+00:00",
+  "tema": "Estados Unidos admite que derribó por error uno de sus propios cazas F-16 en el Golfo Pérsico",
+  "titulo": "El CENTCOM confirma que un caza F-16 estadounidense fue derribado por error cerca del estrecho de Ormuz",
+  "urls": [
+   "https://www.dw.com/es/ee-uu-derriba-por-error-uno-de-sus-propios-cazas-f-16-cerca-de-ormuz/a-80154222?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-eeuu-confirma-derribo-fuego-amigo-16-golfo-persico-20261206214019.html",
+   "https://www.elmundo.es/internacional/2026/12/06/6b15e1f7e4d4d8b6368b4572.html",
+   "https://www.20minutos.es/internacional/eeuu-confirma-derribo-fuego-amigo-f16-golfo-persico_7070424_0.html",
+   "https://www.clarin.com/mundo/estados-unidos-admitio-caza-f-16-derribado-ormuz-atacado-error-propias-fuerzas_0_hPCRDFpfWo.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261206214019_1200.jpg",
+  "huella": "c3144d69e4f879fe",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
