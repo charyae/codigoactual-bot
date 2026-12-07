@@ -2,23 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-30T12:19:41+00:00",
-  "tema": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral en España",
-  "titulo": "Pedro Sánchez renuncia a la jefatura del PSOE y no asumirá su escaño tras la derrota electoral",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss",
-   "https://www.dw.com/es/pedro-sánchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral/a-80096519?maca=spa-rss-sp-all-1122-rdf",
-   "https://f24.my/CJbK",
-   "https://www.france24.com/es/europa/20261130-pedro-s%C3%A1nchez-dimite-como-l%C3%ADder-del-psoe-y-no-ser%C3%A1-diputado-tras-la-derrota-electoral-en-espa%C3%B1a",
-   "https://www.eltiempo.com/mundo/europa/pedro-sanchez-dimite-como-secretario-general-de-los-socialistas-espanoles-tras-la-derrota-electoral-3605457"
-  ],
-  "foto": "https://s.france24.com/media/display/ed0014cc-ecb0-11f1-8752-2196f73d5710/w:1024/p:16x9/FOTO-PORTADA-ESPANA-PSOE-PEDRO-SANCHEZ.jpg",
-  "huella": "1f0b0f0d4f072b2f",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-30T14:35:52+00:00",
   "tema": "Nicolas Sarkozy es condenado a cinco años de prisión tras ser declarado culpable en el caso de financiación libia",
   "titulo": "Tribunal de París condena al expresidente Nicolas Sarkozy a cinco años de prisión",
@@ -981,6 +964,26 @@
   ],
   "foto": "https://www.infobae.com/resizer/v2/OMR4V5QFEJHMBDOVADGHC7IJEM.JPG?auth=eef0af6e4903c6120483495e8cd29b4eb2474fd9a904dbd52184e82fe739f22e&smart=true&width=1200&height=630&quality=85",
   "huella": "060ece8eceefa727",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-07T14:34:29+00:00",
+  "tema": "El piloto desaparecido en los Everglades tras sobrevolar La Habana es hallado a salvo",
+  "titulo": "Aparece a salvo el piloto canadiense que sobrevoló La Habana con panfletos tras estrellarse en los Everglades",
+  "urls": [
+   "https://www.dw.com/es/desaparece-en-los-everglades-el-piloto-que-sobrevoló-la-habana/a-80154298?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.elmundo.es/internacional/2026/12/07/6b160f5ce9cf4a62288b4593.html",
+   "https://www.clarin.com/mundo/piloto-lanzo-panfletos-cuba-reportado-desaparecido-volaba-avioneta-florida_0_n5WfZLIB24.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/desaparece-piloto-canadiense-que-lanzo-panfletos-sobre-la-habana-su-avioneta-se-estrello-en-los-everglades-florida-3607519"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/9c46424fa36a04954d7c93691b0b1e1e/crop/0x0/1080x720/f/webp/assets/multimedia/imagenes/2026/12/07/17966078848109.jpg",
+  "huella": "8f969b9999a32561",
   "figuras": [],
   "video": null,
   "carril": "ambos",
