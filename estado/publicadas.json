@@ -967,5 +967,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-07T03:09:20+00:00",
+  "tema": "Jefe de la CIA advierte a Cuba con una posible operación militar al estilo Venezuela",
+  "titulo": "Director de la CIA advierte a Cuba que evite la misma suerte de Nicolás Maduro",
+  "urls": [
+   "https://www.france24.com/es/video/20261207-advertencia-o-propaganda-jefe-de-la-cia-amenaza-a-cuba-con-la-misma-operaci%C3%B3n-militar-en-venezuela",
+   "https://www.infobae.com/cuba/2026/12/06/director-de-la-cia-advierte-a-cuba-que-evite-la-suerte-de-nicolas-maduro/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/OMR4V5QFEJHMBDOVADGHC7IJEM.JPG?auth=eef0af6e4903c6120483495e8cd29b4eb2474fd9a904dbd52184e82fe739f22e&smart=true&width=1200&height=630&quality=85",
+  "huella": "060ece8eceefa727",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
