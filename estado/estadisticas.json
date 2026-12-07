@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-06T16:30:32+00:00",
+ "generado": "2026-12-07T10:22:48+00:00",
  "dias": 90,
  "facebook": {
   "pagina": {
    "name": "Codigo Actual TV",
-   "followers_count": 2619,
-   "fan_count": 2619,
+   "followers_count": 2630,
+   "fan_count": 2630,
    "category": "News & media website",
    "id": "1317291454810437"
   },
@@ -16,116 +16,116 @@
      "period": "day",
      "values": [
       {
-       "value": 1006,
-       "end_time": "2026-11-10T08:00:00+0000"
-      },
-      {
-       "value": 1047,
+       "value": 1046,
        "end_time": "2026-11-11T08:00:00+0000"
       },
       {
-       "value": 1056,
+       "value": 1055,
        "end_time": "2026-11-12T08:00:00+0000"
       },
       {
-       "value": 1300,
+       "value": 1299,
        "end_time": "2026-11-13T08:00:00+0000"
       },
       {
-       "value": 1364,
+       "value": 1363,
        "end_time": "2026-11-14T08:00:00+0000"
       },
       {
-       "value": 1655,
+       "value": 1654,
        "end_time": "2026-11-15T08:00:00+0000"
       },
       {
-       "value": 1721,
+       "value": 1720,
        "end_time": "2026-11-16T08:00:00+0000"
       },
       {
-       "value": 1758,
+       "value": 1757,
        "end_time": "2026-11-17T08:00:00+0000"
       },
       {
-       "value": 1944,
+       "value": 1943,
        "end_time": "2026-11-18T08:00:00+0000"
       },
       {
-       "value": 2053,
+       "value": 2052,
        "end_time": "2026-11-19T08:00:00+0000"
       },
       {
-       "value": 2067,
+       "value": 2066,
        "end_time": "2026-11-20T08:00:00+0000"
       },
       {
-       "value": 2078,
+       "value": 2077,
        "end_time": "2026-11-21T08:00:00+0000"
       },
       {
-       "value": 2092,
+       "value": 2091,
        "end_time": "2026-11-22T08:00:00+0000"
       },
       {
-       "value": 2133,
+       "value": 2132,
        "end_time": "2026-11-23T08:00:00+0000"
       },
       {
-       "value": 2368,
+       "value": 2367,
        "end_time": "2026-11-24T08:00:00+0000"
       },
       {
-       "value": 2397,
+       "value": 2396,
        "end_time": "2026-11-25T08:00:00+0000"
       },
       {
-       "value": 2427,
+       "value": 2426,
        "end_time": "2026-11-26T08:00:00+0000"
       },
       {
-       "value": 2435,
+       "value": 2434,
        "end_time": "2026-11-27T08:00:00+0000"
       },
       {
-       "value": 2442,
+       "value": 2441,
        "end_time": "2026-11-28T08:00:00+0000"
       },
       {
-       "value": 2458,
+       "value": 2457,
        "end_time": "2026-11-29T08:00:00+0000"
       },
       {
-       "value": 2488,
+       "value": 2487,
        "end_time": "2026-11-30T08:00:00+0000"
       },
       {
-       "value": 2520,
+       "value": 2519,
        "end_time": "2026-12-01T08:00:00+0000"
       },
       {
-       "value": 2568,
+       "value": 2567,
        "end_time": "2026-12-02T08:00:00+0000"
       },
       {
-       "value": 2591,
+       "value": 2590,
        "end_time": "2026-12-03T08:00:00+0000"
       },
       {
-       "value": 2598,
+       "value": 2597,
        "end_time": "2026-12-04T08:00:00+0000"
       },
       {
-       "value": 2609,
+       "value": 2608,
        "end_time": "2026-12-05T08:00:00+0000"
       },
       {
-       "value": 2619,
+       "value": 2618,
        "end_time": "2026-12-06T08:00:00+0000"
       },
       {
-       "value": 2619,
+       "value": 2630,
        "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+       "value": 2630,
+       "end_time": "2026-12-08T08:00:00+0000"
       }
      ],
      "title": "Lifetime Total Follows",
@@ -138,10 +138,6 @@
      "name": "page_daily_follows_unique",
      "period": "day",
      "values": [
-      {
-       "value": 19,
-       "end_time": "2026-11-10T08:00:00+0000"
-      },
       {
        "value": 42,
        "end_time": "2026-11-11T08:00:00+0000"
@@ -247,8 +243,12 @@
        "end_time": "2026-12-06T08:00:00+0000"
       },
       {
-       "value": 0,
+       "value": 12,
        "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-08T08:00:00+0000"
       }
      ],
      "title": "Daily New Follows",
@@ -261,10 +261,6 @@
      "name": "page_daily_unfollows_unique",
      "period": "day",
      "values": [
-      {
-       "value": 0,
-       "end_time": "2026-11-10T08:00:00+0000"
-      },
       {
        "value": 1,
        "end_time": "2026-11-11T08:00:00+0000"
@@ -372,6 +368,10 @@
       {
        "value": 0,
        "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-08T08:00:00+0000"
       }
      ],
      "title": "Daily New Unfollows",
@@ -384,10 +384,6 @@
      "name": "page_media_view",
      "period": "day",
      "values": [
-      {
-       "value": 16278,
-       "end_time": "2026-11-10T08:00:00+0000"
-      },
       {
        "value": 16220,
        "end_time": "2026-11-11T08:00:00+0000"
@@ -473,7 +469,7 @@
        "end_time": "2026-12-01T08:00:00+0000"
       },
       {
-       "value": 21298,
+       "value": 21299,
        "end_time": "2026-12-02T08:00:00+0000"
       },
       {
@@ -493,8 +489,12 @@
        "end_time": "2026-12-06T08:00:00+0000"
       },
       {
-       "value": 462,
+       "value": 3716,
        "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+       "value": 57,
+       "end_time": "2026-12-08T08:00:00+0000"
       }
      ],
      "title": "Visualizaciones de Facebook",
@@ -507,10 +507,6 @@
      "name": "page_total_media_view_unique",
      "period": "day",
      "values": [
-      {
-       "value": 13968,
-       "end_time": "2026-11-10T08:00:00+0000"
-      },
       {
        "value": 14033,
        "end_time": "2026-11-11T08:00:00+0000"
@@ -616,8 +612,12 @@
        "end_time": "2026-12-06T08:00:00+0000"
       },
       {
-       "value": 390,
+       "value": 3023,
        "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+       "value": 54,
+       "end_time": "2026-12-08T08:00:00+0000"
       }
      ],
      "title": null,
@@ -630,10 +630,6 @@
      "name": "page_post_engagements",
      "period": "day",
      "values": [
-      {
-       "value": 3220,
-       "end_time": "2026-11-10T08:00:00+0000"
-      },
       {
        "value": 2196,
        "end_time": "2026-11-11T08:00:00+0000"
@@ -739,8 +735,12 @@
        "end_time": "2026-12-06T08:00:00+0000"
       },
       {
-       "value": 42,
+       "value": 281,
        "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+       "value": 2,
+       "end_time": "2026-12-08T08:00:00+0000"
       }
      ],
      "title": "Daily Post Engagements",
@@ -753,10 +753,6 @@
      "name": "page_video_views",
      "period": "day",
      "values": [
-      {
-       "value": 11727,
-       "end_time": "2026-11-10T08:00:00+0000"
-      },
       {
        "value": 10883,
        "end_time": "2026-11-11T08:00:00+0000"
@@ -842,7 +838,7 @@
        "end_time": "2026-12-01T08:00:00+0000"
       },
       {
-       "value": 14004,
+       "value": 14005,
        "end_time": "2026-12-02T08:00:00+0000"
       },
       {
@@ -862,8 +858,12 @@
        "end_time": "2026-12-06T08:00:00+0000"
       },
       {
-       "value": 290,
+       "value": 2251,
        "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+       "value": 40,
+       "end_time": "2026-12-08T08:00:00+0000"
       }
      ],
      "title": "Daily Total Video Views",
@@ -876,10 +876,6 @@
      "name": "page_views_total",
      "period": "day",
      "values": [
-      {
-       "value": 98,
-       "end_time": "2026-11-10T08:00:00+0000"
-      },
       {
        "value": 157,
        "end_time": "2026-11-11T08:00:00+0000"
@@ -985,8 +981,12 @@
        "end_time": "2026-12-06T08:00:00+0000"
       },
       {
-       "value": 6,
+       "value": 48,
        "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-08T08:00:00+0000"
       }
      ],
      "title": "Daily Total views count per Page",
@@ -997,326 +997,10 @@
   },
   "posts": [
    {
-    "id": "1317291454810437_122116586847523982",
-    "message": "El líder de la oposición israelí, Gadi Eisenkot, tiene hasta la medianoche de este domingo 6 de diciembre para definir si logró formar un nuevo Gobierno que ponga fin al mandato del primer ministro en funciones, Benjamin Netanyahu, tras las elecciones parlamentarias del 27 de octubre.\n\nEn la antesala del límite legal, seis diputados que pertenecían al bloque de Naftali Bennett se integraron al partido Yashar! de Eisenkot, elevando su bancada a 27 escaños e igualando al partido Likud de Netanyahu. De acuerdo con reportes sobre las negociaciones, el dirigente busca concretar una alianza de 62 legisladores o presentar una opción de emergencia ante la Knésset.\n\n#CodigoActualTV #Israel #MedioOriente #Eisenkot #Netanyahu #Knesset",
-    "created_time": "2026-12-06T15:58:16+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116586847523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 0,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {}
-    }
-   },
-   {
-    "id": "1317291454810437_122116572363523982",
-    "message": "La operadora minera canadiense Barrick Mining confirmó la muerte de cuatro empleados y cuatro contratistas tras el ataque y toma de rehenes ocurrido este fin de semana en el proyecto de Reko Diq, ubicado en el suroeste de Pakistán. La compañía anunció la suspensión temporal de todas las actividades en el yacimiento por motivos de seguridad.\n\nEl asalto fue reivindicado por el grupo separatista Frente de Liberación de Baluchistán. Por su parte, el Gobierno paquistaní dio por concluida la operación de rescate tras abatir a siete insurgentes y rescatar a más de un millar de trabajadores, según informaron las autoridades locales.\n\n#CodigoActualTV #Asia #Pakistan #Baluchistan #Seguridad",
-    "created_time": "2026-12-06T14:18:31+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116572363523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 6,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {}
-    }
-   },
-   {
-    "id": "1317291454810437_122116558473523982",
-    "message": "Fuerzas ucranianas atacaron con drones durante la madrugada de este domingo una planta química en la región rusa de Tver, ubicada a unos 200 kilómetros al noroeste de Moscú, según informaron autoridades locales.\n\nEl gobernador de Tver, Vitali Koroliov, reportó que las defensas repelieron la incursión en la localidad de Rédkino, aunque se registró un incendio en un taller que posteriormente fue controlado por los bomberos. De acuerdo con reportes de prensa, las instalaciones producen insumos químicos y catalizadores utilizados en la fabricación de combustible para misiles de crucero.\n\nPor su parte, el Ministerio de Defensa de Rusia afirmó haber neutralizado 417 drones sobre 12 regiones del país durante la noche, mientras que la alcaldía de Moscú indicó que decenas de aparatos fueron derribados cerca de la capital.\n\n#CodigoActualTV #Rusia #Ucrania #GuerraEnUcrania #Moscu #Drones",
-    "created_time": "2026-12-06T13:11:49+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116558473523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 2
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 11,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {
-      "like": 2
-     }
-    }
-   },
-   {
-    "id": "1317291454810437_122116549311523982",
-    "message": "El Ejército israelí abatió en la madrugada de este domingo a Nafez Sabih, identificado como el máximo comandante de las Brigadas Al Qassam, ala militar de Hamás, durante un bombardeo aéreo contra un apartamento en la ciudad de Gaza.\n\nDe acuerdo con el Ministerio de Defensa y el primer ministro israelí, Benjamín Netanyahu, la ofensiva se dirigió contra el dirigente militar, a quien atribuyen diversos ataques contra sus tropas y ciudadanos. Fuentes del hospital Al Shifa y reportes locales indicaron que en el lugar también murieron otras tres personas.\n\nSegún las autoridades israelíes, Sabih es el quinto jefe del brazo armado de la organización palestina abatido en operativos militares desde octubre de 2023.\n\n#CodigoActualTV #MedioOriente #Gaza #Israel #Hamas #FranjaDeGaza",
-    "created_time": "2026-12-06T12:00:39+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116549311523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 1
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 14,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 1,
-     "post_reactions_by_type_total": {
-      "like": 1
-     }
-    }
-   },
-   {
-    "id": "1317291454810437_122116451577523982",
-    "message": "La primera ministra italiana, Giorgia Meloni, inauguró este sábado en Roma el congreso anual de su partido, una cita que contará con la intervención de la francesa Marine Le Pen y el español Santiago Abascal.\n\nDurante su discurso, Meloni defendió su gestión y propuso ampliar los acuerdos con terceros países para abrir centros de repatriación fuera del bloque comunitario. Asimismo, cuestionó la política migratoria del Gobierno de España y afirmó que la Unión Europea avanza hacia posturas afines a las de Roma en control fronterizo.\n\nPor su parte, Le Pen respaldó la articulación entre estas fuerzas para incidir en las decisiones del continente, mientras figuras de la oposición italiana declinaron asistir y reclamaron atender reclamos del sistema sanitario.\n\n#CodigoActualTV #Europa #Italia #GiorgiaMeloni #Francia #Espana",
-    "created_time": "2026-12-05T22:55:10+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116451577523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 1
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 13,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {
-      "like": 1
-     }
-    }
-   },
-   {
-    "id": "1317291454810437_122116445019523982",
-    "message": "Varios buques cisterna fueron alcanzados por proyectiles este sábado en las inmediaciones del estrecho de Ormuz, según informaron la Marina británica e instituciones militares de Irán.\n\nLa entidad británica de Operaciones Marítimas Comerciales (UKMTO) reportó impactos en al menos tres petroleros cerca de Emiratos Árabes Unidos y el golfo de Omán. Según la organización, se registraron tripulantes heridos y conatos de incendio ya sofocados, sin daño ambiental detectado hasta el momento.\n\nPor su parte, la Guardia Revolucionaria iraní afirmó que cinco embarcaciones sufrieron explosiones por circular por rutas no autorizadas en el paso marítimo. Teherán mantiene restricciones de navegación en la zona, mientras Washington sostiene que vigila el área para garantizar el tránsito comercial.\n\n#CodigoActualTV #EstrechoDeOrmuz #Iran #MedioOriente #Petroleo #ComercioMaritimo",
-    "created_time": "2026-12-05T21:58:16+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116445019523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 1
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 15,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {
-      "like": 1
-     }
-    }
-   },
-   {
-    "id": "1317291454810437_122116439397523982",
-    "message": "El Ministerio de Agricultura de República Dominicana dispuso la suspensión temporal de las exportaciones de mango hacia la Unión Europea desde el 7 de diciembre de 2026 hasta el 15 de febrero de 2027. La medida se adoptó tras el rechazo y devolución de varios cargamentos por la detección de la mosca caribeña de la fruta.\n\nSegún la Dirección de Sanidad e Inocuidad Agroalimentaria, la restricción preventiva abarca a todas las variedades susceptibles al insecto con el objetivo de preservar el estatus sanitario nacional ante los mercados internacionales. El organismo oficial exhortó a los productores a cumplir la disposición mientras se refuerzan los protocolos fitosanitarios.\n\n#CodigoActualTV #RepublicaDominicana #UnionEuropea #Mangos #Agricultura #Comercio",
-    "created_time": "2026-12-05T20:58:10+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116439397523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 1
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 8,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {
-      "like": 1
-     }
-    }
-   },
-   {
-    "id": "1317291454810437_122116432293523982",
-    "message": "La defensa de Luigi Mangione solicitó este sábado a una jueza federal de Nueva York que su condena no supere los 25 años de prisión por la muerte de Brian Thompson, ejecutivo de la aseguradora UnitedHealthcare, ocurrida en diciembre de 2024.\n\nEn una carta dirigida al tribunal, Mangione se disculpó con los familiares de la víctima y afirmó que cualquier admiración hacia él carece de justificación. Sus abogados explicaron que el acusado padecía dolores severos de espalda y problemas de salud mental tras el rechazo de coberturas médicas, aunque reconocieron que esto no justifica sus actos.\n\nPor su parte, la Fiscalía adelantó que pedirá cadena perpetua el próximo 11 de diciembre. La jueza Margaret Garnett tiene programada la lectura de la sentencia para el 18 de diciembre.\n\n#CodigoActualTV #EEUU #NuevaYork #LuigiMangione #Justicia #UnitedHealthcare",
-    "created_time": "2026-12-05T20:05:02+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116432293523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 1
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 5,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {
-      "like": 1
-     }
-    }
-   },
-   {
-    "id": "1317291454810437_122116425753523982",
-    "message": "El director ejecutivo de Nvidia, Jensen Huang, enfrentará una tercera citación ante el Congreso de Estados Unidos, anunció el presidente del Comité de Inteligencia de la Cámara de Representantes, Rick Crawford. La investigación evalúa los controles de la empresa tras acusaciones de desvío de chips a China.\n\nLos legisladores Brian Mast y John Moolenaar señalaron que Huang mostró \"ceguera deliberada\" al responder \"no lo sé\" o \"no lo recuerdo\" más de 200 veces ante los comités. Por su parte, el presidente Donald Trump defendió la permanencia de Huang al declarar que no observó actos delictivos. Además, Nvidia informó a las autoridades bursátiles sobre debilidades en sus controles internos.\n\n#CodigoActualTV #EEUU #Nvidia #JensenHuang #Congreso #DonaldTrump",
-    "created_time": "2026-12-05T19:03:22+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116425753523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 1
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 4,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {
-      "like": 1
-     }
-    }
-   },
-   {
-    "id": "1317291454810437_122116417965523982",
-    "message": "Al menos 26 personas fallecieron y otras 10 resultaron heridas tras incendiarse un camión de carga dentro de un túnel carretero en la provincia de Fujian, en el sureste de China, informaron autoridades locales y medios estatales.\n\nDe acuerdo con las investigaciones preliminares, los neumáticos del vehículo prendieron fuego y alcanzaron un cargamento de plásticos, lo que generó una densa humareda. La mayoría de las víctimas viajaban en un autobús que quedó atrapado detrás del siniestro. El conductor del camión desenganchó la cabina para salir y quedó bajo custodia policial mientras continúan las investigaciones.\n\n#CodigoActualTV #China #Fujian #Incendio #Accidente",
-    "created_time": "2026-12-05T17:56:41+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116417965523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 1
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 6,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {
-      "like": 1
-     }
-    }
-   },
-   {
-    "id": "1317291454810437_122116410453523982",
-    "message": "La caravana de la dirigente opositora venezolana María Corina Machado fue atacada este sábado por manifestantes oficialistas mientras se desplazaba por el estado Lara hacia una peregrinación en Guanare, según reportes de prensa. No se registraron personas heridas.\n\nDe acuerdo con las informaciones, grupos de personas, varias de ellas encapuchadas y con distintivos del chavismo, interceptaron los vehículos cerca de un peaje vial. Los atacantes arrojaron piedras y golpearon los automóviles con palos, lo que provocó daños en retrovisores, cristales y carrocerías.\n\nMachado se dirigía al santuario de la Virgen de Coromoto para participar en una actividad convocada por la Iglesia católica, jornada en la que también se tenía prevista la asistencia del dirigente opositor Edmundo González Urrutia.\n\n#CodigoActualTV #Venezuela #MariaCorinaMachado #Lara #Guanare #EdmundoGonzalez",
-    "created_time": "2026-12-05T17:00:45+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116410453523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 4,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {}
-    }
-   },
-   {
-    "id": "1317291454810437_122116402287523982",
-    "message": "Rusia lanzó un nuevo ataque masivo con más de 120 drones y decenas de misiles contra Kiev y otras regiones de Ucrania entre la noche del viernes y la mañana del sábado. Según autoridades locales y servicios de emergencia ucranianos, la ofensiva dejó al menos cuatro muertos y 17 heridos, además de causar daños en edificios residenciales e infraestructuras.\n\nEl presidente ucraniano, Volodímir Zelenski, confirmó la neutralización de parte de los proyectiles y solicitó a sus aliados más interceptores de defensa antiaérea. Por su parte, el Ministerio de Defensa de Rusia informó sobre la destrucción de 92 drones ucranianos en su territorio y Crimea. En tanto, la Unión Europea condenó las incursiones de Moscú contra objetivos civiles y sedes diplomáticas.\n\n#CodigoActualTV #Ucrania #Rusia #Kiev #Europa",
-    "created_time": "2026-12-05T15:58:20+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116402287523982",
-    "status_type": "added_photos",
-    "reactions": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "comments": {
-     "data": [],
-     "summary": {
-      "total_count": 0
-     }
-    },
-    "insights": {
-     "post_media_view": 2,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 0,
-     "post_reactions_by_type_total": {}
-    }
-   },
-   {
-    "id": "1317291454810437_122116393113523982",
-    "message": "Un grupo insurgente atacó este sábado las instalaciones del proyecto minero Reko Diq, en el suroeste de Pakistán, dejando al menos cinco muertos, 14 heridos y más de una veintena de rehenes, incluidos ciudadanos extranjeros, según informaron autoridades locales.\n\nEl ministro principal de Baluchistán, Sarfraz Bugti, detalló que entre los fallecidos figuran cuatro civiles y un agente de seguridad, mientras que las fuerzas de orden lograron poner a salvo a más de 950 personas. El primer ministro paquistaní, Shehbaz Sharif, declaró que la prioridad es rescatar con vida a los secuestrados. Por su parte, el separatista Frente de Liberación de Baluchistán se adjudicó el asalto y solicitó mediación internacional.\n\n#CodigoActualTV #Pakistan #Baluchistan #Internacional #RekoDiq #Noticias",
-    "created_time": "2026-12-05T14:56:47+0000",
-    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116393113523982",
+    "id": "1317291454810437_122116682967523982",
+    "message": "El director de la CIA, John Ratcliffe, aseguró que los funcionarios que planificaron la captura del exmandatario venezolano Nicolás Maduro trabajan ahora en asuntos vinculados con Cuba. Durante el foro en California, el funcionario afirmó que en mayo transmitió a La Habana una advertencia para que evitaran la misma situación.\n\nRatcliffe indicó que el mensaje incluía la experiencia del operativo en Venezuela y señaló la influencia de Irán, Rusia y China en la isla. Por su parte, el presidente Donald Trump afirmó que las autoridades cubanas buscan un entendimiento con Washington ante sus dificultades económicas.\n\n#CodigoActualTV #EEUU #Cuba #Venezuela #CIA",
+    "created_time": "2026-12-07T03:09:07+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116682967523982",
     "status_type": "added_photos",
     "reactions": {
      "data": [],
@@ -1340,6 +1024,692 @@
     }
    },
    {
+    "id": "1317291454810437_122116659099523982",
+    "message": "El Comando Central de Estados Unidos confirmó este domingo que un avión de combate F-16 fue derribado por error el pasado 4 de diciembre cerca del estrecho de Ormuz. Según el organismo militar, otra aeronave estadounidense señaló al aparato como un blanco por equivocación en medio de un entorno operativo cambiante.\n\nEl piloto logró salir eyectado de emergencia y fue rescatado en buenas condiciones, según informó la institución. Por su parte, el Pentágono anunció que dejará de utilizar la expresión fuego amigo y adoptará el término ataque erróneo para describir este tipo de incidentes entre fuerzas aliadas.\n\n#CodigoActualTV #EEUU #MedioOriente #Ormuz #Pentagono",
+    "created_time": "2026-12-07T01:24:39+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116659099523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 25,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 1,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116649685523982",
+    "message": "Cerca de cinco millones de personas permanecieron bajo alerta este domingo en varios estados del sur de Estados Unidos, tras el paso de varios tornados que golpearon Arkansas, Louisiana y Mississippi, según el Servicio Meteorológico Nacional.\n\nLa gobernadora de Arkansas, Sarah Huckabee Sanders, declaró el estado de emergencia para enviar recursos a las zonas afectadas, tras registrarse destrozos en viviendas y negocios en la localidad de Siloam Springs. En Mississippi, el gobernador Tate Reeves informó que al menos una persona resultó herida y miles quedaron sin servicio eléctrico.\n\n#CodigoActualTV #EEUU #Tornado #Arkansas #Clima",
+    "created_time": "2026-12-06T23:54:10+0000",
+    "permalink_url": "https://www.facebook.com/reel/1517068876965391/",
+    "status_type": "added_video",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 4
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 142,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 4
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116642989523982",
+    "message": "Al menos 80 personas murieron tras incursiones de hombres armados en varias comunidades del centro de Nigeria, informaron autoridades locales este domingo.\n\nStephen Gyang Pwajok, funcionario de Barkin Ladi, detalló que se hallaron 52 cuerpos en Gindi Akwati y cerca de 27 en Kakuri. La región del estado de Plateau enfrenta tensiones prolongadas por el acceso a la tierra entre pastores fulani y agricultores, agravadas por el cambio climático y el crecimiento demográfico, según reportes.\n\n#CodigoActualTV #Nigeria #Africa #Violencia #Plato",
+    "created_time": "2026-12-06T22:52:06+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116642989523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 12,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 1,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116638231523982",
+    "message": "Varios tornados arrasaron este fin de semana el sur de Estados Unidos, dejando viviendas y negocios destruidos, además de cortes en el suministro eléctrico en Arkansas, Texas, Luisiana y Misisipi.\n\nEl Servicio Meteorológico Nacional informó que cerca de cinco millones de personas permanecieron bajo vigilancia. En Arkansas, la gobernadora Sarah Huckabee Sanders declaró el estado de emergencia, mientras que en Misisipi se reportó al menos una persona herida por las tormentas.\n\n#CodigoActualTV #EEUU #Arkansas #Texas #Clima",
+    "created_time": "2026-12-06T21:57:11+0000",
+    "permalink_url": "https://www.facebook.com/reel/1836086700946484/",
+    "status_type": "added_video",
+    "shares": {
+     "count": 1
+    },
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 8
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 276,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 2,
+     "post_reactions_by_type_total": {
+      "like": 7,
+      "wow": 1,
+      "sorry": 1
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116637901523982",
+    "message": "Varios tornados afectaron este fin de semana el sur de Estados Unidos, principalmente en Texas y Arkansas, donde se registraron daños materiales y cortes en el suministro eléctrico.\n\nEl Servicio Meteorológico Nacional informó que cerca de cinco millones de personas quedaron bajo vigilancia de tornado. La gobernadora de Arkansas, Sarah Huckabee Sanders, declaró estado de emergencia para agilizar la asistencia.\n\n#CodigoActualTV #EEUU #Tornado #Texas #Arkansas",
+    "created_time": "2026-12-06T21:55:51+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116637901523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 12,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 1,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116629927523982",
+    "message": "Cinco hermanos menores de edad, incluido un bebé de cuatro meses, murieron la noche del sábado tras un deslizamiento de tierra que sepultó su vivienda en el barrio Nuevo Israel de Santo Domingo de los Tsáchilas, en Ecuador.\n\nSegún informó el servicio de emergencia ECU 911, el alud ocurrió en medio de las fuertes precipitaciones asociadas al fenómeno de El Niño. Los organismos de socorro evacuaron de manera preventiva a otras diez personas, mientras que la Secretaría Nacional de Gestión de Riesgos reportó 45 fallecidos a nivel nacional desde el inicio de la temporada de lluvias.\n\n#CodigoActualTV #Ecuador #ElNino #Lluvias #Latinoamerica",
+    "created_time": "2026-12-06T20:54:28+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116629927523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 3
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 25,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 1,
+     "post_reactions_by_type_total": {
+      "like": 3
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116623471523982",
+    "message": "La empresa de exploración submarina Ocean Infinity reanudó las operaciones para buscar los restos del vuelo MH370 de Malaysia Airlines en el océano Índico, según informó la agrupación de familiares de las víctimas Voice370.\n\nLa aeronave desapareció el 8 de marzo de 2014 con 239 personas a bordo cuando cubría la ruta entre Kuala Lumpur y Pekín. El nuevo rastreo abarca un área pendiente de más de 7.400 kilómetros cuadrados al oeste de Australia, como parte de una prórroga de contrato firmada con el Gobierno de Malasia.\n\nEl acuerdo mantiene la condición de que las autoridades malasias no realizarán ningún pago de los 70 millones de dólares acordados a menos que la compañía consiga localizar la aeronave.\n\n#CodigoActualTV #MH370 #MalaysiaAirlines #OceanoIndico #Malasia",
+    "created_time": "2026-12-06T20:01:57+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116623471523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 16,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116613949523982",
+    "message": "Un proyectil lanzado por los rebeldes hutíes impactó este domingo contra la Torre Al Faisaliá en Riad, la capital de Arabia Saudí. Según el portavoz militar de los hutíes, Yahya Sari, la acción fue una respuesta directa a los bombardeos de la coalición saudí en Yemen.\n\nPor su parte, la Defensa Civil saudí confirmó que el ataque con dron causó daños materiales limitados en el edificio de oficinas y aseguró que no se registraron personas heridas. El organismo estatal indicó que los servicios de emergencia respondieron de inmediato para asegurar la zona.\n\n#CodigoActualTV #MedioOriente #ArabiaSaudita #Yemen #Riad",
+    "created_time": "2026-12-06T18:57:06+0000",
+    "permalink_url": "https://www.facebook.com/reel/1059447743834992/",
+    "status_type": "added_video",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 11
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 899,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 12
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116613733523982",
+    "message": "El Supremo Tribunal de Brasil alcanzó este domingo una mayoría favorable a la ley que reduce las penas por la trama golpista y que podría beneficiar al exmandatario Jair Bolsonaro, condenado a 27 años de cárcel. La votación seguirá abierta hasta el 15 de diciembre.\n\nSeis de los diez magistrados ya respaldaron la constitucionalidad de la norma aprobada por el Parlamento, según informó el alto tribunal. Bolsonaro cumple actualmente prisión domiciliaria tras recibir el alta médica tras estar internado por una obstrucción intestinal y una neumonía.\n\n#CodigoActualTV #Brasil #JairBolsonaro #Latinoamerica #LulaDaSilva",
+    "created_time": "2026-12-06T18:55:54+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116613733523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 1
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 17,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 1
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116603617523982",
+    "message": "El Ejército de Israel abatió este domingo a Nafez Sabih, considerado el máximo responsable del ala militar de Hamás en la Franja de Gaza, durante un bombardeo en la ciudad de Gaza que dejó al menos cuatro muertos, incluidos dos niños, según informaron el Ministerio de Defensa israelí y fuentes médicas del hospital Al Shifa.\n\nEl primer ministro en funciones, Benjamin Netanyahu, y el ministro de Defensa, Israel Katz, destacaron en un comunicado conjunto que Sabih es el quinto jefe del grupo armado eliminado desde octubre de 2023. Las autoridades israelíes señalaron que el fallecido estuvo implicado en numerosos ataques y advirtieron que mantendrán la persecución contra los líderes de la organización.\n\n#CodigoActualTV #MedioOriente #Israel #Hamas #Gaza",
+    "created_time": "2026-12-06T17:58:45+0000",
+    "permalink_url": "https://www.facebook.com/reel/1684704879728140/",
+    "status_type": "added_video",
+    "shares": {
+     "count": 8
+    },
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 4
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 269,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 2,
+     "post_reactions_by_type_total": {
+      "like": 4
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116602783523982",
+    "message": "La Policía de Nueva Gales del Sur informó sobre el hallazgo de restos humanos y partes de una tabla de surf en la playa de Handkerchief, tras el reporte de un ataque de tiburón a un joven de unos 20 años.\n\nLos equipos de emergencia desplegaron un operativo terrestre y marítimo luego de recibir la alerta. La playa fue cerrada al público mientras las autoridades continúan con las labores de búsqueda y preparan el informe forense.\n\n#CodigoActualTV #Australia #Tiburon #Internacionales #Noticias",
+    "created_time": "2026-12-06T17:52:36+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116602783523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 12,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116594899523982",
+    "message": "Un rascacielos en la capital de Arabia Saudí fue alcanzado este domingo tras una amenaza de los rebeldes hutíes de Yemen, según reportes de prensa y un funcionario regional.\n\nEl portavoz de la coalición militar liderada por Arabia Saudí, Turki al Maliki, confirmó el impacto de un proyectil en un edificio de oficinas en Riad, señalando que las primeras evaluaciones descartan personas heridas.\n\n#CodigoActualTV #MedioOriente #ArabiaSaudi #Yemen #Huties",
+    "created_time": "2026-12-06T16:58:45+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116594899523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 19,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 1,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116586847523982",
+    "message": "El líder de la oposición israelí, Gadi Eisenkot, tiene hasta la medianoche de este domingo 6 de diciembre para definir si logró formar un nuevo Gobierno que ponga fin al mandato del primer ministro en funciones, Benjamin Netanyahu, tras las elecciones parlamentarias del 27 de octubre.\n\nEn la antesala del límite legal, seis diputados que pertenecían al bloque de Naftali Bennett se integraron al partido Yashar! de Eisenkot, elevando su bancada a 27 escaños e igualando al partido Likud de Netanyahu. De acuerdo con reportes sobre las negociaciones, el dirigente busca concretar una alianza de 62 legisladores o presentar una opción de emergencia ante la Knésset.\n\n#CodigoActualTV #Israel #MedioOriente #Eisenkot #Netanyahu #Knesset",
+    "created_time": "2026-12-06T15:58:16+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116586847523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 13,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116572363523982",
+    "message": "La operadora minera canadiense Barrick Mining confirmó la muerte de cuatro empleados y cuatro contratistas tras el ataque y toma de rehenes ocurrido este fin de semana en el proyecto de Reko Diq, ubicado en el suroeste de Pakistán. La compañía anunció la suspensión temporal de todas las actividades en el yacimiento por motivos de seguridad.\n\nEl asalto fue reivindicado por el grupo separatista Frente de Liberación de Baluchistán. Por su parte, el Gobierno paquistaní dio por concluida la operación de rescate tras abatir a siete insurgentes y rescatar a más de un millar de trabajadores, según informaron las autoridades locales.\n\n#CodigoActualTV #Asia #Pakistan #Baluchistan #Seguridad",
+    "created_time": "2026-12-06T14:18:31+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116572363523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 1
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 16,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 1
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116558473523982",
+    "message": "Fuerzas ucranianas atacaron con drones durante la madrugada de este domingo una planta química en la región rusa de Tver, ubicada a unos 200 kilómetros al noroeste de Moscú, según informaron autoridades locales.\n\nEl gobernador de Tver, Vitali Koroliov, reportó que las defensas repelieron la incursión en la localidad de Rédkino, aunque se registró un incendio en un taller que posteriormente fue controlado por los bomberos. De acuerdo con reportes de prensa, las instalaciones producen insumos químicos y catalizadores utilizados en la fabricación de combustible para misiles de crucero.\n\nPor su parte, el Ministerio de Defensa de Rusia afirmó haber neutralizado 417 drones sobre 12 regiones del país durante la noche, mientras que la alcaldía de Moscú indicó que decenas de aparatos fueron derribados cerca de la capital.\n\n#CodigoActualTV #Rusia #Ucrania #GuerraEnUcrania #Moscu #Drones",
+    "created_time": "2026-12-06T13:11:49+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116558473523982",
+    "status_type": "added_photos",
+    "shares": {
+     "count": 1
+    },
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 4
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 22,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 4
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116549311523982",
+    "message": "El Ejército israelí abatió en la madrugada de este domingo a Nafez Sabih, identificado como el máximo comandante de las Brigadas Al Qassam, ala militar de Hamás, durante un bombardeo aéreo contra un apartamento en la ciudad de Gaza.\n\nDe acuerdo con el Ministerio de Defensa y el primer ministro israelí, Benjamín Netanyahu, la ofensiva se dirigió contra el dirigente militar, a quien atribuyen diversos ataques contra sus tropas y ciudadanos. Fuentes del hospital Al Shifa y reportes locales indicaron que en el lugar también murieron otras tres personas.\n\nSegún las autoridades israelíes, Sabih es el quinto jefe del brazo armado de la organización palestina abatido en operativos militares desde octubre de 2023.\n\n#CodigoActualTV #MedioOriente #Gaza #Israel #Hamas #FranjaDeGaza",
+    "created_time": "2026-12-06T12:00:39+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116549311523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 25,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 1,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116451577523982",
+    "message": "La primera ministra italiana, Giorgia Meloni, inauguró este sábado en Roma el congreso anual de su partido, una cita que contará con la intervención de la francesa Marine Le Pen y el español Santiago Abascal.\n\nDurante su discurso, Meloni defendió su gestión y propuso ampliar los acuerdos con terceros países para abrir centros de repatriación fuera del bloque comunitario. Asimismo, cuestionó la política migratoria del Gobierno de España y afirmó que la Unión Europea avanza hacia posturas afines a las de Roma en control fronterizo.\n\nPor su parte, Le Pen respaldó la articulación entre estas fuerzas para incidir en las decisiones del continente, mientras figuras de la oposición italiana declinaron asistir y reclamaron atender reclamos del sistema sanitario.\n\n#CodigoActualTV #Europa #Italia #GiorgiaMeloni #Francia #Espana",
+    "created_time": "2026-12-05T22:55:10+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116451577523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 17,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116445019523982",
+    "message": "Varios buques cisterna fueron alcanzados por proyectiles este sábado en las inmediaciones del estrecho de Ormuz, según informaron la Marina británica e instituciones militares de Irán.\n\nLa entidad británica de Operaciones Marítimas Comerciales (UKMTO) reportó impactos en al menos tres petroleros cerca de Emiratos Árabes Unidos y el golfo de Omán. Según la organización, se registraron tripulantes heridos y conatos de incendio ya sofocados, sin daño ambiental detectado hasta el momento.\n\nPor su parte, la Guardia Revolucionaria iraní afirmó que cinco embarcaciones sufrieron explosiones por circular por rutas no autorizadas en el paso marítimo. Teherán mantiene restricciones de navegación en la zona, mientras Washington sostiene que vigila el área para garantizar el tránsito comercial.\n\n#CodigoActualTV #EstrechoDeOrmuz #Iran #MedioOriente #Petroleo #ComercioMaritimo",
+    "created_time": "2026-12-05T21:58:16+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116445019523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 20,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116439397523982",
+    "message": "El Ministerio de Agricultura de República Dominicana dispuso la suspensión temporal de las exportaciones de mango hacia la Unión Europea desde el 7 de diciembre de 2026 hasta el 15 de febrero de 2027. La medida se adoptó tras el rechazo y devolución de varios cargamentos por la detección de la mosca caribeña de la fruta.\n\nSegún la Dirección de Sanidad e Inocuidad Agroalimentaria, la restricción preventiva abarca a todas las variedades susceptibles al insecto con el objetivo de preservar el estatus sanitario nacional ante los mercados internacionales. El organismo oficial exhortó a los productores a cumplir la disposición mientras se refuerzan los protocolos fitosanitarios.\n\n#CodigoActualTV #RepublicaDominicana #UnionEuropea #Mangos #Agricultura #Comercio",
+    "created_time": "2026-12-05T20:58:10+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116439397523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 14,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116432293523982",
+    "message": "La defensa de Luigi Mangione solicitó este sábado a una jueza federal de Nueva York que su condena no supere los 25 años de prisión por la muerte de Brian Thompson, ejecutivo de la aseguradora UnitedHealthcare, ocurrida en diciembre de 2024.\n\nEn una carta dirigida al tribunal, Mangione se disculpó con los familiares de la víctima y afirmó que cualquier admiración hacia él carece de justificación. Sus abogados explicaron que el acusado padecía dolores severos de espalda y problemas de salud mental tras el rechazo de coberturas médicas, aunque reconocieron que esto no justifica sus actos.\n\nPor su parte, la Fiscalía adelantó que pedirá cadena perpetua el próximo 11 de diciembre. La jueza Margaret Garnett tiene programada la lectura de la sentencia para el 18 de diciembre.\n\n#CodigoActualTV #EEUU #NuevaYork #LuigiMangione #Justicia #UnitedHealthcare",
+    "created_time": "2026-12-05T20:05:02+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116432293523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 10,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116425753523982",
+    "message": "El director ejecutivo de Nvidia, Jensen Huang, enfrentará una tercera citación ante el Congreso de Estados Unidos, anunció el presidente del Comité de Inteligencia de la Cámara de Representantes, Rick Crawford. La investigación evalúa los controles de la empresa tras acusaciones de desvío de chips a China.\n\nLos legisladores Brian Mast y John Moolenaar señalaron que Huang mostró \"ceguera deliberada\" al responder \"no lo sé\" o \"no lo recuerdo\" más de 200 veces ante los comités. Por su parte, el presidente Donald Trump defendió la permanencia de Huang al declarar que no observó actos delictivos. Además, Nvidia informó a las autoridades bursátiles sobre debilidades en sus controles internos.\n\n#CodigoActualTV #EEUU #Nvidia #JensenHuang #Congreso #DonaldTrump",
+    "created_time": "2026-12-05T19:03:22+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116425753523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 7,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116417965523982",
+    "message": "Al menos 26 personas fallecieron y otras 10 resultaron heridas tras incendiarse un camión de carga dentro de un túnel carretero en la provincia de Fujian, en el sureste de China, informaron autoridades locales y medios estatales.\n\nDe acuerdo con las investigaciones preliminares, los neumáticos del vehículo prendieron fuego y alcanzaron un cargamento de plásticos, lo que generó una densa humareda. La mayoría de las víctimas viajaban en un autobús que quedó atrapado detrás del siniestro. El conductor del camión desenganchó la cabina para salir y quedó bajo custodia policial mientras continúan las investigaciones.\n\n#CodigoActualTV #China #Fujian #Incendio #Accidente",
+    "created_time": "2026-12-05T17:56:41+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116417965523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 9,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116410453523982",
+    "message": "La caravana de la dirigente opositora venezolana María Corina Machado fue atacada este sábado por manifestantes oficialistas mientras se desplazaba por el estado Lara hacia una peregrinación en Guanare, según reportes de prensa. No se registraron personas heridas.\n\nDe acuerdo con las informaciones, grupos de personas, varias de ellas encapuchadas y con distintivos del chavismo, interceptaron los vehículos cerca de un peaje vial. Los atacantes arrojaron piedras y golpearon los automóviles con palos, lo que provocó daños en retrovisores, cristales y carrocerías.\n\nMachado se dirigía al santuario de la Virgen de Coromoto para participar en una actividad convocada por la Iglesia católica, jornada en la que también se tenía prevista la asistencia del dirigente opositor Edmundo González Urrutia.\n\n#CodigoActualTV #Venezuela #MariaCorinaMachado #Lara #Guanare #EdmundoGonzalez",
+    "created_time": "2026-12-05T17:00:45+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116410453523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 1
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 8,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 1
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116402287523982",
+    "message": "Rusia lanzó un nuevo ataque masivo con más de 120 drones y decenas de misiles contra Kiev y otras regiones de Ucrania entre la noche del viernes y la mañana del sábado. Según autoridades locales y servicios de emergencia ucranianos, la ofensiva dejó al menos cuatro muertos y 17 heridos, además de causar daños en edificios residenciales e infraestructuras.\n\nEl presidente ucraniano, Volodímir Zelenski, confirmó la neutralización de parte de los proyectiles y solicitó a sus aliados más interceptores de defensa antiaérea. Por su parte, el Ministerio de Defensa de Rusia informó sobre la destrucción de 92 drones ucranianos en su territorio y Crimea. En tanto, la Unión Europea condenó las incursiones de Moscú contra objetivos civiles y sedes diplomáticas.\n\n#CodigoActualTV #Ucrania #Rusia #Kiev #Europa",
+    "created_time": "2026-12-05T15:58:20+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116402287523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 1
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 4,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 1
+     }
+    }
+   },
+   {
+    "id": "1317291454810437_122116393113523982",
+    "message": "Un grupo insurgente atacó este sábado las instalaciones del proyecto minero Reko Diq, en el suroeste de Pakistán, dejando al menos cinco muertos, 14 heridos y más de una veintena de rehenes, incluidos ciudadanos extranjeros, según informaron autoridades locales.\n\nEl ministro principal de Baluchistán, Sarfraz Bugti, detalló que entre los fallecidos figuran cuatro civiles y un agente de seguridad, mientras que las fuerzas de orden lograron poner a salvo a más de 950 personas. El primer ministro paquistaní, Shehbaz Sharif, declaró que la prioridad es rescatar con vida a los secuestrados. Por su parte, el separatista Frente de Liberación de Baluchistán se adjudicó el asalto y solicitó mediación internacional.\n\n#CodigoActualTV #Pakistan #Baluchistan #Internacional #RekoDiq #Noticias",
+    "created_time": "2026-12-05T14:56:47+0000",
+    "permalink_url": "https://www.facebook.com/122116590795523982/posts/122116393113523982",
+    "status_type": "added_photos",
+    "reactions": {
+     "data": [],
+     "summary": {
+      "total_count": 2
+     }
+    },
+    "comments": {
+     "data": [],
+     "summary": {
+      "total_count": 0
+     }
+    },
+    "insights": {
+     "post_media_view": 6,
+     "post_total_media_view_unique": 0,
+     "post_clicks": 0,
+     "post_reactions_by_type_total": {
+      "like": 2
+     }
+    }
+   },
+   {
     "id": "1317291454810437_122116371423523982",
     "message": "El presidente de Estados Unidos, Donald Trump, anunció la designación de Mike Waltz, actual embajador del país ante la Organización de las Naciones Unidas, como nuevo portavoz de la Casa Blanca. El diplomático asumirá oficialmente sus funciones el 1 de enero.\n\nLa vocería del Ejecutivo se encontraba vacante tras la salida en octubre de Katie Zacharia y la renuncia previa de Karoline Leavitt. Waltz ocupó a principios de 2025 el cargo de asesor de Seguridad Nacional antes de asumir la representación diplomática de Washington en el organismo multilateral.\n\nA través de sus redes sociales, el mandatario estadounidense elogió la gestión del funcionario en la ONU y afirmó que realizará una labor excelente al frente de la comunicación del gobierno.\n\n#CodigoActualTV #EEUU #DonaldTrump #MikeWaltz #CasaBlanca #ONU",
     "created_time": "2026-12-05T13:15:58+0000",
@@ -1358,7 +1728,7 @@
      }
     },
     "insights": {
-     "post_media_view": 2,
+     "post_media_view": 4,
      "post_total_media_view_unique": 0,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
@@ -1383,7 +1753,7 @@
      }
     },
     "insights": {
-     "post_media_view": 3,
+     "post_media_view": 4,
      "post_total_media_view_unique": 0,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
@@ -1408,7 +1778,7 @@
      }
     },
     "insights": {
-     "post_media_view": 5,
+     "post_media_view": 6,
      "post_total_media_view_unique": 0,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
@@ -1433,7 +1803,7 @@
      }
     },
     "insights": {
-     "post_media_view": 2,
+     "post_media_view": 3,
      "post_total_media_view_unique": 0,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
@@ -1458,7 +1828,7 @@
      }
     },
     "insights": {
-     "post_media_view": 2,
+     "post_media_view": 3,
      "post_total_media_view_unique": 0,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
@@ -1483,7 +1853,7 @@
      }
     },
     "insights": {
-     "post_media_view": 3,
+     "post_media_view": 5,
      "post_total_media_view_unique": 0,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
@@ -1508,7 +1878,7 @@
      }
     },
     "insights": {
-     "post_media_view": 1,
+     "post_media_view": 2,
      "post_total_media_view_unique": 0,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
@@ -1585,7 +1955,7 @@
      }
     },
     "insights": {
-     "post_media_view": 0,
+     "post_media_view": 1,
      "post_total_media_view_unique": 0,
      "post_clicks": 0,
      "post_reactions_by_type_total": {}
@@ -1916,11 +2286,11 @@
      }
     },
     "insights": {
-     "post_media_view": 17825,
+     "post_media_view": 17851,
      "post_total_media_view_unique": 0,
-     "post_clicks": 554,
+     "post_clicks": 555,
      "post_reactions_by_type_total": {
-      "like": 113,
+      "like": 114,
       "love": 1,
       "wow": 9,
       "haha": 1,
@@ -2086,9 +2456,9 @@
      }
     },
     "insights": {
-     "post_media_view": 1852,
+     "post_media_view": 1854,
      "post_total_media_view_unique": 0,
-     "post_clicks": 5,
+     "post_clicks": 6,
      "post_reactions_by_type_total": {
       "like": 17,
       "wow": 3,
@@ -2539,7 +2909,7 @@
      }
     },
     "insights": {
-     "post_media_view": 3,
+     "post_media_view": 4,
      "post_total_media_view_unique": 0,
      "post_clicks": 0,
      "post_reactions_by_type_total": {
@@ -2817,7 +3187,7 @@
      }
     },
     "insights": {
-     "post_media_view": 3,
+     "post_media_view": 5,
      "post_total_media_view_unique": 0,
      "post_clicks": 0,
      "post_reactions_by_type_total": {
@@ -3351,7 +3721,7 @@
      }
     },
     "insights": {
-     "post_media_view": 3222,
+     "post_media_view": 3223,
      "post_total_media_view_unique": 0,
      "post_clicks": 11,
      "post_reactions_by_type_total": {
@@ -3457,7 +3827,7 @@
     "permalink_url": "https://www.facebook.com/122116590795523982/posts/122113555977523982",
     "status_type": "added_photos",
     "shares": {
-     "count": 12
+     "count": 11
     },
     "reactions": {
      "data": [],
@@ -3626,11 +3996,11 @@
      }
     },
     "insights": {
-     "post_media_view": 64706,
+     "post_media_view": 64778,
      "post_total_media_view_unique": 0,
-     "post_clicks": 1256,
+     "post_clicks": 1257,
      "post_reactions_by_type_total": {
-      "like": 2664,
+      "like": 2666,
       "love": 224,
       "wow": 67,
       "haha": 27,
@@ -4196,29 +4566,29 @@
     "permalink_url": "https://www.facebook.com/reel/2272428943653185/",
     "status_type": "added_video",
     "shares": {
-     "count": 375
+     "count": 379
     },
     "reactions": {
      "data": [],
      "summary": {
-      "total_count": 5857
+      "total_count": 5966
      }
     },
     "comments": {
      "data": [],
      "summary": {
-      "total_count": 84
+      "total_count": 85
      }
     },
     "insights": {
-     "post_media_view": 109148,
+     "post_media_view": 110478,
      "post_total_media_view_unique": 0,
-     "post_clicks": 2032,
+     "post_clicks": 2067,
      "post_reactions_by_type_total": {
-      "like": 5366,
-      "love": 918,
-      "wow": 21,
-      "haha": 2,
+      "like": 5457,
+      "love": 939,
+      "wow": 22,
+      "haha": 3,
       "sorry": 3
      }
     }
@@ -4367,7 +4737,7 @@
      }
     },
     "insights": {
-     "post_media_view": 5711,
+     "post_media_view": 5712,
      "post_total_media_view_unique": 0,
      "post_clicks": 23,
      "post_reactions_by_type_total": {
@@ -5190,7 +5560,7 @@
      }
     },
     "insights": {
-     "post_media_view": 48226,
+     "post_media_view": 48229,
      "post_total_media_view_unique": 0,
      "post_clicks": 3562,
      "post_reactions_by_type_total": {
@@ -5434,15 +5804,6 @@
      "summary": {
       "total_count": 0
      }
-    },
-    "insights": {
-     "post_media_view": 1153,
-     "post_total_media_view_unique": 0,
-     "post_clicks": 2,
-     "post_reactions_by_type_total": {
-      "like": 13,
-      "wow": 1
-     }
     }
    },
    {
@@ -5483,7 +5844,7 @@
     "permalink_url": "https://www.facebook.com/reel/1496342809035093/",
     "status_type": "added_video",
     "shares": {
-     "count": 2197
+     "count": 2196
     },
     "reactions": {
      "data": [],
@@ -5498,7 +5859,7 @@
      }
     },
     "insights": {
-     "post_media_view": 53657,
+     "post_media_view": 53666,
      "post_total_media_view_unique": 0,
      "post_clicks": 2877,
      "post_reactions_by_type_total": {
@@ -5523,7 +5884,7 @@
     "reactions": {
      "data": [],
      "summary": {
-      "total_count": 5030
+      "total_count": 5031
      }
     },
     "comments": {
@@ -5533,11 +5894,11 @@
      }
     },
     "insights": {
-     "post_media_view": 51164,
+     "post_media_view": 51189,
      "post_total_media_view_unique": 0,
-     "post_clicks": 3796,
+     "post_clicks": 3797,
      "post_reactions_by_type_total": {
-      "like": 4732,
+      "like": 4733,
       "love": 419,
       "wow": 16,
       "haha": 30,
@@ -5712,7 +6073,7 @@
      }
     },
     "insights": {
-     "post_media_view": 54281,
+     "post_media_view": 54286,
      "post_total_media_view_unique": 0,
      "post_clicks": 2114,
      "post_reactions_by_type_total": {
@@ -5915,7 +6276,7 @@
     "permalink_url": "https://www.facebook.com/reel/1678747780635373/",
     "status_type": "added_video",
     "shares": {
-     "count": 10
+     "count": 9
     },
     "reactions": {
      "data": [],
@@ -6177,7 +6538,7 @@
     "reactions": {
      "data": [],
      "summary": {
-      "total_count": 1404
+      "total_count": 1403
      }
     },
     "comments": {
@@ -6187,7 +6548,7 @@
      }
     },
     "insights": {
-     "post_media_view": 64020,
+     "post_media_view": 64021,
      "post_total_media_view_unique": 0,
      "post_clicks": 4870,
      "post_reactions_by_type_total": {
@@ -6560,7 +6921,7 @@
      }
     },
     "insights": {
-     "post_media_view": 461,
+     "post_media_view": 462,
      "post_total_media_view_unique": 0,
      "post_clicks": 3,
      "post_reactions_by_type_total": {
@@ -6637,7 +6998,7 @@
     "permalink_url": "https://www.facebook.com/reel/1591742162193096/",
     "status_type": "added_video",
     "shares": {
-     "count": 10
+     "count": 9
     },
     "reactions": {
      "data": [],
@@ -6729,7 +7090,7 @@
     "permalink_url": "https://www.facebook.com/reel/1428888408719403/",
     "status_type": "added_video",
     "shares": {
-     "count": 23
+     "count": 22
     },
     "reactions": {
      "data": [],
@@ -6867,7 +7228,7 @@
      }
     },
     "insights": {
-     "post_media_view": 3071,
+     "post_media_view": 3072,
      "post_total_media_view_unique": 0,
      "post_clicks": 100,
      "post_reactions_by_type_total": {
@@ -6959,7 +7320,7 @@
      }
     },
     "insights": {
-     "post_media_view": 53734,
+     "post_media_view": 53735,
      "post_total_media_view_unique": 0,
      "post_clicks": 723,
      "post_reactions_by_type_total": {
@@ -7036,7 +7397,7 @@
     "permalink_url": "https://www.facebook.com/reel/2027125798002619/",
     "status_type": "added_video",
     "shares": {
-     "count": 17
+     "count": 16
     },
     "reactions": {
      "data": [],
@@ -7067,7 +7428,7 @@
     "permalink_url": "https://www.facebook.com/reel/1003724419436614/",
     "status_type": "added_video",
     "shares": {
-     "count": 31
+     "count": 30
     },
     "reactions": {
      "data": [],
@@ -7161,7 +7522,7 @@
     "permalink_url": "https://www.facebook.com/reel/1813780459766246/",
     "status_type": "added_video",
     "shares": {
-     "count": 15
+     "count": 14
     },
     "reactions": {
      "data": [],
@@ -7192,7 +7553,7 @@
     "permalink_url": "https://www.facebook.com/reel/1645154470725807/",
     "status_type": "added_video",
     "shares": {
-     "count": 14
+     "count": 13
     },
     "reactions": {
      "data": [],
@@ -7334,29 +7695,111 @@
   ],
   "reels": [
    {
+    "id": "1517068876965391",
+    "description": "Cerca de cinco millones de personas permanecieron bajo alerta este domingo en varios estados del sur de Estados Unidos, tras el paso de varios tornados que golpearon Arkansas, Louisiana y Mississippi, según el Servicio Meteorológico Nacional.\n\nLa gobernadora de Arkansas, Sarah Huckabee Sanders, declaró el estado de emergencia para enviar recursos a las zonas afectadas, tras registrarse destrozos en viviendas y negocios en la localidad de Siloam Springs. En Mississippi, el gobernador Tate Reeves informó que al menos una persona resultó herida y miles quedaron sin servicio eléctrico.\n\n#CodigoActualTV #EEUU #Tornado #Arkansas #Clima",
+    "created_time": "2026-12-06T23:53:42+0000",
+    "permalink_url": "/reel/1517068876965391/",
+    "length": 16.8,
+    "insights": {
+     "blue_reels_play_count": 132,
+     "fb_reels_total_plays": 142,
+     "fb_reels_replay_count": 10,
+     "post_video_followers": 0,
+     "post_video_avg_time_watched": 3959,
+     "post_video_view_time": 518659,
+     "post_video_social_actions": {},
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 4
+     }
+    }
+   },
+   {
+    "id": "1836086700946484",
+    "description": "Varios tornados arrasaron este fin de semana el sur de Estados Unidos, dejando viviendas y negocios destruidos, además de cortes en el suministro eléctrico en Arkansas, Texas, Luisiana y Misisipi.\n\nEl Servicio Meteorológico Nacional informó que cerca de cinco millones de personas permanecieron bajo vigilancia. En Arkansas, la gobernadora Sarah Huckabee Sanders declaró el estado de emergencia, mientras que en Misisipi se reportó al menos una persona herida por las tormentas.\n\n#CodigoActualTV #EEUU #Arkansas #Texas #Clima",
+    "created_time": "2026-12-06T21:56:48+0000",
+    "permalink_url": "/reel/1836086700946484/",
+    "length": 11.2,
+    "insights": {
+     "blue_reels_play_count": 233,
+     "fb_reels_total_plays": 276,
+     "fb_reels_replay_count": 43,
+     "post_video_followers": 1,
+     "post_video_avg_time_watched": 6061,
+     "post_video_view_time": 1406270,
+     "post_video_social_actions": {
+      "SHARE": 2
+     },
+     "post_video_likes_by_reaction_type": {
+      "REACTION_SORRY": 1,
+      "REACTION_WOW": 1,
+      "REACTION_LIKE": 7
+     }
+    }
+   },
+   {
+    "id": "1059447743834992",
+    "description": "Un proyectil lanzado por los rebeldes hutíes impactó este domingo contra la Torre Al Faisaliá en Riad, la capital de Arabia Saudí. Según el portavoz militar de los hutíes, Yahya Sari, la acción fue una respuesta directa a los bombardeos de la coalición saudí en Yemen.\n\nPor su parte, la Defensa Civil saudí confirmó que el ataque con dron causó daños materiales limitados en el edificio de oficinas y aseguró que no se registraron personas heridas. El organismo estatal indicó que los servicios de emergencia respondieron de inmediato para asegurar la zona.\n\n#CodigoActualTV #MedioOriente #ArabiaSaudita #Yemen #Riad",
+    "created_time": "2026-12-06T18:56:40+0000",
+    "permalink_url": "/reel/1059447743834992/",
+    "length": 9.533,
+    "insights": {
+     "blue_reels_play_count": 751,
+     "fb_reels_total_plays": 900,
+     "fb_reels_replay_count": 149,
+     "post_video_followers": 2,
+     "post_video_avg_time_watched": 6649,
+     "post_video_view_time": 4900498,
+     "post_video_social_actions": {},
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 12
+     }
+    }
+   },
+   {
+    "id": "1684704879728140",
+    "description": "El Ejército de Israel abatió este domingo a Nafez Sabih, considerado el máximo responsable del ala militar de Hamás en la Franja de Gaza, durante un bombardeo en la ciudad de Gaza que dejó al menos cuatro muertos, incluidos dos niños, según informaron el Ministerio de Defensa israelí y fuentes médicas del hospital Al Shifa.\n\nEl primer ministro en funciones, Benjamin Netanyahu, y el ministro de Defensa, Israel Katz, destacaron en un comunicado conjunto que Sabih es el quinto jefe del grupo armado eliminado desde octubre de 2023. Las autoridades israelíes señalaron que el fallecido estuvo implicado en numerosos ataques y advirtieron que mantendrán la persecución contra los líderes de la organización.\n\n#CodigoActualTV #MedioOriente #Israel #Hamas #Gaza",
+    "created_time": "2026-12-06T17:58:19+0000",
+    "permalink_url": "/reel/1684704879728140/",
+    "length": 12.52,
+    "insights": {
+     "blue_reels_play_count": 230,
+     "fb_reels_total_plays": 271,
+     "fb_reels_replay_count": 41,
+     "post_video_followers": 0,
+     "post_video_avg_time_watched": 6318,
+     "post_video_view_time": 1440665,
+     "post_video_social_actions": {
+      "SHARE": 8
+     },
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 4
+     }
+    }
+   },
+   {
     "id": "1925762141727687",
     "description": "Durante un procedimiento policial en una zona residencial, la menor intentó detener al agente mientras esposaba a su madre en el suelo y la subía a la patrulla, generando una ola de reacciones y debate en redes sociales sobre el impacto emocional de estos momentos en los niños. \n\n¿Qué opinas de esta situación?  \n\n#Noticias #EstadosUnidos #Viral #Policía #Niñez #Actualidad #Impactante #Internacional #ÚltimaHora #Conmovedor",
     "created_time": "2026-12-01T15:31:41+0000",
     "permalink_url": "/reel/1925762141727687/",
     "length": 52.666,
     "insights": {
-     "blue_reels_play_count": 15499,
-     "fb_reels_total_plays": 17825,
+     "blue_reels_play_count": 15525,
+     "fb_reels_total_plays": 17851,
      "fb_reels_replay_count": 2326,
      "post_video_followers": 35,
-     "post_video_avg_time_watched": 20052,
-     "post_video_view_time": 310751770,
+     "post_video_avg_time_watched": 20043,
+     "post_video_view_time": 311170239,
      "post_video_social_actions": {
-      "SHARE": 54,
-      "COMMENT": 64
+      "COMMENT": 64,
+      "SHARE": 54
      },
      "post_video_likes_by_reaction_type": {
-      "REACTION_LIKE": 113,
-      "REACTION_SORRY": 48,
-      "REACTION_ANGER": 85,
-      "REACTION_WOW": 9,
+      "REACTION_LOVE": 1,
       "REACTION_HAHA": 1,
-      "REACTION_LOVE": 1
+      "REACTION_WOW": 9,
+      "REACTION_ANGER": 85,
+      "REACTION_SORRY": 48,
+      "REACTION_LIKE": 114
      }
     }
    },
@@ -7367,12 +7810,12 @@
     "permalink_url": "/reel/1705366057984122/",
     "length": 17.7,
     "insights": {
-     "blue_reels_play_count": 1658,
-     "fb_reels_total_plays": 1852,
-     "fb_reels_replay_count": 194,
+     "blue_reels_play_count": 1659,
+     "fb_reels_total_plays": 1854,
+     "fb_reels_replay_count": 195,
      "post_video_followers": 5,
-     "post_video_avg_time_watched": 5087,
-     "post_video_view_time": 8434879,
+     "post_video_avg_time_watched": 5091,
+     "post_video_view_time": 8447576,
      "post_video_social_actions": {
       "SHARE": 12
      },
@@ -7570,12 +8013,12 @@
     "permalink_url": "/reel/2018820185740996/",
     "length": 23.466,
     "insights": {
-     "blue_reels_play_count": 2823,
-     "fb_reels_total_plays": 3222,
+     "blue_reels_play_count": 2824,
+     "fb_reels_total_plays": 3223,
      "fb_reels_replay_count": 399,
      "post_video_followers": 3,
-     "post_video_avg_time_watched": 8474,
-     "post_video_view_time": 23922780,
+     "post_video_avg_time_watched": 8471,
+     "post_video_view_time": 23923685,
      "post_video_social_actions": {
       "SHARE": 3
      },
@@ -7721,12 +8164,12 @@
     "permalink_url": "/reel/1155658153527081/",
     "length": 20.166,
     "insights": {
-     "blue_reels_play_count": 51986,
-     "fb_reels_total_plays": 64706,
-     "fb_reels_replay_count": 12720,
+     "blue_reels_play_count": 52045,
+     "fb_reels_total_plays": 64778,
+     "fb_reels_replay_count": 12733,
      "post_video_followers": 272,
-     "post_video_avg_time_watched": 11428,
-     "post_video_view_time": 593784362,
+     "post_video_avg_time_watched": 11427,
+     "post_video_view_time": 594387526,
      "post_video_social_actions": {
       "COMMENT": 164,
       "SHARE": 130
@@ -7734,7 +8177,7 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_SORRY": 12,
       "REACTION_LOVE": 224,
-      "REACTION_LIKE": 2664,
+      "REACTION_LIKE": 2666,
       "REACTION_WOW": 67,
       "REACTION_ANGER": 13,
       "REACTION_HAHA": 27
@@ -8002,21 +8445,21 @@
     "permalink_url": "/reel/2272428943653185/",
     "length": 176.766,
     "insights": {
-     "blue_reels_play_count": 101996,
-     "fb_reels_total_plays": 109149,
-     "fb_reels_replay_count": 7153,
-     "post_video_followers": 203,
-     "post_video_avg_time_watched": 45195,
-     "post_video_view_time": 4607683382,
+     "blue_reels_play_count": 103234,
+     "fb_reels_total_plays": 110479,
+     "fb_reels_replay_count": 7245,
+     "post_video_followers": 209,
+     "post_video_avg_time_watched": 45283,
+     "post_video_view_time": 4674338426,
      "post_video_social_actions": {
-      "COMMENT": 99,
-      "SHARE": 375
+      "COMMENT": 100,
+      "SHARE": 379
      },
      "post_video_likes_by_reaction_type": {
-      "REACTION_HAHA": 2,
-      "REACTION_LOVE": 918,
-      "REACTION_LIKE": 5366,
-      "REACTION_WOW": 21,
+      "REACTION_HAHA": 3,
+      "REACTION_LOVE": 938,
+      "REACTION_LIKE": 5456,
+      "REACTION_WOW": 22,
       "REACTION_SORRY": 3
      }
     }
@@ -8095,12 +8538,12 @@
     "permalink_url": "/reel/2183662912220346/",
     "length": 33.566,
     "insights": {
-     "blue_reels_play_count": 5284,
-     "fb_reels_total_plays": 5711,
+     "blue_reels_play_count": 5285,
+     "fb_reels_total_plays": 5712,
      "fb_reels_replay_count": 427,
      "post_video_followers": 11,
-     "post_video_avg_time_watched": 9135,
-     "post_video_view_time": 48273994,
+     "post_video_avg_time_watched": 9134,
+     "post_video_view_time": 48274057,
      "post_video_social_actions": {
       "SHARE": 15,
       "COMMENT": 4
@@ -8563,12 +9006,12 @@
     "permalink_url": "/reel/2109852926349748/",
     "length": 37.886,
     "insights": {
-     "blue_reels_play_count": 40676,
-     "fb_reels_total_plays": 48226,
+     "blue_reels_play_count": 40679,
+     "fb_reels_total_plays": 48229,
      "fb_reels_replay_count": 7550,
      "post_video_followers": 232,
-     "post_video_avg_time_watched": 17581,
-     "post_video_view_time": 715141774,
+     "post_video_avg_time_watched": 17580,
+     "post_video_view_time": 715162467,
      "post_video_social_actions": {
       "COMMENT": 42,
       "SHARE": 84
@@ -8768,12 +9211,12 @@
     "permalink_url": "/reel/1496342809035093/",
     "length": 121.6,
     "insights": {
-     "blue_reels_play_count": 47822,
-     "fb_reels_total_plays": 53657,
+     "blue_reels_play_count": 47831,
+     "fb_reels_total_plays": 53666,
      "fb_reels_replay_count": 5835,
      "post_video_followers": 213,
-     "post_video_avg_time_watched": 28297,
-     "post_video_view_time": 1352576628,
+     "post_video_avg_time_watched": 28292,
+     "post_video_view_time": 1352598821,
      "post_video_social_actions": {
       "SHARE": 2109,
       "COMMENT": 1098
@@ -8795,12 +9238,12 @@
     "permalink_url": "/reel/2470706133459840/",
     "length": 37.666,
     "insights": {
-     "blue_reels_play_count": 40020,
-     "fb_reels_total_plays": 51164,
-     "fb_reels_replay_count": 11144,
+     "blue_reels_play_count": 40040,
+     "fb_reels_total_plays": 51189,
+     "fb_reels_replay_count": 11149,
      "post_video_followers": 157,
-     "post_video_avg_time_watched": 22992,
-     "post_video_view_time": 920166709,
+     "post_video_avg_time_watched": 22995,
+     "post_video_view_time": 920741742,
      "post_video_social_actions": {
       "COMMENT": 1313,
       "SHARE": 223
@@ -8809,7 +9252,7 @@
       "REACTION_SORRY": 4,
       "REACTION_ANGER": 9,
       "REACTION_LOVE": 419,
-      "REACTION_LIKE": 4732,
+      "REACTION_LIKE": 4733,
       "REACTION_HAHA": 30,
       "REACTION_WOW": 16
      }
@@ -8886,12 +9329,12 @@
     "permalink_url": "/reel/1121926210707777/",
     "length": 55.066,
     "insights": {
-     "blue_reels_play_count": 48697,
-     "fb_reels_total_plays": 54281,
+     "blue_reels_play_count": 48702,
+     "fb_reels_total_plays": 54286,
      "fb_reels_replay_count": 5584,
      "post_video_followers": 71,
-     "post_video_avg_time_watched": 20659,
-     "post_video_view_time": 1006034645,
+     "post_video_avg_time_watched": 20657,
+     "post_video_view_time": 1006051962,
      "post_video_social_actions": {
       "SHARE": 320,
       "COMMENT": 122
@@ -9155,12 +9598,12 @@
     "permalink_url": "/reel/1441506064296410/",
     "length": 66.4,
     "insights": {
-     "blue_reels_play_count": 55851,
-     "fb_reels_total_plays": 64020,
+     "blue_reels_play_count": 55852,
+     "fb_reels_total_plays": 64021,
      "fb_reels_replay_count": 8169,
      "post_video_followers": 276,
      "post_video_avg_time_watched": 25023,
-     "post_video_view_time": 1397498988,
+     "post_video_view_time": 1397500215,
      "post_video_social_actions": {
       "COMMENT": 115,
       "SHARE": 117
@@ -9407,12 +9850,12 @@
     "permalink_url": "/reel/27786525387690252/",
     "length": 162.679,
     "insights": {
-     "blue_reels_play_count": 432,
-     "fb_reels_total_plays": 461,
+     "blue_reels_play_count": 433,
+     "fb_reels_total_plays": 462,
      "fb_reels_replay_count": 29,
      "post_video_followers": 0,
-     "post_video_avg_time_watched": 12520,
-     "post_video_view_time": 5408735,
+     "post_video_avg_time_watched": 12515,
+     "post_video_view_time": 5419054,
      "post_video_social_actions": {
       "SHARE": 20
      },
@@ -9627,12 +10070,12 @@
     "permalink_url": "/reel/1314675544062280/",
     "length": 54.288,
     "insights": {
-     "blue_reels_play_count": 2712,
-     "fb_reels_total_plays": 3071,
+     "blue_reels_play_count": 2713,
+     "fb_reels_total_plays": 3072,
      "fb_reels_replay_count": 359,
      "post_video_followers": 6,
-     "post_video_avg_time_watched": 19125,
-     "post_video_view_time": 51869542,
+     "post_video_avg_time_watched": 19119,
+     "post_video_view_time": 51869857,
      "post_video_social_actions": {
       "COMMENT": 1,
       "SHARE": 26
@@ -9672,12 +10115,12 @@
     "permalink_url": "/reel/4206605849637982/",
     "length": 56.5,
     "insights": {
-     "blue_reels_play_count": 41720,
-     "fb_reels_total_plays": 53734,
+     "blue_reels_play_count": 41721,
+     "fb_reels_total_plays": 53735,
      "fb_reels_replay_count": 12014,
      "post_video_followers": 359,
-     "post_video_avg_time_watched": 29030,
-     "post_video_view_time": 1211113662,
+     "post_video_avg_time_watched": 29029,
+     "post_video_view_time": 1211119654,
      "post_video_social_actions": {
       "SHARE": 115,
       "COMMENT": 70
@@ -9917,9 +10360,9 @@
  "instagram": {
   "cuenta": {
    "id": "17841462608748546",
-   "followers_count": 10,
+   "followers_count": 14,
    "follows_count": 1,
-   "media_count": 90,
+   "media_count": 103,
    "username": "codigoactualtv"
   },
   "publico": {
@@ -9944,7 +10387,7 @@
     "title": "Cuentas alcanzadas",
     "description": "Número de cuentas únicas que vieron tu contenido al menos una vez, incluido el de los anuncios. El contenido incluye publicaciones, historias, reels, videos y videos en vivo. El alcance es diferente de las impresiones, que pueden incluir varias visualizaciones del contenido por parte de las mismas cuentas. Esta métrica es una estimación y está en desarrollo.",
     "total_value": {
-     "value": 8448
+     "value": 11585
     }
    },
    {
@@ -9954,7 +10397,7 @@
     "title": "Visualizaciones",
     "description": "Número de veces que se vio o se mostró tu contenido, incluidos reels, publicaciones e historias.",
     "total_value": {
-     "value": 10628
+     "value": 14546
     }
    },
    {
@@ -9964,118 +10407,343 @@
     "title": "Cuentas que interactuaron",
     "description": "Número de cuentas que interactuaron con tu contenido, incluido el de los anuncios. El contenido incluye publicaciones, historias, reels, videos y videos en vivo. Las interacciones pueden incluir acciones como Me gusta, comentarios, respuestas o veces que se guardó o compartió el contenido. Estas métricas son una estimación y están en desarrollo.",
     "total_value": {
-     "value": 315
+     "value": 355
     }
    }
   ],
   "media": [
    {
-    "id": "18343212952276806",
-    "caption": "El líder de la oposición israelí, Gadi Eisenkot, tiene hasta la medianoche de este domingo 6 de diciembre para definir si logró formar un nuevo Gobierno que ponga fin al mandato del primer ministro en funciones, Benjamin Netanyahu, tras las elecciones parlamentarias del 27 de octubre.\n\nEn la antesala del límite legal, seis diputados que pertenecían al bloque de Naftali Bennett se integraron al partido Yashar! de Eisenkot, elevando su bancada a 27 escaños e igualando al partido Likud de Netanyahu. De acuerdo con reportes sobre las negociaciones, el dirigente busca concretar una alianza de 62 legisladores o presentar una opción de emergencia ante la Knésset.\n\n#CodigoActualTV #Israel #MedioOriente #Eisenkot #Netanyahu #Knesset",
+    "id": "17967938967248670",
+    "caption": "El director de la CIA, John Ratcliffe, aseguró que los funcionarios que planificaron la captura del exmandatario venezolano Nicolás Maduro trabajan ahora en asuntos vinculados con Cuba. Durante el foro en California, el funcionario afirmó que en mayo transmitió a La Habana una advertencia para que evitaran la misma situación.\n\nRatcliffe indicó que el mensaje incluía la experiencia del operativo en Venezuela y señaló la influencia de Irán, Rusia y China en la isla. Por su parte, el presidente Donald Trump afirmó que las autoridades cubanas buscan un entendimiento con Washington ante sus dificultades económicas.\n\n#CodigoActualTV #EEUU #Cuba #Venezuela #CIA",
+    "comments_count": 0,
+    "like_count": 0,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/Dgobf4qGNo7/",
+    "timestamp": "2026-12-07T03:09:16+0000",
+    "insights": {
+     "reach": 0,
+     "views": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "17970990006232286",
+    "caption": "El Comando Central de Estados Unidos confirmó este domingo que un avión de combate F-16 fue derribado por error el pasado 4 de diciembre cerca del estrecho de Ormuz. Según el organismo militar, otra aeronave estadounidense señaló al aparato como un blanco por equivocación en medio de un entorno operativo cambiante.\n\nEl piloto logró salir eyectado de emergencia y fue rescatado en buenas condiciones, según informó la institución. Por su parte, el Pentágono anunció que dejará de utilizar la expresión fuego amigo y adoptará el término ataque erróneo para describir este tipo de incidentes entre fuerzas aliadas.\n\n#CodigoActualTV #EEUU #MedioOriente #Ormuz #Pentagono",
     "comments_count": 0,
     "like_count": 1,
     "media_product_type": "FEED",
     "media_type": "IMAGE",
-    "permalink": "https://www.instagram.com/p/DgnOuPxFu4_/",
-    "timestamp": "2026-12-06T15:58:28+0000",
+    "permalink": "https://www.instagram.com/p/DgoPipRDLTv/",
+    "timestamp": "2026-12-07T01:24:50+0000",
     "insights": {
-     "reach": 1,
-     "views": 1,
+     "reach": 9,
+     "views": 18,
      "shares": 0,
      "saved": 0,
      "total_interactions": 2
     }
    },
    {
-    "id": "18139398745678168",
-    "caption": "La operadora minera canadiense Barrick Mining confirmó la muerte de cuatro empleados y cuatro contratistas tras el ataque y toma de rehenes ocurrido este fin de semana en el proyecto de Reko Diq, ubicado en el suroeste de Pakistán. La compañía anunció la suspensión temporal de todas las actividades en el yacimiento por motivos de seguridad.\n\nEl asalto fue reivindicado por el grupo separatista Frente de Liberación de Baluchistán. Por su parte, el Gobierno paquistaní dio por concluida la operación de rescate tras abatir a siete insurgentes y rescatar a más de un millar de trabajadores, según informaron las autoridades locales.\n\n#CodigoActualTV #Asia #Pakistan #Baluchistan #Seguridad",
+    "id": "18470691538137508",
+    "caption": "Cerca de cinco millones de personas permanecieron bajo alerta este domingo en varios estados del sur de Estados Unidos, tras el paso de varios tornados que golpearon Arkansas, Louisiana y Mississippi, según el Servicio Meteorológico Nacional.\n\nLa gobernadora de Arkansas, Sarah Huckabee Sanders, declaró el estado de emergencia para enviar recursos a las zonas afectadas, tras registrarse destrozos en viviendas y negocios en la localidad de Siloam Springs. En Mississippi, el gobernador Tate Reeves informó que al menos una persona resultó herida y miles quedaron sin servicio eléctrico.\n\n#CodigoActualTV #EEUU #Tornado #Arkansas #Clima",
     "comments_count": 0,
     "like_count": 1,
-    "media_product_type": "FEED",
-    "media_type": "IMAGE",
-    "permalink": "https://www.instagram.com/p/DgnDUCYoFdJ/",
-    "timestamp": "2026-12-06T14:18:48+0000",
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgoFJfENkGy/",
+    "timestamp": "2026-12-06T23:54:18+0000",
     "insights": {
-     "reach": 1,
-     "views": 2,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 2
+     "reach": 128,
+     "views": 155,
+     "shares": 1,
+     "saved": 1,
+     "total_interactions": 3,
+     "ig_reels_avg_watch_time": 5081
     }
    },
    {
-    "id": "17974195124961749",
-    "caption": "Fuerzas ucranianas atacaron con drones durante la madrugada de este domingo una planta química en la región rusa de Tver, ubicada a unos 200 kilómetros al noroeste de Moscú, según informaron autoridades locales.\n\nEl gobernador de Tver, Vitali Koroliov, reportó que las defensas repelieron la incursión en la localidad de Rédkino, aunque se registró un incendio en un taller que posteriormente fue controlado por los bomberos. De acuerdo con reportes de prensa, las instalaciones producen insumos químicos y catalizadores utilizados en la fabricación de combustible para misiles de crucero.\n\nPor su parte, el Ministerio de Defensa de Rusia afirmó haber neutralizado 417 drones sobre 12 regiones del país durante la noche, mientras que la alcaldía de Moscú indicó que decenas de aparatos fueron derribados cerca de la capital.\n\n#CodigoActualTV #Rusia #Ucrania #GuerraEnUcrania #Moscu #Drones",
-    "comments_count": 0,
-    "like_count": 1,
-    "media_product_type": "FEED",
-    "media_type": "IMAGE",
-    "permalink": "https://www.instagram.com/p/Dgm7rNrjOW-/",
-    "timestamp": "2026-12-06T13:12:01+0000",
-    "insights": {
-     "reach": 2,
-     "views": 2,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 2
-    }
-   },
-   {
-    "id": "18135465226703023",
-    "caption": "El Ejército israelí abatió en la madrugada de este domingo a Nafez Sabih, identificado como el máximo comandante de las Brigadas Al Qassam, ala militar de Hamás, durante un bombardeo aéreo contra un apartamento en la ciudad de Gaza.\n\nDe acuerdo con el Ministerio de Defensa y el primer ministro israelí, Benjamín Netanyahu, la ofensiva se dirigió contra el dirigente militar, a quien atribuyen diversos ataques contra sus tropas y ciudadanos. Fuentes del hospital Al Shifa y reportes locales indicaron que en el lugar también murieron otras tres personas.\n\nSegún las autoridades israelíes, Sabih es el quinto jefe del brazo armado de la organización palestina abatido en operativos militares desde octubre de 2023.\n\n#CodigoActualTV #MedioOriente #Gaza #Israel #Hamas #FranjaDeGaza",
-    "comments_count": 0,
-    "like_count": 1,
-    "media_product_type": "FEED",
-    "media_type": "IMAGE",
-    "permalink": "https://www.instagram.com/p/Dgmzh2pjPbo/",
-    "timestamp": "2026-12-06T12:00:49+0000",
-    "insights": {
-     "reach": 5,
-     "views": 10,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 2
-    }
-   },
-   {
-    "id": "18121562500823111",
-    "caption": "La primera ministra italiana, Giorgia Meloni, inauguró este sábado en Roma el congreso anual de su partido, una cita que contará con la intervención de la francesa Marine Le Pen y el español Santiago Abascal.\n\nDurante su discurso, Meloni defendió su gestión y propuso ampliar los acuerdos con terceros países para abrir centros de repatriación fuera del bloque comunitario. Asimismo, cuestionó la política migratoria del Gobierno de España y afirmó que la Unión Europea avanza hacia posturas afines a las de Roma en control fronterizo.\n\nPor su parte, Le Pen respaldó la articulación entre estas fuerzas para incidir en las decisiones del continente, mientras figuras de la oposición italiana declinaron asistir y reclamaron atender reclamos del sistema sanitario.\n\n#CodigoActualTV #Europa #Italia #GiorgiaMeloni #Francia #Espana",
-    "comments_count": 0,
-    "like_count": 1,
-    "media_product_type": "FEED",
-    "media_type": "IMAGE",
-    "permalink": "https://www.instagram.com/p/DglZo2ijG4R/",
-    "timestamp": "2026-12-05T22:55:22+0000",
-    "insights": {
-     "reach": 4,
-     "views": 8,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 2
-    }
-   },
-   {
-    "id": "18079159892777228",
-    "caption": "Varios buques cisterna fueron alcanzados por proyectiles este sábado en las inmediaciones del estrecho de Ormuz, según informaron la Marina británica e instituciones militares de Irán.\n\nLa entidad británica de Operaciones Marítimas Comerciales (UKMTO) reportó impactos en al menos tres petroleros cerca de Emiratos Árabes Unidos y el golfo de Omán. Según la organización, se registraron tripulantes heridos y conatos de incendio ya sofocados, sin daño ambiental detectado hasta el momento.\n\nPor su parte, la Guardia Revolucionaria iraní afirmó que cinco embarcaciones sufrieron explosiones por circular por rutas no autorizadas en el paso marítimo. Teherán mantiene restricciones de navegación en la zona, mientras Washington sostiene que vigila el área para garantizar el tránsito comercial.\n\n#CodigoActualTV #EstrechoDeOrmuz #Iran #MedioOriente #Petroleo #ComercioMaritimo",
+    "id": "18143280223528832",
+    "caption": "Al menos 80 personas murieron tras incursiones de hombres armados en varias comunidades del centro de Nigeria, informaron autoridades locales este domingo.\n\nStephen Gyang Pwajok, funcionario de Barkin Ladi, detalló que se hallaron 52 cuerpos en Gindi Akwati y cerca de 27 en Kakuri. La región del estado de Plateau enfrenta tensiones prolongadas por el acceso a la tierra entre pastores fulani y agricultores, agravadas por el cambio climático y el crecimiento demográfico, según reportes.\n\n#CodigoActualTV #Nigeria #Africa #Violencia #Plato",
     "comments_count": 0,
     "like_count": 3,
     "media_product_type": "FEED",
     "media_type": "IMAGE",
-    "permalink": "https://www.instagram.com/p/DglTIFCDTfK/",
-    "timestamp": "2026-12-05T21:58:27+0000",
+    "permalink": "https://www.instagram.com/p/Dgn-FoTJcoq/",
+    "timestamp": "2026-12-06T22:52:17+0000",
     "insights": {
-     "reach": 16,
-     "views": 26,
+     "reach": 6,
+     "views": 11,
      "shares": 0,
      "saved": 0,
      "total_interactions": 4
     }
    },
    {
+    "id": "18485033677131367",
+    "caption": "Varios tornados arrasaron este fin de semana el sur de Estados Unidos, dejando viviendas y negocios destruidos, además de cortes en el suministro eléctrico en Arkansas, Texas, Luisiana y Misisipi.\n\nEl Servicio Meteorológico Nacional informó que cerca de cinco millones de personas permanecieron bajo vigilancia. En Arkansas, la gobernadora Sarah Huckabee Sanders declaró el estado de emergencia, mientras que en Misisipi se reportó al menos una persona herida por las tormentas.\n\n#CodigoActualTV #EEUU #Arkansas #Texas #Clima",
+    "comments_count": 0,
+    "like_count": 15,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dgn3xb1Jq8Y/",
+    "timestamp": "2026-12-06T21:57:34+0000",
+    "insights": {
+     "reach": 1237,
+     "views": 1530,
+     "shares": 1,
+     "saved": 2,
+     "total_interactions": 20,
+     "ig_reels_avg_watch_time": 5801
+    }
+   },
+   {
+    "id": "18427091551157329",
+    "caption": "Varios tornados afectaron este fin de semana el sur de Estados Unidos, principalmente en Texas y Arkansas, donde se registraron daños materiales y cortes en el suministro eléctrico.\n\nEl Servicio Meteorológico Nacional informó que cerca de cinco millones de personas quedaron bajo vigilancia de tornado. La gobernadora de Arkansas, Sarah Huckabee Sanders, declaró estado de emergencia para agilizar la asistencia.\n\n#CodigoActualTV #EEUU #Tornado #Texas #Arkansas",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/Dgn3pn-mqBT/",
+    "timestamp": "2026-12-06T21:56:04+0000",
+    "insights": {
+     "reach": 13,
+     "views": 29,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 4
+    }
+   },
+   {
+    "id": "17917284954593837",
+    "caption": "Cinco hermanos menores de edad, incluido un bebé de cuatro meses, murieron la noche del sábado tras un deslizamiento de tierra que sepultó su vivienda en el barrio Nuevo Israel de Santo Domingo de los Tsáchilas, en Ecuador.\n\nSegún informó el servicio de emergencia ECU 911, el alud ocurrió en medio de las fuertes precipitaciones asociadas al fenómeno de El Niño. Los organismos de socorro evacuaron de manera preventiva a otras diez personas, mientras que la Secretaría Nacional de Gestión de Riesgos reportó 45 fallecidos a nivel nacional desde el inicio de la temporada de lluvias.\n\n#CodigoActualTV #Ecuador #ElNino #Lluvias #Latinoamerica",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DgnwoKJGg38/",
+    "timestamp": "2026-12-06T20:54:41+0000",
+    "insights": {
+     "reach": 5,
+     "views": 9,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 4
+    }
+   },
+   {
+    "id": "18074246942788159",
+    "caption": "La empresa de exploración submarina Ocean Infinity reanudó las operaciones para buscar los restos del vuelo MH370 de Malaysia Airlines en el océano Índico, según informó la agrupación de familiares de las víctimas Voice370.\n\nLa aeronave desapareció el 8 de marzo de 2014 con 239 personas a bordo cuando cubría la ruta entre Kuala Lumpur y Pekín. El nuevo rastreo abarca un área pendiente de más de 7.400 kilómetros cuadrados al oeste de Australia, como parte de una prórroga de contrato firmada con el Gobierno de Malasia.\n\nEl acuerdo mantiene la condición de que las autoridades malasias no realizarán ningún pago de los 70 millones de dólares acordados a menos que la compañía consiga localizar la aeronave.\n\n#CodigoActualTV #MH370 #MalaysiaAirlines #OceanoIndico #Malasia",
+    "comments_count": 0,
+    "like_count": 3,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DgnqnWsjgGC/",
+    "timestamp": "2026-12-06T20:02:11+0000",
+    "insights": {
+     "reach": 8,
+     "views": 23,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 5
+    }
+   },
+   {
+    "id": "17948397693380318",
+    "caption": "Un proyectil lanzado por los rebeldes hutíes impactó este domingo contra la Torre Al Faisaliá en Riad, la capital de Arabia Saudí. Según el portavoz militar de los hutíes, Yahya Sari, la acción fue una respuesta directa a los bombardeos de la coalición saudí en Yemen.\n\nPor su parte, la Defensa Civil saudí confirmó que el ataque con dron causó daños materiales limitados en el edificio de oficinas y aseguró que no se registraron personas heridas. El organismo estatal indicó que los servicios de emergencia respondieron de inmediato para asegurar la zona.\n\n#CodigoActualTV #MedioOriente #ArabiaSaudita #Yemen #Riad",
+    "comments_count": 0,
+    "like_count": 25,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgnjKJ0yMRh/",
+    "timestamp": "2026-12-06T18:57:19+0000",
+    "insights": {
+     "reach": 1646,
+     "views": 2012,
+     "shares": 0,
+     "saved": 3,
+     "total_interactions": 30,
+     "ig_reels_avg_watch_time": 5558
+    }
+   },
+   {
+    "id": "17918089419565302",
+    "caption": "El Supremo Tribunal de Brasil alcanzó este domingo una mayoría favorable a la ley que reduce las penas por la trama golpista y que podría beneficiar al exmandatario Jair Bolsonaro, condenado a 27 años de cárcel. La votación seguirá abierta hasta el 15 de diciembre.\n\nSeis de los diez magistrados ya respaldaron la constitucionalidad de la norma aprobada por el Parlamento, según informó el alto tribunal. Bolsonaro cumple actualmente prisión domiciliaria tras recibir el alta médica tras estar internado por una obstrucción intestinal y una neumonía.\n\n#CodigoActualTV #Brasil #JairBolsonaro #Latinoamerica #LulaDaSilva",
+    "comments_count": 0,
+    "like_count": 3,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DgnjDaKDQ2G/",
+    "timestamp": "2026-12-06T18:56:07+0000",
+    "insights": {
+     "reach": 9,
+     "views": 10,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 5
+    }
+   },
+   {
+    "id": "18005042907034119",
+    "caption": "El Ejército de Israel abatió este domingo a Nafez Sabih, considerado el máximo responsable del ala militar de Hamás en la Franja de Gaza, durante un bombardeo en la ciudad de Gaza que dejó al menos cuatro muertos, incluidos dos niños, según informaron el Ministerio de Defensa israelí y fuentes médicas del hospital Al Shifa.\n\nEl primer ministro en funciones, Benjamin Netanyahu, y el ministro de Defensa, Israel Katz, destacaron en un comunicado conjunto que Sabih es el quinto jefe del grupo armado eliminado desde octubre de 2023. Las autoridades israelíes señalaron que el fallecido estuvo implicado en numerosos ataques y advirtieron que mantendrán la persecución contra los líderes de la organización.\n\n#CodigoActualTV #MedioOriente #Israel #Hamas #Gaza",
+    "comments_count": 0,
+    "like_count": 5,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgncfIcIvnK/",
+    "timestamp": "2026-12-06T17:58:58+0000",
+    "insights": {
+     "reach": 119,
+     "views": 134,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 7,
+     "ig_reels_avg_watch_time": 6026
+    }
+   },
+   {
+    "id": "18009454860008121",
+    "caption": "La Policía de Nueva Gales del Sur informó sobre el hallazgo de restos humanos y partes de una tabla de surf en la playa de Handkerchief, tras el reporte de un ataque de tiburón a un joven de unos 20 años.\n\nLos equipos de emergencia desplegaron un operativo terrestre y marítimo luego de recibir la alerta. La playa fue cerrada al público mientras las autoridades continúan con las labores de búsqueda y preparan el informe forense.\n\n#CodigoActualTV #Australia #Tiburon #Internacionales #Noticias",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/Dgnb0GKGgzd/",
+    "timestamp": "2026-12-06T17:52:52+0000",
+    "insights": {
+     "reach": 14,
+     "views": 19,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 4
+    }
+   },
+   {
+    "id": "18136167328688657",
+    "caption": "Un rascacielos en la capital de Arabia Saudí fue alcanzado este domingo tras una amenaza de los rebeldes hutíes de Yemen, según reportes de prensa y un funcionario regional.\n\nEl portavoz de la coalición militar liderada por Arabia Saudí, Turki al Maliki, confirmó el impacto de un proyectil en un edificio de oficinas en Riad, señalando que las primeras evaluaciones descartan personas heridas.\n\n#CodigoActualTV #MedioOriente #ArabiaSaudi #Yemen #Huties",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DgnVph5DNYi/",
+    "timestamp": "2026-12-06T16:58:56+0000",
+    "insights": {
+     "reach": 4,
+     "views": 7,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 4
+    }
+   },
+   {
+    "id": "18343212952276806",
+    "caption": "El líder de la oposición israelí, Gadi Eisenkot, tiene hasta la medianoche de este domingo 6 de diciembre para definir si logró formar un nuevo Gobierno que ponga fin al mandato del primer ministro en funciones, Benjamin Netanyahu, tras las elecciones parlamentarias del 27 de octubre.\n\nEn la antesala del límite legal, seis diputados que pertenecían al bloque de Naftali Bennett se integraron al partido Yashar! de Eisenkot, elevando su bancada a 27 escaños e igualando al partido Likud de Netanyahu. De acuerdo con reportes sobre las negociaciones, el dirigente busca concretar una alianza de 62 legisladores o presentar una opción de emergencia ante la Knésset.\n\n#CodigoActualTV #Israel #MedioOriente #Eisenkot #Netanyahu #Knesset",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DgnOuPxFu4_/",
+    "timestamp": "2026-12-06T15:58:28+0000",
+    "insights": {
+     "reach": 3,
+     "views": 4,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 4
+    }
+   },
+   {
+    "id": "18139398745678168",
+    "caption": "La operadora minera canadiense Barrick Mining confirmó la muerte de cuatro empleados y cuatro contratistas tras el ataque y toma de rehenes ocurrido este fin de semana en el proyecto de Reko Diq, ubicado en el suroeste de Pakistán. La compañía anunció la suspensión temporal de todas las actividades en el yacimiento por motivos de seguridad.\n\nEl asalto fue reivindicado por el grupo separatista Frente de Liberación de Baluchistán. Por su parte, el Gobierno paquistaní dio por concluida la operación de rescate tras abatir a siete insurgentes y rescatar a más de un millar de trabajadores, según informaron las autoridades locales.\n\n#CodigoActualTV #Asia #Pakistan #Baluchistan #Seguridad",
+    "comments_count": 0,
+    "like_count": 3,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DgnDUCYoFdJ/",
+    "timestamp": "2026-12-06T14:18:48+0000",
+    "insights": {
+     "reach": 4,
+     "views": 6,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 5
+    }
+   },
+   {
+    "id": "17974195124961749",
+    "caption": "Fuerzas ucranianas atacaron con drones durante la madrugada de este domingo una planta química en la región rusa de Tver, ubicada a unos 200 kilómetros al noroeste de Moscú, según informaron autoridades locales.\n\nEl gobernador de Tver, Vitali Koroliov, reportó que las defensas repelieron la incursión en la localidad de Rédkino, aunque se registró un incendio en un taller que posteriormente fue controlado por los bomberos. De acuerdo con reportes de prensa, las instalaciones producen insumos químicos y catalizadores utilizados en la fabricación de combustible para misiles de crucero.\n\nPor su parte, el Ministerio de Defensa de Rusia afirmó haber neutralizado 417 drones sobre 12 regiones del país durante la noche, mientras que la alcaldía de Moscú indicó que decenas de aparatos fueron derribados cerca de la capital.\n\n#CodigoActualTV #Rusia #Ucrania #GuerraEnUcrania #Moscu #Drones",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/Dgm7rNrjOW-/",
+    "timestamp": "2026-12-06T13:12:01+0000",
+    "insights": {
+     "reach": 5,
+     "views": 7,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 4
+    }
+   },
+   {
+    "id": "18135465226703023",
+    "caption": "El Ejército israelí abatió en la madrugada de este domingo a Nafez Sabih, identificado como el máximo comandante de las Brigadas Al Qassam, ala militar de Hamás, durante un bombardeo aéreo contra un apartamento en la ciudad de Gaza.\n\nDe acuerdo con el Ministerio de Defensa y el primer ministro israelí, Benjamín Netanyahu, la ofensiva se dirigió contra el dirigente militar, a quien atribuyen diversos ataques contra sus tropas y ciudadanos. Fuentes del hospital Al Shifa y reportes locales indicaron que en el lugar también murieron otras tres personas.\n\nSegún las autoridades israelíes, Sabih es el quinto jefe del brazo armado de la organización palestina abatido en operativos militares desde octubre de 2023.\n\n#CodigoActualTV #MedioOriente #Gaza #Israel #Hamas #FranjaDeGaza",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/Dgmzh2pjPbo/",
+    "timestamp": "2026-12-06T12:00:49+0000",
+    "insights": {
+     "reach": 10,
+     "views": 18,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 4
+    }
+   },
+   {
+    "id": "18121562500823111",
+    "caption": "La primera ministra italiana, Giorgia Meloni, inauguró este sábado en Roma el congreso anual de su partido, una cita que contará con la intervención de la francesa Marine Le Pen y el español Santiago Abascal.\n\nDurante su discurso, Meloni defendió su gestión y propuso ampliar los acuerdos con terceros países para abrir centros de repatriación fuera del bloque comunitario. Asimismo, cuestionó la política migratoria del Gobierno de España y afirmó que la Unión Europea avanza hacia posturas afines a las de Roma en control fronterizo.\n\nPor su parte, Le Pen respaldó la articulación entre estas fuerzas para incidir en las decisiones del continente, mientras figuras de la oposición italiana declinaron asistir y reclamaron atender reclamos del sistema sanitario.\n\n#CodigoActualTV #Europa #Italia #GiorgiaMeloni #Francia #Espana",
+    "comments_count": 0,
+    "like_count": 2,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DglZo2ijG4R/",
+    "timestamp": "2026-12-05T22:55:22+0000",
+    "insights": {
+     "reach": 6,
+     "views": 13,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 4
+    }
+   },
+   {
+    "id": "18079159892777228",
+    "caption": "Varios buques cisterna fueron alcanzados por proyectiles este sábado en las inmediaciones del estrecho de Ormuz, según informaron la Marina británica e instituciones militares de Irán.\n\nLa entidad británica de Operaciones Marítimas Comerciales (UKMTO) reportó impactos en al menos tres petroleros cerca de Emiratos Árabes Unidos y el golfo de Omán. Según la organización, se registraron tripulantes heridos y conatos de incendio ya sofocados, sin daño ambiental detectado hasta el momento.\n\nPor su parte, la Guardia Revolucionaria iraní afirmó que cinco embarcaciones sufrieron explosiones por circular por rutas no autorizadas en el paso marítimo. Teherán mantiene restricciones de navegación en la zona, mientras Washington sostiene que vigila el área para garantizar el tránsito comercial.\n\n#CodigoActualTV #EstrechoDeOrmuz #Iran #MedioOriente #Petroleo #ComercioMaritimo",
+    "comments_count": 0,
+    "like_count": 4,
+    "media_product_type": "FEED",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DglTIFCDTfK/",
+    "timestamp": "2026-12-05T21:58:27+0000",
+    "insights": {
+     "reach": 17,
+     "views": 27,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 6
+    }
+   },
+   {
     "id": "18103697966084959",
     "caption": "El Ministerio de Agricultura de República Dominicana dispuso la suspensión temporal de las exportaciones de mango hacia la Unión Europea desde el 7 de diciembre de 2026 hasta el 15 de febrero de 2027. La medida se adoptó tras el rechazo y devolución de varios cargamentos por la detección de la mosca caribeña de la fruta.\n\nSegún la Dirección de Sanidad e Inocuidad Agroalimentaria, la restricción preventiva abarca a todas las variedades susceptibles al insecto con el objetivo de preservar el estatus sanitario nacional ante los mercados internacionales. El organismo oficial exhortó a los productores a cumplir la disposición mientras se refuerzan los protocolos fitosanitarios.\n\n#CodigoActualTV #RepublicaDominicana #UnionEuropea #Mangos #Agricultura #Comercio",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 1,
     "media_product_type": "FEED",
     "media_type": "IMAGE",
     "permalink": "https://www.instagram.com/p/DglMP_tmnMc/",
@@ -10085,31 +10753,31 @@
      "views": 3,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 0
+     "total_interactions": 2
     }
    },
    {
     "id": "18143499571625036",
     "caption": "La defensa de Luigi Mangione solicitó este sábado a una jueza federal de Nueva York que su condena no supere los 25 años de prisión por la muerte de Brian Thompson, ejecutivo de la aseguradora UnitedHealthcare, ocurrida en diciembre de 2024.\n\nEn una carta dirigida al tribunal, Mangione se disculpó con los familiares de la víctima y afirmó que cualquier admiración hacia él carece de justificación. Sus abogados explicaron que el acusado padecía dolores severos de espalda y problemas de salud mental tras el rechazo de coberturas médicas, aunque reconocieron que esto no justifica sus actos.\n\nPor su parte, la Fiscalía adelantó que pedirá cadena perpetua el próximo 11 de diciembre. La jueza Margaret Garnett tiene programada la lectura de la sentencia para el 18 de diciembre.\n\n#CodigoActualTV #EEUU #NuevaYork #LuigiMangione #Justicia #UnitedHealthcare",
     "comments_count": 0,
-    "like_count": 1,
+    "like_count": 2,
     "media_product_type": "FEED",
     "media_type": "IMAGE",
     "permalink": "https://www.instagram.com/p/DglGK-1GhQW/",
     "timestamp": "2026-12-05T20:05:16+0000",
     "insights": {
-     "reach": 4,
-     "views": 8,
+     "reach": 5,
+     "views": 9,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 2
+     "total_interactions": 4
     }
    },
    {
     "id": "18116797487065199",
     "caption": "El director ejecutivo de Nvidia, Jensen Huang, enfrentará una tercera citación ante el Congreso de Estados Unidos, anunció el presidente del Comité de Inteligencia de la Cámara de Representantes, Rick Crawford. La investigación evalúa los controles de la empresa tras acusaciones de desvío de chips a China.\n\nLos legisladores Brian Mast y John Moolenaar señalaron que Huang mostró \"ceguera deliberada\" al responder \"no lo sé\" o \"no lo recuerdo\" más de 200 veces ante los comités. Por su parte, el presidente Donald Trump defendió la permanencia de Huang al declarar que no observó actos delictivos. Además, Nvidia informó a las autoridades bursátiles sobre debilidades en sus controles internos.\n\n#CodigoActualTV #EEUU #Nvidia #JensenHuang #Congreso #DonaldTrump",
     "comments_count": 0,
-    "like_count": 1,
+    "like_count": 2,
     "media_product_type": "FEED",
     "media_type": "IMAGE",
     "permalink": "https://www.instagram.com/p/Dgk_HCjjOdM/",
@@ -10119,14 +10787,14 @@
      "views": 13,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 2
+     "total_interactions": 4
     }
    },
    {
     "id": "18107433920528705",
     "caption": "Al menos 26 personas fallecieron y otras 10 resultaron heridas tras incendiarse un camión de carga dentro de un túnel carretero en la provincia de Fujian, en el sureste de China, informaron autoridades locales y medios estatales.\n\nDe acuerdo con las investigaciones preliminares, los neumáticos del vehículo prendieron fuego y alcanzaron un cargamento de plásticos, lo que generó una densa humareda. La mayoría de las víctimas viajaban en un autobús que quedó atrapado detrás del siniestro. El conductor del camión desenganchó la cabina para salir y quedó bajo custodia policial mientras continúan las investigaciones.\n\n#CodigoActualTV #China #Fujian #Incendio #Accidente",
     "comments_count": 0,
-    "like_count": 0,
+    "like_count": 1,
     "media_product_type": "FEED",
     "media_type": "IMAGE",
     "permalink": "https://www.instagram.com/p/Dgk3ewEDHsh/",
@@ -10136,7 +10804,7 @@
      "views": 11,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 1
+     "total_interactions": 3
     }
    },
    {
@@ -10217,8 +10885,8 @@
     "permalink": "https://www.instagram.com/p/DgkOs60DETZ/",
     "timestamp": "2026-12-05T12:00:33+0000",
     "insights": {
-     "reach": 2,
-     "views": 3,
+     "reach": 3,
+     "views": 5,
      "shares": 0,
      "saved": 0,
      "total_interactions": 0
@@ -10234,8 +10902,8 @@
     "permalink": "https://www.instagram.com/p/Dgi15KDmuL6/",
     "timestamp": "2026-12-04T23:04:33+0000",
     "insights": {
-     "reach": 9,
-     "views": 14,
+     "reach": 10,
+     "views": 16,
      "shares": 0,
      "saved": 0,
      "total_interactions": 2
@@ -10251,8 +10919,8 @@
     "permalink": "https://www.instagram.com/p/Dgiukn9jU7I/",
     "timestamp": "2026-12-04T22:00:33+0000",
     "insights": {
-     "reach": 3,
-     "views": 5,
+     "reach": 4,
+     "views": 6,
      "shares": 0,
      "saved": 0,
      "total_interactions": 1
@@ -10302,8 +10970,8 @@
     "permalink": "https://www.instagram.com/p/DgiUWsckYXO/",
     "timestamp": "2026-12-04T18:11:29+0000",
     "insights": {
-     "reach": 3,
-     "views": 5,
+     "reach": 4,
+     "views": 7,
      "shares": 0,
      "saved": 0,
      "total_interactions": 2
@@ -10557,12 +11225,12 @@
     "permalink": "https://www.instagram.com/reel/DgaU-TCxwcF/",
     "timestamp": "2026-12-01T15:43:20+0000",
     "insights": {
-     "reach": 156,
-     "views": 170,
+     "reach": 157,
+     "views": 171,
      "shares": 0,
      "saved": 0,
      "total_interactions": 8,
-     "ig_reels_avg_watch_time": 12688
+     "ig_reels_avg_watch_time": 12633
     }
    },
    {
@@ -10626,8 +11294,8 @@
     "permalink": "https://www.instagram.com/p/DgYU1sfDWob/",
     "timestamp": "2026-11-30T21:03:14+0000",
     "insights": {
-     "reach": 21,
-     "views": 30,
+     "reach": 22,
+     "views": 32,
      "shares": 0,
      "saved": 0,
      "total_interactions": 6
@@ -10919,8 +11587,8 @@
     "permalink": "https://www.instagram.com/p/DgVNN50Jdju/",
     "timestamp": "2026-11-29T15:58:56+0000",
     "insights": {
-     "reach": 4,
-     "views": 10,
+     "reach": 5,
+     "views": 11,
      "shares": 0,
      "saved": 0,
      "total_interactions": 3
@@ -10987,12 +11655,12 @@
     "permalink": "https://www.instagram.com/reel/DgThF5wxTwJ/",
     "timestamp": "2026-11-29T00:30:02+0000",
     "insights": {
-     "reach": 1698,
-     "views": 1892,
+     "reach": 1699,
+     "views": 1893,
      "shares": 2,
      "saved": 1,
      "total_interactions": 45,
-     "ig_reels_avg_watch_time": 8980
+     "ig_reels_avg_watch_time": 8976
     }
    },
    {
@@ -11175,12 +11843,12 @@
     "permalink": "https://www.instagram.com/reel/DgSR0xXNCJe/",
     "timestamp": "2026-11-28T12:41:48+0000",
     "insights": {
-     "reach": 1485,
-     "views": 1671,
+     "reach": 1487,
+     "views": 1672,
      "shares": 0,
      "saved": 1,
      "total_interactions": 132,
-     "ig_reels_avg_watch_time": 7834
+     "ig_reels_avg_watch_time": 7831
     }
    },
    {
@@ -11210,12 +11878,12 @@
     "permalink": "https://www.instagram.com/reel/DgSKavwNJXh/",
     "timestamp": "2026-11-28T11:37:41+0000",
     "insights": {
-     "reach": 163,
-     "views": 175,
+     "reach": 164,
+     "views": 176,
      "shares": 0,
      "saved": 0,
      "total_interactions": 7,
-     "ig_reels_avg_watch_time": 18947
+     "ig_reels_avg_watch_time": 18851
     }
    },
    {
@@ -11330,12 +11998,12 @@
     "permalink": "https://www.instagram.com/reel/DgQJ2BLxCoD/",
     "timestamp": "2026-11-27T16:54:23+0000",
     "insights": {
-     "reach": 686,
-     "views": 760,
+     "reach": 687,
+     "views": 761,
      "shares": 0,
      "saved": 0,
      "total_interactions": 24,
-     "ig_reels_avg_watch_time": 17491
+     "ig_reels_avg_watch_time": 17483
     }
    },
    {
@@ -11534,6 +12202,11 @@
   {
    "que": "fb page_impressions_unique",
    "error": "(#100) The value must be a valid insights metric (código 100)",
+   "veces": 1
+  },
+  {
+   "que": "fb post insights",
+   "error": "An unexpected error has occurred. Please retry your request later. (código 2)",
    "veces": 1
   }
  ]
