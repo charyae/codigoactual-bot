@@ -2,20 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-30T21:03:17+00:00",
-  "tema": "Detienen a 14 atletas franceses en Chile por daños en un sitio arqueológico en Atacama",
-  "titulo": "Detienen a 14 atletas franceses en Chile por presunta profanación en el desierto de Atacama",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cmgj3dnw3zyjo?at_medium=RSS&at_campaign=rss",
-   "https://www.elmundo.es/internacional/2026/11/30/6b0db31afc6c83884d8b459e.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/f96b0fe8fbf5102db215a9b5bc06dc64/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/30/17960597034624.jpg",
-  "huella": "8bee4eb4654a80a0",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-30T22:09:59+00:00",
   "tema": "María Corina Machado presenta su plan de gobierno para Venezuela de cara a una futura transición democrática",
   "titulo": "María Corina Machado presenta su plan de gobierno para la reconstrucción de Venezuela",
@@ -985,5 +971,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-07T22:05:41+00:00",
+  "tema": "Comando armado asalta clínica en Bolivia para liberar a un narco",
+  "titulo": "Comando armado asalta clínica en Bolivia para liberar a presunto líder del Primer Comando de la Capital",
+  "urls": [
+   "https://es.euronews.com/2026/12/07/un-comando-armado-brasileno-asalta-una-clinica-en-bolivia",
+   "https://www.clarin.com/mundo/rehenes-escudos-humanos-grupo-comando-intento-liberar-narco-pablo-escobar-goias-clinica-bolivia_0_sKNfcH0u5a.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/02/43/98/1200x675_cmsv2_7914dc61-c83d-5c40-9fc3-3cfe5ca6e0df-10024398.jpg",
+  "huella": "bc6c44c4c5c7c5c5",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
