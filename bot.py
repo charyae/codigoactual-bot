@@ -1095,6 +1095,21 @@ def reel_de_la_ronda(candidatas, historial, cid):
     log(f"\n🎬 Reel de la ronda (carril {carril}): busco entre {len(pool)} noticias la que tenga video…")
     ya_con_reel = {u for h in historial if h.get("reel") for u in h.get("urls", [])}
     pool = [c for c in pool if not ({g["link"] for g in c["grupo"]} & ya_con_reel)]
+    # Tampoco el mismo tema con otros artículos: un tema que ya salió en reel no vuelve a salir en reel
+    hace2d = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=2)
+    palabras_reel = [_palabras_clave(h.get("tema", "") + " " + h.get("titulo", "")) for h in historial
+                     if h.get("reel") and dt.datetime.fromisoformat(h["fecha"]) > hace2d]
+
+    def _ya_tuvo_reel(c):
+        p = _palabras_clave(c["tema"] + " " + " ".join(g["titulo"] for g in c["grupo"][:2]))
+        return any(len(p & r) >= 2 and len(p & r) / max(1, min(len(p), len(r))) >= 0.25 for r in palabras_reel)
+    repetidas = [c for c in pool if _ya_tuvo_reel(c)]
+    for c in repetidas:
+        log(f"  {c['tema']}: ya salió en reel, no se repite")
+    pool = [c for c in pool if c not in repetidas]
+    if not pool:
+        log("  todas las noticias fuertes ya salieron en reel; sin reel en esta ronda")
+        return
     with ThreadPoolExecutor(max_workers=3) as ex:
         list(ex.map(leer_noticia, pool))
     bajables = {"X", "Facebook", "TikTok"} | ({"YouTube"} if os.getenv("YT_COOKIES") else set()) \
