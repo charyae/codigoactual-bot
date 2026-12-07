@@ -2,30 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-30T14:35:52+00:00",
-  "tema": "Nicolas Sarkozy es condenado a cinco años de prisión tras ser declarado culpable en el caso de financiación libia",
-  "titulo": "Tribunal de París condena al expresidente Nicolas Sarkozy a cinco años de prisión",
-  "urls": [
-   "https://www.dw.com/es/expresidente-francés-sarkozy-es-confirmado-culpable-en-juicio-sobre-financiación-libia/a-80098230?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/francia/20261130-la-justicia-francesa-declara-culpable-a-sarkozy-por-asociaci%C3%B3n-il%C3%ADcita-en-el-caso-de-la-financiaci%C3%B3n-libia-de-su-campa%C3%B1a",
-   "https://www.france24.com/es/francia/20261130-la-justicia-francesa-declara-culpable-a-sarkozy-por-asociaci%C3%B3n-il%C3%ADcita-en-el-caso-de-la-financiaci%C3%B3n-libia-de-su-campa%C3%B1a",
-   "https://www.france24.com/es/francia/20261130-la-justicia-francesa-declara-culpable-a-sarkozy-por-asociaci%C3%B3n-il%C3%ADcita-en-el-caso-de-la-financiaci%C3%B3n-libia-de-su-campa%C3%B1a",
-   "https://www.rfi.fr/es/francia/20261130-francia-declaran-culpable-a-expresidente-sarkozy-en-juicio-sobre-financiaci%C3%B3n-libia",
-   "https://www.europapress.es/internacional/noticia-sarkozy-declarado-culpable-asociacion-ilicita-obtener-financiacion-libia-campana-2007-francia-20261130144248.html",
-   "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
-   "https://www.elmundo.es/internacional/2026/11/30/6b0d7189e9cf4a38458b4577.html",
-   "https://www.abc.es/internacional/tribunal-apelacion-paris-declara-culpable-conspiracion-criminal-20261130140937-nt.html",
-   "https://www.20minutos.es/internacional/confirman-condena-sarkozy-por-asociacion-malhechores-pero-no-tendra-que-entrar-momento-prision_7067654_0.html",
-   "https://www.infobae.com/america/mundo/2026/11/30/la-justicia-francesa-dara-a-conocer-el-fallo-sobre-el-ex-presidente-nicolas-sarkozy-condenado-por-una-trama-de-financiacion-ilegal/",
-   "https://www.eltiempo.com/mundo/europa/nuevo-golpe-para-nicolas-sarkozy-expresidente-frances-es-declarado-culpable-de-asociacion-ilicita-en-juicio-sobre-financiacion-libia-3605491"
-  ],
-  "foto": "https://s.france24.com/media/display/30230076-ec51-11f1-ad82-77d069279b82/w:1024/p:16x9/80cb38a858269d41d083a727f85d3e9901dce313.jpg",
-  "huella": "9b8b9b9b1b1a5809",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-30T16:17:18+00:00",
   "tema": "El expresidente de Filipinas Rodrigo Duterte se declara no culpable en el inicio de su juicio ante la Corte Penal Internacional por crímenes de lesa humanidad",
   "titulo": "El expresidente de Filipinas Rodrigo Duterte se declara no culpable ante la Corte Penal Internacional",
@@ -986,6 +962,46 @@
   "huella": "8f969b9999a32561",
   "figuras": [],
   "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-07T16:15:44+00:00",
+  "tema": "Zelenski advierte que Rusia planea ataques híbridos contra el sistema financiero del Reino Unido",
+  "titulo": "Zelenski advierte que Rusia planea ataques híbridos contra el sector financiero del Reino Unido",
+  "urls": [
+   "https://www.dw.com/es/zelenski-putin-quiere-destruir-el-centro-financiero-de-reino-unido/a-80155539?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.elmundo.es/internacional/2026/12/07/6b169471fdddff87508b4585.html",
+   "https://www.abc.es/internacional/zelenski-asegura-rusia-quiere-destruir-sistema-financiero-20261207100631-nt.html",
+   "https://www.20minutos.es/internacional/zelenski-asegura-que-putin-odia-reino-unido-prepara-ataques-hibridos-para-destruir-sus-mercados-financieros_7070477_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/c3dcfa23594aa2e87d18dfb601570c8b/f/webp/assets/multimedia/imagenes/2026/12/07/17966421580208.jpg",
+  "huella": "97c94db1e969a989",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-07T16:20:26+00:00",
+  "tema": "Reanudación de la búsqueda del avión de Malaysia Airlines MH370 tras 12 años",
+  "titulo": "Malasia reanuda la búsqueda del vuelo MH370 desaparecido con 239 personas a bordo en 2014",
+  "urls": [
+   "https://www.dw.com/es/malasia-confirma-reanudación-de-búsqueda-de-vuelo-desaparecido-mh370/a-80155141?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/video/20261207-reanudan-la-b%C3%BAsqueda-del-vuelo-mh370-desaparecido-en-2014",
+   "https://www.rfi.fr/es/asia-pacifico/20261207-desaparici%C3%B3n-del-vuelo-mh370-malasia-reanuda-la-b%C3%BAsqueda-doce-a%C3%B1os-despu%C3%A9s",
+   "https://elpais.com/internacional/2026-12-07/malasia-vuelve-a-buscar-los-restos-del-vuelo-mh370-el-mayor-misterio-de-la-aviacion-comercial.html",
+   "https://www.elmundo.es/internacional/2026/12/07/6b1685abe85ecec7138b458a.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
  }
