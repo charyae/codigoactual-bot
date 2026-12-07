@@ -2,23 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-11-30T22:09:59+00:00",
-  "tema": "María Corina Machado presenta su plan de gobierno para Venezuela de cara a una futura transición democrática",
-  "titulo": "María Corina Machado presenta su plan de gobierno para la reconstrucción de Venezuela",
-  "urls": [
-   "https://www.france24.com/es/video/20261130-directo-a-caracas-y-la-propuesta-de-plan-de-gobierno-de-mar%C3%ADa-corina-machado",
-   "https://www.elmundo.es/internacional/2026/11/30/6b0da284fdddffd0168b4589.html",
-   "https://www.abc.es/internacional/maria-corina-machado-lanza-programa-gobierno-anuncia-20261130160037-nt.html",
-   "https://www.20minutos.es/internacional/machado-promete-una-venezuela-atractiva-inversiones-critica-alta-deuda-publica-hipotecaron-pais-se-robaron-todo_7067765_0.html",
-   "https://www.eltiempo.com/mundo/venezuela/maria-corina-machado-presenta-su-plan-de-gobierno-para-venezuela-en-caso-de-llegar-a-la-presidencia-del-pais-3605686"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/01161bfb37af8ebbbf6910ddd5f3865d/crop/82x0/3072x1993/resize/1200/f/webp/assets/multimedia/imagenes/2026/11/30/17960557931206.jpg",
-  "huella": "bc3c191f59693511",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-11-30T23:25:21+00:00",
   "tema": "Donald Trump se reunirá con la Junta de Paz para abordar el plan sobre el futuro de Gaza",
   "titulo": "Donald Trump se reunirá con la Junta de Paz para evaluar el plan de estabilización en Gaza",
@@ -985,6 +968,24 @@
   ],
   "foto": "https://images.euronews.com/articles/stories/10/02/43/98/1200x675_cmsv2_7914dc61-c83d-5c40-9fc3-3cfe5ca6e0df-10024398.jpg",
   "huella": "bc6c44c4c5c7c5c5",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-07T23:15:44+00:00",
+  "tema": "Irán ataca petroleros con minas submarinas en el Estrecho de Ormuz",
+  "titulo": "Tres petroleros resultan alcanzados por minas submarinas en el estrecho de Ormuz",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-iran-anuncia-otros-tres-petroleros-alcanzados-minas-submarinas-desviarse-ruta-establecida-ormuz-20261207194215.html",
+   "https://www.20minutos.es/internacional/un-buque-cisterna-es-alcanzado-por-un-proyectil-estrecho-ormuz-segundo-24-horas_7070633_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/04/11/69daba12555c64-22822201.r_d.1530-1543-6400.jpeg",
+  "huella": "070a030584991925",
   "figuras": [],
   "video": null,
   "carril": "ambos",
