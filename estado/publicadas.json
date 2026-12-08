@@ -1042,5 +1042,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-08T21:02:12+00:00",
+  "tema": "EE. UU. acusa a ejecutivos por desviar servidores con chips avanzados de inteligencia artificial de Nvidia a China",
+  "titulo": "EE. UU. acusa a Megaspeed de desviar chips de Nvidia a China mediante contrabando",
+  "urls": [
+   "https://es.euronews.com/2026/12/08/acusan-al-ceo-vinculado-a-megaspeed-de-conspirar-para-desviar-chips-de-nvidia-a-china",
+   "https://www.abc.es/internacional/eeuu-acusa-compania-amante-jensen-huang-contrabando-20261208211539-nt.html",
+   "https://www.20minutos.es/internacional/eeuu-acusa-tres-personas-desviar-tecnologia-nvidia-china-traves-megaspeed_7070897_0.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/02/59/18/1200x675_cmsv2_6781f696-be39-51ad-be25-6e6494ea8e41-10025918.jpg",
+  "huella": "62376b629030c807",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
