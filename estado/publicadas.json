@@ -995,5 +995,41 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-08T03:07:58+00:00",
+  "tema": "Brasil anuncia duro paquete fiscal con recortes y nuevos impuestos a bancos y tecnológicas",
+  "titulo": "Gobierno de Lula da Silva anuncia nuevo paquete fiscal con recortes y mayores impuestos en Brasil",
+  "urls": [
+   "https://www.20minutos.es/internacional/brasil-anuncia-un-nuevo-paquete-fiscal-con-recortes-gasto-mas-impuestos-banca-las-grandes-tecnologicas_7070656_0.html",
+   "https://www.clarin.com/mundo/ajuste-brasil-gobierno-lula-anuncia-unnuevo-paquete-recortes-impuestos-banca-big-techs_0_O82NOEXeyn.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/07/6b170efca5fb24-35820278.jpeg",
+  "huella": "ecb5b5a97371989c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-08T03:09:21+00:00",
+  "tema": "Menor de 17 años juzgado por asesinato a golpes de un chef en el subte de Nueva York",
+  "titulo": "Menor de 17 años es acusado de asesinato por la muerte de un chef en Nueva York",
+  "urls": [
+   "https://www.20minutos.es/internacional/acusan-un-menor-17-anos-asesinato-un-cocinero-chino-nueva-york_7070679_0.html",
+   "https://www.clarin.com/mundo/brutal-ataque-subte-nueva-york-chico-17-anos-juzgado-adulto-matar-golpes-chef_0_xalqZZtkxx.html",
+   "https://www.clarin.com/mundo/liang-jie-cai-chef-chino-murio-golpeado-patota-subte-nueva-york_0_vNPJGlpKEo.html"
+  ],
+  "figuras": [],
+  "video": "https://www.clarin.com/mundo/liang-jie-cai-chef-chino-murio-golpeado-patota-subte-nueva-york_0_vNPJGlpKEo.html",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
