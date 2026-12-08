@@ -1024,5 +1024,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-08T20:13:47+00:00",
+  "tema": "Hombre amenaza con prenderse fuego y explota carro en el Ministerio de Exteriores de Brasil",
+  "titulo": "Evacúan la sede de la Cancillería de Brasil tras la detención de un hombre en Brasilia",
+  "urls": [
+   "https://www.20minutos.es/internacional/detienen-un-hombre-tras-amenazar-con-prenderse-fuego-provocar-evacuacion-ministerio-exteriores-brasil_7070899_0.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/emergencia-en-sede-del-ministerio-de-exteriores-en-brasil-arrestan-a-hombre-que-amenazo-con-prenderse-fuego-y-explotar-su-carro-3607872"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/08/6b1859e41db417-23301997.jpeg",
+  "huella": "8606c4c44c0d2d33",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
