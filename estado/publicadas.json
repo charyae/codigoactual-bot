@@ -2,22 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-01T21:09:50+00:00",
-  "tema": "El naufragio de una embarcación con migrantes frente a las costas de Mauritania deja más de 100 muertos",
-  "titulo": "Tragedia en Mauritania: Más de 100 migrantes mueren al naufragar una embarcación rumbo a España",
-  "urls": [
-   "https://es.euronews.com/2026/12/01/al-menos-150-muertos-tras-el-naufragio-de-un-cayuco-con-300-migrantes-frente-a-las-costas-",
-   "https://www.europapress.es/internacional/noticia-mas-centenar-migrantes-muertos-naufragar-costa-mauritania-cuando-dirigian-canarias-20261201174748.html",
-   "https://www.elmundo.es/internacional/2026/12/01/6b0ebe7a21efa012558b457b.html",
-   "https://www.20minutos.es/internacional/menos-50-muertos-naufragar-frente-mauritania-un-cayuco-con-300-migrantes-que-se-dirigia-espana_7068311_0.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261201174748_1200.jpg",
-  "huella": "060c282bc3e6260e",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-01T22:55:49+00:00",
   "tema": "Jensen Huang declara ante el Congreso de EE. UU. y niega haber entregado datos confidenciales a presunta espía china",
   "titulo": "Jensen Huang afirma ante el Congreso que no entregó información reservada a presunta espía china",
@@ -1061,5 +1045,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-08T22:03:24+00:00",
+  "tema": "Comité de la ONU falla a favor de Rafael Correa y pide restituir sus derechos políticos",
+  "titulo": "Comité de la ONU pide a Ecuador revisar condena contra Rafael Correa y restituir sus derechos políticos",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261208-la-onu-ordena-a-ecuador-restituir-los-derechos-pol%C3%ADticos-de-rafael-correa-y-revisar-su-condena",
+   "https://www.eltiempo.com/mundo/latinoamerica/comite-de-la-onu-falla-a-favor-del-expresidente-de-ecuador-rafael-correa-y-determina-que-el-juicio-en-su-contra-vulnero-sus-derechos-3607910"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/04/09/661529f75f1b6.r_d.1595-377-0.jpeg",
+  "huella": "2135353979d3f3c3",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
