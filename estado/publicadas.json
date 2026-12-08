@@ -2,48 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-01T13:21:03+00:00",
-  "tema": "Xi Jinping recibe a Kim Jong-un en Pekín en su primera visita de Estado a China",
-  "titulo": "El presidente chino Xi Jinping recibe con honores a Kim Jong-un en la primera visita de Estado a Pekín en 44 años.",
-  "urls": [
-   "https://www.dw.com/es/xi-jinping-recibe-a-kim-jon-un-en-la-primera-visita-de-estado-de-un-líder-norcoreano-a-china-desde-1982/a-80105762?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/asia-pac%C3%ADfico/20261201-kim-jong-un-llega-a-beijing-en-su-primera-visita-de-estado-para-reforzar-lazos-con-xi",
-   "https://www.rfi.fr/es/asia-pacifico/20261201-xi-recibe-a-kim-jong-un-en-pek%C3%ADn-reafirmando-la-alianza-bilateral-antes-del-g20-en-eeuu",
-   "https://elpais.com/internacional/2026-12-01/kim-jong-un-llega-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-44-anos.html",
-   "https://www.elmundo.es/internacional/2026/12/01/6b0e98d9fc6c83e3738b4579.html",
-   "https://www.abc.es/internacional/kim-jongun-acude-tras-ignorar-trump-20261201011734-nt.html",
-   "https://www.abc.es/internacional/lider-norcoreano-kim-jongun-llega-pekin-visita-20261201083732-nt.html",
-   "https://www.20minutos.es/internacional/kim-jong-un-llega-pekin-su-primera-visita-estado-china-para-estrechar-lazos-con-xi-jinping_7067926_0.html",
-   "https://www.eltiempo.com/mundo/asia/kim-jong-un-llega-a-pekin-para-la-primera-visita-de-un-lider-norcoreano-a-china-en-44-anos-fue-invitado-por-xi-jinping-3605786",
-   "https://www.eltiempo.com/mundo/asia/kim-jong-un-visitara-china-las-seis-claves-de-la-alianza-con-xi-jinping-el-programa-nuclear-y-el-giro-frente-a-ee-uu-3605746"
-  ],
-  "foto": "https://s.rfi.fr/media/display/002801d8-ed63-11f1-8ba3-7f8fe5b7a3f8/w:1024/p:16x9/dd86bfe6ce1cacfde6d034340a5fa745faf66935.jpg",
-  "huella": "9d9d39d7991b5b99",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-01T16:16:29+00:00",
-  "tema": "La ONU acusa a Israel de crímenes de guerra y lesa humanidad en el Líbano",
-  "titulo": "La ONU pide a Israel investigar a su Ejército por presuntos crímenes de guerra en Líbano",
-  "urls": [
-   "https://www.dw.com/es/onu-pide-a-israel-investigar-a-su-ejército-por-posibles-crímenes-de-guerra-en-líbano/a-80107335?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/video/20261201-la-onu-acusa-a-israel-de-cr%C3%ADmenes-de-guerra-en-l%C3%ADbano-colonos-atacan-iglesias-cristianas-palestinas",
-   "https://www.france24.com/es/medio-oriente/20261201-informe-de-la-onu-se%C3%B1ala-posibles-cr%C3%ADmenes-de-lesa-humanidad-de-israel-en-el-l%C3%ADbano-y-pide-rendici%C3%B3n-de-cuentas",
-   "https://www.france24.com/es/medio-oriente/20261201-informe-de-la-onu-se%C3%B1ala-posibles-cr%C3%ADmenes-de-lesa-humanidad-de-israel-en-el-l%C3%ADbano-y-pide-rendici%C3%B3n-de-cuentas",
-   "https://es.euronews.com/2026/12/01/la-onu-senala-a-israel-por-posibles-crimenes-de-guerra-y-de-lesa-humanidad-en-libano",
-   "https://www.europapress.es/internacional/noticia-informe-onu-apunta-crimenes-guerra-contra-humanidad-israel-guerra-libano-20261201131849.html",
-   "https://www.abc.es/internacional/onu-acusa-israel-cometer-crimenes-guerra-libano-20261201110927-nt.html",
-   "https://www.20minutos.es/internacional/un-informe-onu-acusa-israel-crimenes-guerra-lesa-humanidad-por-arrasar-pueblos-enteros-libano_7067998_0.html"
-  ],
-  "foto": "https://s.france24.com/media/display/e5e38836-ed69-11f1-b48b-f9cf020caef6/w:1024/p:16x9/2026-12-01T090015Z-706167454-RC2LXOAFHLUM-RTRMADP-3-UN-RIGHTS-LEBANON.jpg",
-  "huella": "e7ca0249494b0787",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-01T19:02:57+00:00",
   "tema": "Gadi Eisenkot sella un acuerdo de coalición con Bennett y Lapid para formar gobierno en Israel y desalojar a Netanyahu",
   "titulo": "Líderes opositores israelíes logran un acuerdo para reemplazar a Benjamín Netanyahu en el Gobierno",
@@ -1031,5 +989,42 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-08T17:25:10+00:00",
+  "tema": "Reino Unido prohibirá el acceso a redes sociales a menores de 16 años a partir de mayo",
+  "titulo": "Reino Unido prohibirá el uso de redes sociales a menores de 16 años desde 2027",
+  "urls": [
+   "https://www.france24.com/es/europa/20261208-reino-unido-se-suma-a-los-pa%C3%ADses-que-proh%C3%ADben-las-redes-sociales-a-menores-de-16-a%C3%B1os",
+   "https://www.rfi.fr/es/europa/20261208-reino-unido-prohibir%C3%A1-el-acceso-a-las-redes-sociales-a-los-menores-de-16-a%C3%B1os",
+   "https://www.20minutos.es/internacional/reino-unido-prohibira-los-menores-16-anos-acceder-redes-sociales-partir-26-mayo_7070754_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/09/11/6aa435454942d5-09868659.jpeg",
+  "huella": "cac84d899b96e08c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-08T17:33:32+00:00",
+  "tema": "Alexandria Ocasio-Cortez descarta postularse a la Casa Blanca y buscará asiento en el Senado de EE. UU.",
+  "titulo": "Alexandria Ocasio-Cortez buscará un escaño en el Senado estadounidense en 2028 y descarta la presidencia",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/08/6b18092afdddff813e8b457c.html",
+   "https://www.abc.es/internacional/democrata-alexandria-ocasiocortez-presentara-candidata-senado-eeuu-20261208145232-nt.html",
+   "https://www.20minutos.es/internacional/alexandra-ocasio-cortez-descarta-presentarse-casa-blanca-anuncia-su-candidatura-senado-eeuu_7070802_0.html"
+  ],
+  "figuras": [],
+  "video": "https://x.com/AOC/status/2130287574820487242",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
