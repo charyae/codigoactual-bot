@@ -976,5 +976,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-08T01:26:29+00:00",
+  "tema": "Menor de 17 años es acusado del brutal asesinato a golpes de un chef en el subte de Nueva York",
+  "titulo": "Acusan a un menor de 17 años por el asesinato de un chef en Nueva York",
+  "urls": [
+   "https://www.20minutos.es/internacional/acusan-un-menor-17-anos-asesinato-un-cocinero-chino-nueva-york_7070679_0.html",
+   "https://www.clarin.com/mundo/brutal-ataque-subte-nueva-york-chico-17-anos-juzgado-adulto-matar-golpes-chef_0_xalqZZtkxx.html",
+   "https://www.clarin.com/mundo/liang-jie-cai-chef-chino-murio-golpeado-patota-subte-nueva-york_0_vNPJGlpKEo.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/07/6b17263773c7e6-83092067.r_d.1596-1722-6400.jpeg",
+  "huella": "e547999939092929",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
