@@ -2,28 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-01T19:02:57+00:00",
-  "tema": "Gadi Eisenkot sella un acuerdo de coalición con Bennett y Lapid para formar gobierno en Israel y desalojar a Netanyahu",
-  "titulo": "Líderes opositores israelíes logran un acuerdo para reemplazar a Benjamín Netanyahu en el Gobierno",
-  "urls": [
-   "https://www.dw.com/es/gadi-eisenkot-y-naftali-bennett-anuncian-un-pacto-de-coalición-para-formar-un-nuevo-gobierno-en-israel/a-80110693?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/medio-oriente/20261201-los-opositores-eisenkot-y-b%C3%A9net-alcanzan-un-acuerdo-de-coalici%C3%B3n-para-desplazar-a-netanyahu",
-   "https://www.france24.com/es/medio-oriente/20261201-los-opositores-eisenkot-y-b%C3%A9net-alcanzan-un-acuerdo-de-coalici%C3%B3n-para-desplazar-a-netanyahu",
-   "https://www.rfi.fr/es/oriente-medio/20261201-israel-gadi-eisenkot-firma-un-acuerdo-con-bennett-y-lapid-y-est%C3%A1-cerca-de-formar-un-gobierno",
-   "https://www.europapress.es/internacional/noticia-eisenkot-alcanza-acuerdo-coalicion-bennett-lapid-negociaciones-formar-ejecutivo-israel-20261201170902.html",
-   "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
-   "https://www.elmundo.es/internacional/2026/12/01/6b0ec01afdddff16418b4597.html",
-   "https://www.abc.es/internacional/eisenkot-alcanza-acuerdo-coalicion-bennett-lapid-gobernar-20261201140217-nt.html",
-   "https://www.20minutos.es/internacional/eisenkot-benet-anuncian-un-pacto-coalicion-para-formar-un-nuevo-gobierno-israel-derrocar-netanyahu_7068181_0.html",
-   "https://www.clarin.com/mundo/gari-eisenkot-alcanza-acuerdo-coalicion-acerca-formar-gobierno-israel-netanyahu-falta_0_PkUSwSdsQl.html"
-  ],
-  "foto": "https://s.rfi.fr/media/display/b6d5df24-ecdf-11f1-9fd6-2196f73d5710/w:1024/p:16x9/2026-11-30T134631Z-292020638-RC2CYOABG57M-RTRMADP-3-ISRAEL-POLITICS.jpg",
-  "huella": "0d2da92d6decec8c",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-01T21:09:50+00:00",
   "tema": "El naufragio de una embarcación con migrantes frente a las costas de Mauritania deja más de 100 muertos",
   "titulo": "Tragedia en Mauritania: Más de 100 migrantes mueren al naufragar una embarcación rumbo a España",
@@ -1026,5 +1004,25 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-08T19:09:08+00:00",
+  "tema": "Gobierno francés aprueba presupuestos por decreto y enfrenta moción de censura",
+  "titulo": "Primer ministro francés aprueba por decreto los presupuestos de la Seguridad Social sin votación",
+  "urls": [
+   "https://www.dw.com/es/gobierno-de-macron-activa-polémico-método-para-aprobar-presupuesto/a-80172669?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/francia/20261208-francia-lecornu-fuerza-la-aprobaci%C3%B3n-del-presupuesto-social-sin-votaci%C3%B3n",
+   "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
+   "https://www.elmundo.es/internacional/2026/12/08/6b184ee7e4d4d811618b4581.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/BECO5GMTKNNSPM55VZSZFLBF6Y.jpg?auth=985a23dfe96e973e8df5719a8398519b6aa0b2abe65f3c18ba700abb1270ab1d&width=1200",
+  "huella": "8d2d6d8e6273e1c7",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
