@@ -2,25 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-02T16:30:06+00:00",
-  "tema": "Ataques rusos con drones y misiles impactan Kiev y Járkiv, afectando la Embajada de Alemania y una estación de autobuses",
-  "titulo": "Ataques rusos contra Kiev y Járkiv dejan más de una decena de muertos y dañan la Embajada de Alemania",
-  "urls": [
-   "https://www.dw.com/es/un-dron-ruso-se-estrella-frente-a-la-embajada-de-alemania-en-kiev-en-un-nuevo-ataque-contra-las-delegaciones-diplomáticas-europeas/a-80121373?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-menos-seis-muertos-doce-heridos-ataque-rusia-contra-autobus-noreste-ucrania-20261202121454.html",
-   "https://www.elmundo.es/internacional/2026/12/02/6b103e55e85eceb5278b45b3.html",
-   "https://www.elmundo.es/internacional/2026/12/02/6b0fe9e7e4d4d846418b45a3.html",
-   "https://www.20minutos.es/internacional/un-nuevo-ataque-ruso-con-drones-contra-kiev-deja-ocho-muertos-causa-danos-embajada-alemania_7068831_0.html",
-   "https://www.20minutos.es/internacional/rusia-sufre-una-nueva-crisis-combustible-largas-colas-las-gasolineras-pais-tras-los-ataques-ucranianos-sus-refinerias_7068788_0.html",
-   "https://www.20minutos.es/internacional/matanza-putin-una-estacion-autobuses-jarkov-menos-seis-muertos-diez-heridos-un-ataque-con-misiles-crucero_7068653_0.html"
-  ],
-  "foto": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962265882190.jpg",
-  "huella": "6969333373e9a617",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-02T19:12:27+00:00",
   "tema": "Marco Rubio advierte sobre el riesgo de que la guerra en Ucrania se extienda y se convierta en una 'metástasis' global",
   "titulo": "Marco Rubio advierte que el conflicto en Ucrania puede extenderse y metastatizarse a otros países",
@@ -1120,6 +1101,41 @@
   ],
   "figuras": [],
   "video": "https://x.com/USER_ID/status/2130427244787192293",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-09T16:54:05+00:00",
+  "tema": "Zelenski afirma que Trump no quiere la victoria de Ucrania por miedo a Rusia",
+  "titulo": "Zelenski afirma que el gobierno de Donald Trump no quiere una victoria de Ucrania ante Rusia",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-zelenski-afirma-administracion-trump-no-quiere-ucrania-gane-guerra-rusia-20261209101444.html",
+   "https://www.20minutos.es/internacional/zelenski-asegura-que-trump-no-quiere-una-victoria-ucrania-guerra-por-miedo-reaccion-rusia_7071273_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261209101444_1200.jpg",
+  "huella": "dfd7d7cfcfc5c1cb",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-09T16:58:34+00:00",
+  "tema": "India despliega elefantes y fuerzas de élite para cazar a un tigre fugado de un zoo",
+  "titulo": "India despliega dos elefantes adiestrados para recapturar a un tigre fugado en el sur",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-09/elefantes-y-fuerzas-de-elite-se-unen-para-dar-captura-a-un-tigre-fugado-de-un-zoo-de-la-india.html",
+   "https://www.infobae.com/america/mundo/2026/12/09/india-recluto-dos-elefantes-para-recapturar-al-tigre-suelto-que-tiene-en-vilo-al-pais-que-plan-traman-con-los-paquidermos/"
+  ],
+  "figuras": [],
+  "video": "https://www.infobae.com/america/mundo/2026/12/09/india-recluto-dos-elefantes-para-recapturar-al-tigre-suelto-que-tiene-en-vilo-al-pais-que-plan-traman-con-los-paquidermos/",
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
