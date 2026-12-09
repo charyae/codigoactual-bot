@@ -2,27 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-02T19:12:27+00:00",
-  "tema": "Marco Rubio advierte sobre el riesgo de que la guerra en Ucrania se extienda y se convierta en una 'metástasis' global",
-  "titulo": "Marco Rubio advierte que el conflicto en Ucrania puede extenderse y metastatizarse a otros países",
-  "urls": [
-   "https://www.dw.com/es/marco-rubio-la-guerra-de-ucrania-puede-metastatizarse/a-80118984?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/video/20261202-otan-dividida-sobre-derribar-misiles-rusos-en-ucrania-rubio-teme-que-la-guerra-se-extienda",
-   "https://www.france24.com/es/europa/20261202-la-otan-discute-en-bruselas-los-pr%C3%B3ximos-pasos-en-ucrania-ante-una-amenaza-de-met%C3%A1stasis-de-la-guerra",
-   "https://www.europapress.es/internacional/noticia-eeuu-advierte-metastasis-guerra-ucrania-riesgo-extienda-otros-paises-20261202101320.html",
-   "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
-   "https://www.elmundo.es/internacional/2026/12/02/6b0fe9d4e85ece085f8b45b4.html",
-   "https://www.abc.es/internacional/eeuu-advierte-riesgo-guerra-ucrania-extienda-paises-20261202111409-nt.html",
-   "https://www.20minutos.es/internacional/eeuu-alerta-riesgo-que-guerra-ucrania-se-extienda-otros-paises-otan-los-peligros-son-casi-inimaginables_7068807_0.html",
-   "https://www.clarin.com/mundo/advertencia-marco-rubio-europa-guerra-ucrania-puede-extenderse-miembros-otan-peligros-inimaginables_0_A3Nhjyy4xZ.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261202101320_1200.jpg",
-  "huella": "cbe6cecac3c382df",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-02T21:19:09+00:00",
   "tema": "El jefe de Nvidia, Jensen Huang, admite el desvío de chips hacia China ante el Congreso de EE. UU.",
   "titulo": "El director de Nvidia admite desvío de chips a China tras comparecer en el Congreso de EE. UU.",
@@ -1157,5 +1136,35 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-09T20:27:35+00:00",
+  "tema": "Eisenkot sella pacto y tiene los votos para desalojar a Netanyahu del poder en Israel",
+  "titulo": "El Parlamento de Israel votará este jueves la investidura de Gadi Eisenkot para desplazar a Netanyahu",
+  "urls": [
+   "https://www.dw.com/es/parlamento-de-israel-votará-el-jueves-sobre-el-gobierno-de-eisenkot/a-80183277?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/video/20261209-eisenkot-firma-coalici%C3%B3n-con-un-partido-ultraortodoxo-se-acerca-a-destronar-este-jueves-a-netanyahu",
+   "https://www.france24.com/es/medio-oriente/20261209-eisenkot-suma-el-apoyo-de-un-partido-ultraortodoxo-y-allana-el-camino-para-desplazar-a-netanyahu-del-gobierno-israel%C3%AD",
+   "https://www.rfi.fr/es/programas/enfoque-internacional/20261209-eisenkot",
+   "https://www.rfi.fr/es/oriente-medio/20261209-el-parlamento-israel%C3%AD-vota-el-jueves-sobre-la-investidura-de-un-gobierno-de-eisenkot",
+   "https://es.euronews.com/2026/12/09/partido-ultraortodoxo-israeli-respalda-eisenkot-otorgando-votos-clave-nuevo-gobierno",
+   "https://www.europapress.es/internacional/noticia-eisenkot-llega-acuerdo-partido-ultraortodoxo-cuenta-mayoria-desalojar-netanyahu-20261209142511.html",
+   "https://www.europapress.es/internacional/noticia-netanyahu-avisa-no-retrocedera-gobierno-terroristas-medio-nuevas-protestas-knesset-20261209194644.html",
+   "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
+   "https://www.elmundo.es/internacional/2026/12/09/6b195152e9cf4a21368b45aa.html",
+   "https://www.abc.es/internacional/eisenkot-cierra-pacto-partido-ultraortodoxo-gobernar-israel-20261209141753-nt.html",
+   "https://www.20minutos.es/internacional/eisenkot-cierra-un-pacto-con-los-ultraortodoxos-para-desbancar-netanyahu-israel-votacion-este-jueves_7071211_0.html",
+   "https://www.clarin.com/mundo/eisenkot-cierra-acuerdo-ultraortodoxos-refuerza-candidatura-primer-ministro-israel-jueves-somete-voto-parlamento_0_TXMxnPBVpd.html",
+   "https://www.eltiempo.com/mundo/medio-oriente/lider-de-la-oposicion-israeli-gadi-eisenkot-firma-acuerdo-con-partidos-ultraortodoxos-y-se-encamina-a-formar-un-gobierno-sin-netanyahu-3608023"
+  ],
+  "foto": "https://s.rfi.fr/media/display/b6d5df24-ecdf-11f1-9fd6-2196f73d5710/w:1024/p:16x9/2026-11-30T134631Z-292020638-RC2CYOABG57M-RTRMADP-3-ISRAEL-POLITICS.jpg",
+  "huella": "0d2da92d6decec8c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
