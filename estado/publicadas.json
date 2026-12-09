@@ -1062,5 +1062,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 6
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-09T00:05:26+00:00",
+  "tema": "Afganistán lanza ataques aéreos contra Pakistán en escalada militar",
+  "titulo": "Ataques aéreos de Afganistán contra Pakistán dejan decenas de bajas tras una escalada fronteriza",
+  "urls": [
+   "https://www.dw.com/es/el-ejército-de-afganistán-lanza-ataques-aéreos-contra-pakistán/a-80174101?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-taliban-bombardean-pakistan-respuesta-ataque-paquistani-contra-provincia-nimroz-20261208222011.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261208222011_1200.jpg",
+  "huella": "1b32333031313333",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
