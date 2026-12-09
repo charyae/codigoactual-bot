@@ -1139,5 +1139,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-09T18:26:59+00:00",
+  "tema": "El icónico 'vestido de la venganza' de la princesa Diana se vende por millones en subasta",
+  "titulo": "El emblemático vestido de la venganza de la princesa Diana se vende por 5.8 millones de dólares",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c624l137qypo?at_medium=RSS&at_campaign=rss",
+   "https://es.euronews.com/2026/12/09/el-vestido-de-la-venganza-de-diana-se-vende-por-662-millones-de-euros"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/02/75/24/1200x675_cmsv2_74f55cf9-f122-5b9c-adbd-8e11a60660a4-10027524.jpg",
+  "huella": "361bd99b9b9bdb93",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
