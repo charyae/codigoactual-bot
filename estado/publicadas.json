@@ -2,21 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-02T21:19:09+00:00",
-  "tema": "El jefe de Nvidia, Jensen Huang, admite el desvío de chips hacia China ante el Congreso de EE. UU.",
-  "titulo": "El director de Nvidia admite desvío de chips a China tras comparecer en el Congreso de EE. UU.",
-  "urls": [
-   "https://www.dw.com/es/el-jefe-de-nvidia-reconoció-el-desvío-de-chips-hacia-china-algo-que-hasta-ahora-había-negado-y-tachado-de-desinformación/a-80124176?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/video/20261202-jensen-huang-de-nvidia-niega-ante-el-congreso-de-ee-uu-haber-sabido-de-desv%C3%ADos-de-chips-a-china",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/vicepresidente-de-nvidia-comparece-ante-el-congreso-de-ee-uu-luego-de-que-el-ceo-jensen-huang-reconociera-desvios-de-chips-a-china-3606305"
-  ],
-  "foto": "https://s.france24.com/media/display/a20200fa-ee60-11f1-ae51-f3f429403790/w:1024/p:16x9/ES-20261202-073818-074011-CS.jpg",
-  "huella": "71696dccdacecece",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-03T00:06:11+00:00",
   "tema": "Imputación y detención de la esposa del expresidente paraguayo Santiago Peña por lavado de dinero y enriquecimiento ilícito vinculado al caso Ueno Bank",
   "titulo": "La fiscalía de Paraguay imputa a la ex primera dama Leticia Ocampos y al expresidente Santiago Peña",
@@ -1162,6 +1147,24 @@
   ],
   "foto": "https://s.rfi.fr/media/display/b6d5df24-ecdf-11f1-9fd6-2196f73d5710/w:1024/p:16x9/2026-11-30T134631Z-292020638-RC2CYOABG57M-RTRMADP-3-ISRAEL-POLITICS.jpg",
   "huella": "0d2da92d6decec8c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-09T22:19:18+00:00",
+  "tema": "Ataque masivo ucraniano en territorio ruso deja al menos 8 muertos y decenas de heridos",
+  "titulo": "Ataque ucraniano con misiles y drones deja ocho muertos y 78 heridos en el sur de Rusia",
+  "urls": [
+   "https://www.dw.com/es/ocho-muertos-y-78-heridos-en-ataque-masivo-ucraniano-en-rusia/a-80185374?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-autoridades-rusas-denuncian-grave-tragedia-muertos-ataque-ucraniano-rostov-20261209145621.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261209145621_1200.jpg",
+  "huella": "8b1b1b4b4d0d8cae",
   "figuras": [],
   "video": null,
   "carril": "ambos",
