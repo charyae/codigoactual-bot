@@ -2,24 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-02T13:21:00+00:00",
-  "tema": "Estados Unidos denuncia que China probó una nueva arma espacial con capacidad para atacar satélites",
-  "titulo": "El Pentágono denuncia que China realizó una prueba con un arma espacial",
-  "urls": [
-   "https://www.dw.com/es/pentágono-afirma-que-china-probó-un-arma-espacial/a-80115139?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-eeuu-asegura-china-llevo-cabo-recientemente-prueba-armamento-espacio-20261202105955.html",
-   "https://www.elmundo.es/internacional/2026/12/02/6b0fa937e4d4d85e268b45b7.html",
-   "https://www.infobae.com/america/mundo/2026/12/02/el-pentagono-aseguro-que-el-regimen-chino-probo-un-arma-espacial-con-capacidad-para-atacar-satelites/",
-   "https://www.clarin.com/mundo/pentagono-denuncia-china-probo-nueva-arma-espacio-amenaza-seguridad-nacional-estados-unidos_0_M6qGOE2ehA.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/el-pentagono-alerta-sobre-pruebas-de-china-con-una-nueva-arma-espacial-estan-desarrollando-capacidades-armamentistas-que-amenazan-la-seguridad-3606183"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261202105955_1200.jpg",
-  "huella": "292925ad05491fca",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-02T16:30:06+00:00",
   "tema": "Ataques rusos con drones y misiles impactan Kiev y Járkiv, afectando la Embajada de Alemania y una estación de autobuses",
   "titulo": "Ataques rusos contra Kiev y Járkiv dejan más de una decena de muertos y dañan la Embajada de Alemania",
@@ -1098,5 +1080,48 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-09T15:04:29+00:00",
+  "tema": "La extrema derecha (AfD) llega al poder regional en Alemania desatando un terremoto político",
+  "titulo": "Estados de Alemania proponen prohibir el partido ultraderechista AfD tras su llegada al poder regional",
+  "urls": [
+   "https://www.dw.com/es/varios-estados-alemanes-planean-examinar-prohibición-del-partido-afd/a-80181474?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.dw.com/es/verdes-alemanes-llaman-a-repensar-la-resistencia-contra-ultraderecha/a-80180410?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/europa/20261209-en-alemania-la-extrema-derecha-al-frente-de-una-regi%C3%B3n-qu%C3%A9-cambia-con-la-elecci%C3%B3n-en-sajonia-anhalt",
+   "https://www.elmundo.es/internacional/2026/12/09/6b19198ae85ece75608b457e.html",
+   "https://www.abc.es/internacional/primer-gobierno-regional-afd-alemania-acelerara-expulsiones-20261209114851-nt.html",
+   "https://www.abc.es/internacional/terremoto-politico-alemania-llegar-derecha-radical-afd-20261209005856-nt.html",
+   "https://www.20minutos.es/internacional/recortes-mano-dura-inmigracion-un-gabinete-sin-mujeres-los-planes-primer-gobierno-regional-afd-alemania_7071103_0.html",
+   "https://www.20minutos.es/internacional/merz-busca-los-cinco-transfugas-que-dieron-afd-poder-sajonia-anhalt-aunque-niega-que-procedan-cdu_7071021_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/3c84f7c3cbcebf098b2bada3a32e3dad/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/09/17968022060454.jpg",
+  "huella": "84242428bb7766ef",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-09T15:09:55+00:00",
+  "tema": "Ataque con misiles de rebeldes hutíes impacta el emblemático rascacielos Kingdom Centre en Riad",
+  "titulo": "Trece heridos deja un ataque de los hutíes contra el rascacielos Kingdom Center en Riad",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-09/al-menos-13-heridos-en-un-ataque-de-los-huties-contra-la-torre-del-kingdom-center-de-riad-la-capital-de-arabia-saudi.html",
+   "https://www.elmundo.es/internacional/2026/12/09/6b1952bdfc6c83c3788b45ad.html",
+   "https://www.elmundo.es/internacional/2026/12/09/6b18f785fc6c83ab6b8b4596.html",
+   "https://www.abc.es/internacional/trece-heridos-ataque-huti-rascacielos-kingdom-centre-20261209080919-nt.html"
+  ],
+  "figuras": [],
+  "video": "https://x.com/USER_ID/status/2130427244787192293",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
