@@ -1080,5 +1080,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-09T01:31:34+00:00",
+  "tema": "Ataque con misiles de rebeldes hutíes impacta el rascacielos Kingdom Centre en Riad",
+  "titulo": "Arabia Saudita confirmó daños en el rascacielos Kingdom Centre tras un ataque hutí",
+  "urls": [
+   "https://www.dw.com/es/hutíes-de-yemen-amenazan-rascacielos-de-riad-tras-nuevo-ataque-saudita/a-80173624?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.eltiempo.com/mundo/medio-oriente/arabia-saudita-confirmo-danos-en-el-iconico-rascacielos-kingdom-centre-de-riad-tras-ataques-de-los-huties-con-misiles-3607942"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/08/6b18a8ccc2a8d.jpeg",
+  "huella": "6c6c4d4d4d4d4dcc",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
