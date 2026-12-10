@@ -2,20 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-03T21:17:22+00:00",
-  "tema": "El fenómeno de El Niño 2026 alcanza niveles históricos de intensidad según la ONU",
-  "titulo": "La ONU advierte que el fenómeno de El Niño de 2026 es el más intenso de la historia",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/c6m25jee3xgxo?at_medium=RSS&at_campaign=rss",
-   "https://www.clarin.com/mundo/nino-seguira-mayo-experta-argentina-advierte-hara-dano-haciendo_0_Ha1xis0Tdg.html"
-  ],
-  "foto": "https://www.clarin.com/img/2026/12/03/yVim3JVX3_2000x1500__1.jpg",
-  "huella": "dbd75bcda362b317",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-03T23:56:40+00:00",
   "tema": "Edmundo González regresa a Venezuela tras su exilio",
   "titulo": "Edmundo González regresa a Venezuela tras más de dos años de exilio en España",
@@ -1349,5 +1335,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-10T22:24:51+00:00",
+  "tema": "Nestlé sufre grave ciberataque con robo de datos y rescate de 80 millones de dólares",
+  "titulo": "La multinacional Nestlé confirma un ciberataque con robo de datos de empleados y clientes",
+  "urls": [
+   "https://www.20minutos.es/internacional/nestle-denuncia-un-ciberataque-con-robo-datos-empleados-consumidores_7071967_0.html",
+   "https://www.clarin.com/mundo/nestle-admitio-sufrido-ciberataque-aseguran-hackers-pedian-us-80-millones-criptomonedas_0_sac4k8XGKf.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/07/27/li_nestle-sede.jpeg",
+  "huella": "18705412883331a5",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
