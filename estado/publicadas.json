@@ -1306,5 +1306,48 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-10T20:36:23+00:00",
+  "tema": "Putin desafía a la OTAN y alardea de un arsenal nuclear superior sin fin a la guerra",
+  "titulo": "Vladimir Putin asegura que el arsenal nuclear de Rusia supera al de todos los países de la OTAN",
+  "urls": [
+   "https://www.dw.com/es/putin-se-jacta-del-arsenal-nuclear-ruso-superior-al-de-la-otan/a-80188833?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/europa/20261210-guerra-sin-fecha-de-cierre-y-desaf%C3%ADo-a-la-otan-claves-de-la-rueda-de-prensa-anual-de-putin-en-rusia",
+   "https://www.rfi.fr/es/europa/20261210-putin-asegura-que-rusia-cuenta-con-un-arsenal-nuclear-superior-al-de-la-otan",
+   "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html",
+   "https://www.abc.es/internacional/putin-fechas-sobre-posible-fin-guerra-ucrania-20261210114649-nt.html",
+   "https://www.clarin.com/mundo/vladimir-putin-jacta-arsenal-nuclear-promete-seguir-guerra-ucrania-habla-tradicional-conferencia-fin-ano_0_BIdVUVbCnh.html"
+  ],
+  "foto": "https://s.france24.com/media/display/57ea7822-f4c7-11f1-a11b-f11af202405b/w:1024/p:16x9/FOTO-PORTADA-RUSIA-PUTIN-CONFERENCIA.jpg",
+  "huella": "0d4d4d494d4dd959",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-10T20:49:11+00:00",
+  "tema": "Putin desafía a la OTAN y alardea de un arsenal nuclear superior sin fin a la guerra",
+  "titulo": "Vladimir Putin afirmó que el arsenal nuclear de Rusia supera al de toda la OTAN",
+  "urls": [
+   "https://www.dw.com/es/putin-se-jacta-del-arsenal-nuclear-ruso-superior-al-de-la-otan/a-80188833?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/europa/20261210-guerra-sin-fecha-de-cierre-y-desaf%C3%ADo-a-la-otan-claves-de-la-rueda-de-prensa-anual-de-putin-en-rusia",
+   "https://www.rfi.fr/es/europa/20261210-putin-asegura-que-rusia-cuenta-con-un-arsenal-nuclear-superior-al-de-la-otan",
+   "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html",
+   "https://www.abc.es/internacional/putin-fechas-sobre-posible-fin-guerra-ucrania-20261210114649-nt.html",
+   "https://www.clarin.com/mundo/vladimir-putin-jacta-arsenal-nuclear-promete-seguir-guerra-ucrania-habla-tradicional-conferencia-fin-ano_0_BIdVUVbCnh.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
