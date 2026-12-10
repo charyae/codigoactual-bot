@@ -2,22 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-03T00:06:11+00:00",
-  "tema": "Imputación y detención de la esposa del expresidente paraguayo Santiago Peña por lavado de dinero y enriquecimiento ilícito vinculado al caso Ueno Bank",
-  "titulo": "La fiscalía de Paraguay imputa a la ex primera dama Leticia Ocampos y al expresidente Santiago Peña",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss",
-   "https://www.abc.es/internacional/detenida-primera-dama-paraguay-escandalo-ueno-bank-20261202105048-nt.html",
-   "https://www.20minutos.es/internacional/imputan-expresidente-paragua-santiago-pena-su-esposa-por-enriquecimiento-ilicito-caso-ueno-bank_7068890_0.html",
-   "https://www.clarin.com/mundo/escandalo-paraguay-imputaron-enriquecimiento-ilicito-lavados-activos-esposa-santiago-pena_0_c6n4O9bp7B.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b10587c5f73d1-85092157.jpeg",
-  "huella": "02d63232333633d3",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-03T13:28:42+00:00",
   "tema": "Ataques rusos contra un centro comercial y objetivos en Kiev dejan varios muertos y daños en la embajada alemana",
   "titulo": "Alemania convoca al embajador de Rusia tras daños en su embajada y nuevos ataques en Kiev",
@@ -1169,5 +1153,43 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-10T00:12:43+00:00",
+  "tema": "Trágico temporal mortal en Paraguay declara emergencia",
+  "titulo": "Paraguay declara estado de emergencia tras un feroz temporal que dejó al menos 11 muertos",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261209-paraguay-declara-un-mes-de-emergencia-nacional-por-temporal-que-deja-al-menos-11-muertos",
+   "https://www.france24.com/es/video/20261209-informe-desde-asunci%C3%B3n-temporal-en-paraguay-deja-al-menos-11-muertos-y-cortes-de-servicios-b%C3%A1sicos",
+   "https://www.elmundo.es/internacional/2026/12/10/6b19e3c9e85ece84608b45b1.html",
+   "https://www.20minutos.es/internacional/menos-once-muertos-por-un-temporal-paraguay-gobierno-declara-estado-emergencia-cinco-regiones_7071453_0.html",
+   "https://www.clarin.com/mundo/tragico-temporal-paraguay-11-muertos-argentino-calle-laberinto-salida_0_swHZJxXzqJ.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/87bc90f75fff8a90b54849ccd50f285e/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/10/17968587492312.jpg",
+  "huella": "78d7e6c86a765260",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-10T00:15:02+00:00",
+  "tema": "Atentado fallido contra Abelardo de la Espriella en Colombia",
+  "titulo": "Ataque con dron presuntamente dirigido al presidente de Colombia deja una mujer muerta",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261209-el-presidente-de-colombia-afirma-que-%C3%A9l-era-el-blanco-del-ataque-que-dej%C3%B3-una-mujer-muerta-en-el-sur-del-pa%C3%ADs",
+   "https://www.20minutos.es/internacional/abelardo-espriella-denuncia-un-atentado-terrorista-su-contra-una-mujer-ha-sido-asesinada-otra-persona-esta-critica_7071461_0.html"
+  ],
+  "figuras": [],
+  "video": "https://www.20minutos.es/internacional/abelardo-espriella-denuncia-un-atentado-terrorista-su-contra-una-mujer-ha-sido-asesinada-otra-persona-esta-critica_7071461_0.html",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
