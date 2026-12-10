@@ -1230,5 +1230,42 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-10T03:53:43+00:00",
+  "tema": "Muere a los 101 años Ginette Kolinka, emblemática sobreviviente del Holocausto",
+  "titulo": "Muere a los 101 años Ginette Kolinka, destacada sobreviviente del Holocausto en Francia",
+  "urls": [
+   "https://www.dw.com/es/muere-a-los-101-años-ginette-kolinka-sobreviviente-del-holocausto/a-80185888?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.20minutos.es/internacional/muere-los-101-anos-ginette-kolinka-figura-memoria-holocausto-francia_7071474_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/10/6b1a0c98ab27c4-77502799.jpeg",
+  "huella": "4c0d4d2f270b0f1f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 6
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-10T04:00:31+00:00",
+  "tema": "Marco Rubio advierte a María Corina Machado sobre revisar acuerdos petroleros en Venezuela",
+  "titulo": "Marco Rubio advierte a María Corina Machado sobre contratos petroleros y descarta revisión",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/10/6b19dc77fc6c8331278b4581.html",
+   "https://www.abc.es/internacional/rubio-advierte-delcy-transicion-democratica-puede-esperar-20261209200325-nt.html",
+   "https://www.20minutos.es/internacional/marco-rubio-ve-sumamente-destructivo-para-venezuela-que-maria-corina-machado-revise-los-acuerdos-petroleros-con-eeuu_7071432_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/marco-rubio-rechazo-que-un-eventual-gobierno-de-maria-corina-machado-revise-los-acuerdos-petroleros-entre-venezuela-y-ee-uu-sumamente-destructivo-3608263"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
