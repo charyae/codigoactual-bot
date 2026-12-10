@@ -2,31 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-03T13:28:42+00:00",
-  "tema": "Ataques rusos contra un centro comercial y objetivos en Kiev dejan varios muertos y daños en la embajada alemana",
-  "titulo": "Alemania convoca al embajador de Rusia tras daños en su embajada y nuevos ataques en Kiev",
-  "urls": [
-   "https://www.dw.com/es/berlín-convoca-a-embajador-ruso-por-daños-a-embajada-alemana-en-kiev/a-80127084?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/europa/20261203-un-ataque-ruso-mata-a-cuatro-personas-en-kiev-mientras-ucrania-lanza-un-ataque-masivo-con-drones",
-   "https://www.rfi.fr/es/europa/20261203-guerra-en-ucrania-rusia-lanza-nuevos-ataques-mort%C3%ADferos-contra-kiev-que-responde-con-cientos-de-drones",
-   "https://www.europapress.es/internacional/noticia-menos-cuatro-muertos-doce-heridos-ataque-drones-rusos-contra-centro-comercial-kiev-20261203102418.html",
-   "https://www.europapress.es/internacional/noticia-alemania-convoca-embajador-rusia-danos-embajada-ucrania-ataque-contra-kiev-20261203112744.html",
-   "https://elpais.com/internacional/2026-12-03/alemania-convoca-al-embajador-ruso-tras-el-ataque-que-dano-su-sede-diplomatica-en-kiev.html",
-   "https://www.elmundo.es/internacional/2026/12/03/6b1135bde4d4d8004f8b4573.html",
-   "https://www.elmundo.es/internacional/2026/12/03/6b1128e721efa0d66a8b4580.html",
-   "https://www.20minutos.es/internacional/rusia-lanza-un-nuevo-ataque-con-drones-bombas-planeadoras-contra-ucrania-deja-una-decena-muertos_7069075_0.html",
-   "https://www.infobae.com/america/mundo/2026/12/03/alemania-convoco-al-embajador-ruso-tras-un-ataque-en-kiev-que-dano-los-alrededores-de-su-embajada/",
-   "https://www.infobae.com/america/mundo/2026/12/03/el-momento-del-impacto-del-misil-ruso-contra-el-centro-comercial-oasis-en-kiev/",
-   "https://www.infobae.com/america/mundo/2026/12/03/putin-bombardeo-uno-de-los-centros-comerciales-mas-importantes-de-kiev-al-menos-cuatro-muertos/",
-   "https://www.infobae.com/america/mundo/2026/12/03/rusia-dano-la-opera-nacional-de-ucrania-durante-un-ataque-masivo-de-drones-contra-kiev-murio-un-musico-de-la-orquesta/"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261203102418_1200_v2.jpg",
-  "huella": "566094125fcb9b6f",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-03T21:17:22+00:00",
   "tema": "El fenómeno de El Niño 2026 alcanza niveles históricos de intensidad según la ONU",
   "titulo": "La ONU advierte que el fenómeno de El Niño de 2026 es el más intenso de la historia",
@@ -1267,5 +1242,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-10T16:45:45+00:00",
+  "tema": "Jensen Huang acepta salario simbólico de un dólar en Nvidia",
+  "titulo": "Jensen Huang percibirá un dólar anual y perderá millones en acciones tras regresar a Nvidia",
+  "urls": [
+   "https://www.dw.com/es/jensen-huang-ganará-1-usd-al-año-en-su-regreso-como-jefe-de-nvidia/a-80194031?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261210-nvidia-jensen-huang-acepta-salario-de-un-d%C3%B3lar-y-renuncia-a-millones-en-acciones",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/nvidia-redujo-a-un-dolar-el-salario-anual-de-jensen-huang-hasta-enero-de-2028-el-ejecutivo-perdio-acciones-valoradas-en-189-millones-de-dolares-3608337"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b10208e7966e.r_d.595-325-10000.jpeg",
+  "huella": "4666b2dacaeb49cc",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
