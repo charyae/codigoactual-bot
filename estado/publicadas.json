@@ -1191,5 +1191,44 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-10T01:51:29+00:00",
+  "tema": "Marco Rubio advierte a María Corina Machado sobre la revisión de contratos petroleros en Venezuela",
+  "titulo": "Marco Rubio advierte que en Venezuela sería sumamente destructivo",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/10/6b19dc77fc6c8331278b4581.html",
+   "https://www.abc.es/internacional/rubio-advierte-delcy-transicion-democratica-puede-esperar-20261209200325-nt.html",
+   "https://www.20minutos.es/internacional/marco-rubio-ve-sumamente-destructivo-para-venezuela-que-maria-corina-machado-revise-los-acuerdos-petroleros-con-eeuu_7071432_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/marco-rubio-rechazo-que-un-eventual-gobierno-de-maria-corina-machado-revise-los-acuerdos-petroleros-entre-venezuela-y-ee-uu-sumamente-destructivo-3608263"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/2bd6081363de30aeed7f25911f417c13/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/10/17968577719480.jpg",
+  "huella": "9b0b060786667ab8",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-10T01:57:01+00:00",
+  "tema": "Marco Rubio tilda de 'desagradecido' a Zelenski por cuestionar el apoyo de Donald Trump a Ucrania",
+  "titulo": "Marco Rubio califica de desagradecido al presidente Volodímir Zelenski por dudar del respaldo de Trump",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cm2kl2kxw21vo?at_medium=RSS&at_campaign=rss",
+   "https://www.europapress.es/internacional/noticia-rubio-acusa-zelenski-comportarse-ingrato-dudar-respaldo-trump-20261209190304.html",
+   "https://www.elmundo.es/internacional/2026/12/09/6b19a751e9cf4a84788b458a.html",
+   "https://www.clarin.com/mundo/marco-rubio-defendio-politica-exterior-trump-tildo-zelensky-desagradecido-marco-cancha-maria-corina-machado_0_8cRNKRhLKl.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
