@@ -1261,5 +1261,50 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-10T18:36:28+00:00",
+  "tema": "Tensa votación en el Parlamento israelí para destituir a Netanyahu y nombrar a Eisenkot",
+  "titulo": "El Parlamento israelí vota la confianza al nuevo Gobierno liderado por Gadi Eisenkot",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261210-en-directo-el-parlamento-israel%C3%AD-decide-si-eisenkot-sustituye-a-netanyahu-como-primer-ministro",
+   "https://es.euronews.com/2026/12/10/eisenkot-presenta-nuevo-gobierno-tensa-sesion-kneset-marcada-ataques-netanyahu",
+   "https://elpais.com/internacional/2026-12-10/eisenkot-afronta-en-el-parlamento-de-israel-la-votacion-de-investidura-para-desbancar-a-netanyahu.html",
+   "https://www.abc.es/internacional/comienza-bronca-sesion-investidura-eisenkot-verguenza-20261210170329-nt.html",
+   "https://www.20minutos.es/internacional/investidura-israel-directo-eisenkot-llega-toma-posesion-con-posibles-deserciones-apoyo-los-arabes_7071836_6.html",
+   "https://www.20minutos.es/internacional/trump-da-por-amortizado-netanyahu-dice-que-eisenkot-hara-un-buen-trabajo-si-es-investido-primer-ministro-israel_7071883_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/10/eisenkot-presento-su-gobierno-en-el-parlamento-israeli-abrimos-un-nuevo-capitulo/"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/02/92/97/1200x675_cmsv2_c3ee2af1-2380-57ae-8e5e-4a4ba8221533-10029297.jpg",
+  "huella": "ccccccfcacaca4c4",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-10T18:48:27+00:00",
+  "tema": "Tensa votación en el Parlamento israelí para destituir a Netanyahu y nombrar a Eisenkot",
+  "titulo": "El Parlamento israelí debate la investidura de Gadi Eisenkot para poner fin al mandato de Netanyahu",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261210-en-directo-el-parlamento-israel%C3%AD-decide-si-eisenkot-sustituye-a-netanyahu-como-primer-ministro",
+   "https://es.euronews.com/2026/12/10/eisenkot-presenta-nuevo-gobierno-tensa-sesion-kneset-marcada-ataques-netanyahu",
+   "https://elpais.com/internacional/2026-12-10/eisenkot-afronta-en-el-parlamento-de-israel-la-votacion-de-investidura-para-desbancar-a-netanyahu.html",
+   "https://www.abc.es/internacional/comienza-bronca-sesion-investidura-eisenkot-verguenza-20261210170329-nt.html",
+   "https://www.20minutos.es/internacional/investidura-israel-directo-eisenkot-llega-toma-posesion-con-posibles-deserciones-apoyo-los-arabes_7071836_6.html",
+   "https://www.20minutos.es/internacional/trump-da-por-amortizado-netanyahu-dice-que-eisenkot-hara-un-buen-trabajo-si-es-investido-primer-ministro-israel_7071883_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/10/eisenkot-presento-su-gobierno-en-el-parlamento-israeli-abrimos-un-nuevo-capitulo/"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
