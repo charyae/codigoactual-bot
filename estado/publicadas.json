@@ -1395,5 +1395,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-11T03:50:31+00:00",
+  "tema": "Jensen Huang testifica en el Congreso de EE. UU. por presunto contrabando de chips a China y eslabones de espionaje",
+  "titulo": "Jensen Huang reduce su sueldo a un dólar tras escándalo de chips",
+  "urls": [
+   "https://www.france24.com/es/video/20261210-jensen-huang-reduce-su-salario-a-1-d%C3%B3lar-tras-pol%C3%A9mica-por-presuntos-v%C3%ADnculos-con-esp%C3%ADa-china",
+   "https://www.abc.es/internacional/huang-vuelve-congreso-criticas-democratas-papel-trump-20261211010730-nt.html",
+   "https://www.20minutos.es/internacional/huang-anuncia-nuevos-controles-para-que-los-chips-nvidia-eviten-contrabando-china_7072013_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/jensen-huang-presenta-ante-el-congreso-de-ee-uu-nuevos-controles-de-exportacion-para-impedir-que-los-chips-de-nvidia-lleguen-de-contrabando-a-china-3608474"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
