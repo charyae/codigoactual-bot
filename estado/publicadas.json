@@ -2,21 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-04T23:04:37+00:00",
-  "tema": "El Tribunal Supremo de EE. UU. rechaza frenar la ejecución por fusilamiento de Nidal Hasan, autor de la masacre de Fort Hood",
-  "titulo": "La Corte Suprema de Estados Unidos da vía libre a la ejecución de Nidal Hasan",
-  "urls": [
-   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261203-el-ej%C3%A9rcito-de-ee-uu-fija-para-el-s%C3%A1bado-la-ejecuci%C3%B3n-de-hasan-quien-pide-suspenderla-a-la-corte-suprema",
-   "https://www.france24.com/es/video/20261204-ee-uu-tribunal-anula-aplazamiento-de-fusilamiento-de-hasan-y-fija-la-fecha-para-el-5-de-diciembre",
-   "https://www.20minutos.es/internacional/supremo-eeuu-deja-via-libre-fusilamiento-nidal-hasan-autor-matanza-2009_7070068_0.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/10/09/6ac873a2304649-68206512.r_d.1419-571-6711.jpeg",
-  "huella": "c8c8d8c8b2904d54",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-05T12:00:37+00:00",
   "tema": "Crece el misterio y la tensión tras la caída de un caza F-16 de EE. UU. en el estrecho de Ormuz",
   "titulo": "Un caza F-16 de EE. UU. cae en el estrecho de Ormuz entre versiones encontradas",
@@ -1434,5 +1419,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-11T23:21:18+00:00",
+  "tema": "Super El Niño calificado de 'monstruo' rompe récords climáticos mundiales",
+  "titulo": "Científicos alertan que el actual fenómeno de El Niño es el más intenso registrado en décadas",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cm2klynd5gpdo?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/video/20261211-polinizaci%C3%B3n-en-riesgo-el-fen%C3%B3meno-de-el-ni%C3%B1o-afecta-de-manera-directa-a-las-abejas",
+   "https://www.infobae.com/america/medio-ambiente/2026/12/11/un-nuevo-pronostico-de-la-noaa-anticipa-como-el-nino-alterara-el-pacifico-y-la-vida-marina/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/FW2WKBDNMVAR5CFXZUD7LGGGQA.png?auth=f45bee4e74ea03d9f1600df451af249724ac275e7e13c53e69ff3adcaf5216ce&smart=true&width=1200&height=630&quality=85",
+  "huella": "0f0f074bc5a971b5",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
