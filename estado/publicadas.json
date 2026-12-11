@@ -2,40 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-04T21:03:12+00:00",
-  "tema": "Duro choque entre Lula da Silva y Javier Milei en la cumbre del Mercosur por negociaciones comerciales unilaterales",
-  "titulo": "Lula da Silva y Javier Milei chocan en la cumbre del Mercosur por pactos comerciales unilaterales",
-  "urls": [
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261204-mercosur-realiza-en-montevideo-una-cumbre-marcada-por-las-diferencias-entre-sus-l%C3%ADderes",
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261204-mercosur-realiza-en-montevideo-una-cumbre-marcada-por-las-diferencias-entre-sus-l%C3%ADderes",
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261204-brasil-aumenta-la-presi%C3%B3n-sobre-argentina-y-uruguay-en-medio-de-la-crisis-del-mercosur",
-   "https://es.euronews.com/2026/12/04/lula-milei-tensiones-mercosur-acuerdos-comerciales",
-   "https://www.eltiempo.com/mundo/latinoamerica/duro-choque-en-la-cumbre-del-mercosur-tras-acusaciones-entre-lula-da-silva-y-javier-milei-por-negociaciones-comerciales-con-terceros-paises-3607043"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/02/13/74/1200x675_cmsv2_e0cd6e61-6d92-5f99-b44b-b02e8a9ff2ef-10021374.jpg",
-  "huella": "e5edc9ccc4f4d8c8",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-04T22:00:36+00:00",
-  "tema": "Netanyahu propone una comisión estatal sobre los fallos del 7 de octubre para formar un gobierno de unidad en Israel, pero la oposición rechaza la propuesta",
-  "titulo": "Netanyahu propone un Gobierno de unidad en Israel y acepta investigar los ataques del 7-O",
-  "urls": [
-   "https://www.france24.com/es/video/20261204-%C3%BAltimo-intento-de-netanyahu-acepta-investigar-el-7-de-octubre-a-cambio-de-unidad-con-eisenkot",
-   "https://www.france24.com/es/medio-oriente/20261204-eisenkot-se-re%C3%BAne-con-herzog-concluir%C3%A1-a-tiempo-las-negociaciones-para-formar-gobierno-en-israel",
-   "https://www.europapress.es/internacional/noticia-netanyahu-ofrece-comision-estatal-investigacion-marco-gobierno-unidad-israel-20261204144320.html",
-   "https://www.clarin.com/new-york-times-international-weekly/eisenkot-supera-obstaculo-politico-israel-intento-derrocar-netanyahu_0_9PykJ1hdHG.html",
-   "https://www.eltiempo.com/mundo/medio-oriente/el-lider-opositor-gadi-eisenkot-rechaza-el-llamado-de-unidad-de-benjamin-netanyahu-para-formar-gobierno-en-israel-3607108"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261204144320_1200.jpg",
-  "huella": "555109363636b4f4",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-04T23:04:37+00:00",
   "tema": "El Tribunal Supremo de EE. UU. rechaza frenar la ejecución por fusilamiento de Nidal Hasan, autor de la masacre de Fort Hood",
   "titulo": "La Corte Suprema de Estados Unidos da vía libre a la ejecución de Nidal Hasan",
@@ -1428,6 +1394,44 @@
   "huella": "626461f3d0d9edc6",
   "figuras": [],
   "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-11T22:15:09+00:00",
+  "tema": "Falla masiva de ciberseguridad expone los pasaportes de Harry, Meghan, Macron y multimillonarios",
+  "titulo": "Una falla en seis sistemas de migración expuso pasaportes de líderes mundiales y celebridades",
+  "urls": [
+   "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261211-una-brecha-peligrosa-c%C3%B3mo-terminaron-expuestos-los-pasaportes-de-harry-meghan-macron-y-millones-m%C3%A1s",
+   "https://elpais.com/internacional/2026-12-11/una-brecha-digital-en-seis-paises-expone-los-pasaportes-de-lideres-mundiales-miembros-de-la-realeza-europea-y-empresarios-de-ee-uu.html",
+   "https://www.abc.es/internacional/fallos-seguridad-seis-paises-dejan-descubierto-pasaportes-20261211141158-nt.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/5UIERBLORBFXTD7UVBJDB3KNDQ.jpg?auth=63bab01c0ca6e36e30b8c5fbaa6856c634615a4e8295715c0ea47d6a18bed812&width=1200",
+  "huella": "462e2c58fa62256d",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-11T22:19:50+00:00",
+  "tema": "Tiroteo en un centro islámico de Milwaukee deja al menos dos muertos y conmoción en EE. UU.",
+  "titulo": "Un tiroteo en un centro islámico de Milwaukee deja al menos dos muertos y varios heridos",
+  "urls": [
+   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261211-ee-uu-al-menos-dos-muertos-deja-un-tiroteo-en-un-centro-isl%C3%A1mico-de-milwaukee",
+   "https://www.abc.es/internacional/multiples-victimas-tras-tiroteo-centro-islamico-milwaukee-20261211213258-nt.html",
+   "https://www.20minutos.es/internacional/registrado-un-tiroteo-con-multiples-victimas-cerca-un-centro-islamico-milwaukee_7072525_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/reportan-un-tiroteo-masivo-en-un-centro-islamico-en-estados-unidos-alertan-por-varios-heridos-y-muertos-en-el-lugar-esto-se-sabe-3608754"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
  }
