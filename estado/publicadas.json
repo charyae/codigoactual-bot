@@ -2,21 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-04T19:21:48+00:00",
-  "tema": "John Bolton, exasesor de Seguridad Nacional de EE. UU., es condenado a seis meses de cárcel por manejo de información clasificada",
-  "titulo": "Condenan a John Bolton, exasesor de seguridad de EE. UU., a seis meses de cárcel por manejo de secretos",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-condenado-seis-meses-carcel-exasesor-seguridad-nacional-eeuu-john-bolton-20261204200538.html",
-   "https://www.elmundo.es/internacional/2026/12/04/6b130b3efc6c83927d8b458d.html",
-   "https://www.abc.es/internacional/condenado-seis-meses-carcel-john-bolton-exasesor-20261204194157-nt.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/bcd58dbc35bce5f5ba144d29cfbd4954/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/04/17964100720873.jpg",
-  "huella": "2726262765cccece",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-04T21:03:12+00:00",
   "tema": "Duro choque entre Lula da Silva y Javier Milei en la cumbre del Mercosur por negociaciones comerciales unilaterales",
   "titulo": "Lula da Silva y Javier Milei chocan en la cumbre del Mercosur por pactos comerciales unilaterales",
@@ -1428,5 +1413,22 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-11T20:35:14+00:00",
+  "tema": "Hallan en Ecuador centro de torturas del crimen organizado con caimanes para desaparecer víctimas",
+  "titulo": "Militares hallan en Ecuador un centro clandestino con diez caimanes usados por el crimen organizado",
+  "urls": [
+   "https://www.clarin.com/mundo/horror-ecuador-hallan-centro-torturas-cocodrilos-hacer-desaparecer-cuerpos_0_z9mTFfhRcs.html"
+  ],
+  "foto": "https://www.clarin.com/images/2026/12/11/0RmsiIFso_2000x1500__1.jpg",
+  "huella": "626461f3d0d9edc6",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
