@@ -231,9 +231,12 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False,
         cuerpo["systemInstruction"] = {"parts": [{"text": sistema}]}
     ultimo = ""
     descartados = set()  # modelos que no existen o no se pueden usar con esta clave
-    for vuelta in range(2):
-        if vuelta:
-            time.sleep(15)
+    # Cuando Google está saturado (503 en todos los modelos) se vuelve a probar con esperas más largas
+    # (15 s, 45 s y 90 s) antes de rendirse: así una saturación de un par de minutos no tumba la ronda.
+    for vuelta, espera in enumerate((0, 15, 45, 90)):
+        if espera:
+            log(f"  Gemini: todos los modelos ocupados; se vuelve a probar en {espera} s")
+            time.sleep(espera)
         for modelo in _modelos(rapido):
             if modelo in descartados:
                 continue
@@ -2296,12 +2299,16 @@ def main():
         ronda(a.cantidad, a.sin_enviar, a.solo_publicar)
     except Exception as e:  # noqa: BLE001
         traceback.print_exc()
+        # Google saturado (no es una falla del bot): la ronda se salta sin marcar error, la próxima sigue normal
+        saturado = isinstance(e, ErrorGemini) and any(f"HTTP {c}" in str(e) for c in (429, 500, 502, 503, 504))
         if not a.sin_enviar and os.getenv("TELEGRAM_TOKEN"):
             try:
-                tg("sendMessage", data={"chat_id": chat_id(), "text": f"⚠️ El bot de Código Actual tuvo un error en esta ronda: {str(e)[:300]}"})
+                tg("sendMessage", data={"chat_id": chat_id(), "text": (
+                    "⏸️ Gemini (Google) está saturado: esta ronda se saltó. El bot sigue solo en la próxima."
+                    if saturado else f"⚠️ El bot de Código Actual tuvo un error en esta ronda: {str(e)[:300]}")})
             except Exception:  # noqa: BLE001
                 pass
-        sys.exit(1)
+        sys.exit(0 if saturado else 1)
 
 
 if __name__ == "__main__":
