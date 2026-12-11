@@ -2,21 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-03T23:56:40+00:00",
-  "tema": "Edmundo González regresa a Venezuela tras su exilio",
-  "titulo": "Edmundo González regresa a Venezuela tras más de dos años de exilio en España",
-  "urls": [
-   "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
-   "https://www.20minutos.es/internacional/edmundo-gonzalez-regresa-venezuela-con-mucha-alegria-esperanza-tras-mas-dos-anos-exilio_7069469_0.html",
-   "https://www.eltiempo.com/mundo/venezuela/edmundo-gonzalez-regresa-a-venezuela-junto-a-maria-corina-machado-su-llegada-pone-a-prueba-al-chavismo-y-el-rumbo-de-la-transicion-en-el-pais-3606607"
-  ],
-  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/04/1521170356-km6F-U40709452124dBF-1200x840@diario_abc.jpg",
-  "huella": "acad4d4f6b2bb3a5",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-04T12:17:36+00:00",
   "tema": "Mueren cinco trabajadores tras un grave incendio en el principal centro de desarrollo de armas nucleares de Rusia en Sarov",
   "titulo": "Un incendio deja cinco fallecidos en el Centro Nuclear de Sarov en Rusia",
@@ -1353,5 +1338,44 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-11T00:16:06+00:00",
+  "tema": "Sismo de magnitud 4,3 sacude Caracas y alarma a los ciudadanos con evacuaciones",
+  "titulo": "Un temblor de magnitud 4,3 sacude Caracas y genera evacuaciones preventivas en varios edificios",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/10/6b1b1c8e21efa07d168b45cc.html",
+   "https://www.20minutos.es/internacional/un-temblor-magnitud-4-3-se-siente-caracas-casi-seis-meses-despues-doble-terremoto_7072021_0.html",
+   "https://www.eltiempo.com/mundo/venezuela/videos-del-temblor-en-venezuela-este-jueves-10-de-diciembre-asi-se-vivio-en-caracas-el-sismo-de-magnitud-4-3-que-llevo-a-evacuar-varios-edificios-3608493",
+   "https://www.eltiempo.com/mundo/venezuela/atencion-usuarios-reportan-fuerte-temblor-de-magnitud-preliminar-4-9-en-caracas-venezuela-este-jueves-10-de-diciembre-3608472"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/07/08/6a4df47a815f67-06361470.r_d.973-547-10000.jpeg",
+  "huella": "7170abadf4d97272",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-11T00:19:01+00:00",
+  "tema": "Sismo de magnitud 4,3 sacude Caracas y alarma a los ciudadanos con evacuaciones",
+  "titulo": "Un sismo superficial sacude Caracas y genera alarma en zonas afectadas por el terremoto previo",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/10/6b1b1c8e21efa07d168b45cc.html",
+   "https://www.20minutos.es/internacional/un-temblor-magnitud-4-3-se-siente-caracas-casi-seis-meses-despues-doble-terremoto_7072021_0.html",
+   "https://www.eltiempo.com/mundo/venezuela/videos-del-temblor-en-venezuela-este-jueves-10-de-diciembre-asi-se-vivio-en-caracas-el-sismo-de-magnitud-4-3-que-llevo-a-evacuar-varios-edificios-3608493",
+   "https://www.eltiempo.com/mundo/venezuela/atencion-usuarios-reportan-fuerte-temblor-de-magnitud-preliminar-4-9-en-caracas-venezuela-este-jueves-10-de-diciembre-3608472"
+  ],
+  "figuras": [],
+  "video": "https://x.com/OnDemand_News/status/2131153776346308946",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 10
  }
 ]
