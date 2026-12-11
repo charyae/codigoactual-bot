@@ -1377,5 +1377,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-11T01:50:39+00:00",
+  "tema": "La Unión Europea aprueba el 'Schengen militar' para despliegue rápido de tropas y blindados",
+  "titulo": "La Unión Europea aprueba el Schengen militar para agilizar el traslado de tropas y armamento",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/10/6b1abd1521efa05b278b45a7.html",
+   "https://www.abc.es/internacional/ue-acuerda-schengen-militar-agilizar-movimiento-tropas-20261210102100-nt.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/94e94c02ef5f3234efeb087fe9996801/crop/1x0/3049x2032/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/10/17969191782718.jpg",
+  "huella": "38f8c84ace8490d3",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
