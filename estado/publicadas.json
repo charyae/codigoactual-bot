@@ -2,23 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-04T16:14:33+00:00",
-  "tema": "Francia y el Reino Unido desmienten una supuesta filtración difundida por Rusia sobre un plan para escalar la guerra en Ucrania",
-  "titulo": "Moscú convoca a diplomáticos de Francia y Reino Unido por una supuesta conversación filtrada",
-  "urls": [
-   "https://www.dw.com/es/falsa-filtración-pone-a-rusia-contra-ue-en-negociación-sobre-ucrania/a-80141276?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.rfi.fr/es/europa/20261204-rusia-convoca-a-embajadores-de-francia-y-reino-unido-por-una-filtraci%C3%B3n-tachada-de-falsificaci%C3%B3n-por-par%C3%ADs",
-   "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html",
-   "https://www.elmundo.es/internacional/2026/12/04/6b12886ffc6c83b0028b457e.html",
-   "https://www.abc.es/internacional/crisis-diplomatica-francia-rusia-tras-difusion-supuesta-20261204093931-nt.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/3f0cd57b9d703bddb364ec55c98031d0/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/04/17963784267105.jpg",
-  "huella": "091cdadbdecadbc9",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-04T18:11:32+00:00",
   "tema": "Una avioneta sobrevuela La Habana y lanza miles de panfletos exigiendo libertad y el fin del régimen cubano",
   "titulo": "Gobierno de Cuba denuncia incursión aérea en La Habana tras lanzamiento de panfletos desde una avioneta",
@@ -1392,5 +1375,42 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-11T16:38:48+00:00",
+  "tema": "EE. UU. propone exilio en Turquía a la cúpula cubana bajo amenaza de intervención",
+  "titulo": "Estados Unidos plantea a la cúpula de Cuba aceptar el exilio en Turquía o enfrentar acciones militares",
+  "urls": [
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261211-estados-unidos-propuso-a-la-c%C3%BApula-dirigente-cubana-exiliarse-en-turqu%C3%ADa-afirma-el-new-york-times",
+   "https://www.abc.es/internacional/trump-ofrece-exilio-turquia-diazcanel-castro-detendra-20261211170045-nt.html",
+   "https://www.clarin.com/new-york-times-international-weekly/eeuu-intensifica-presion-lideres-cubanos-acepten-exilio-arriesgan-invasion_0_lKnT89Tm3F.html"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/10/diaz-canel-cuba-U47818836001lNk-1200x630@diario_abc.jpg",
+  "huella": "c56d64b5dd2e2c34",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-11T16:47:39+00:00",
+  "tema": "EE. UU. propone exilio en Turquía a la cúpula cubana bajo amenaza de intervención",
+  "titulo": "Estados Unidos ofrece exilio en Turquía a líderes de Cuba bajo amenaza militar",
+  "urls": [
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261211-estados-unidos-propuso-a-la-c%C3%BApula-dirigente-cubana-exiliarse-en-turqu%C3%ADa-afirma-el-new-york-times",
+   "https://www.abc.es/internacional/trump-ofrece-exilio-turquia-diazcanel-castro-detendra-20261211170045-nt.html",
+   "https://www.clarin.com/new-york-times-international-weekly/eeuu-intensifica-presion-lideres-cubanos-acepten-exilio-arriesgan-invasion_0_lKnT89Tm3F.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 10
  }
 ]
