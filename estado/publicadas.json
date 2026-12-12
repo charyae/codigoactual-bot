@@ -2,37 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-05T17:56:55+00:00",
-  "tema": "Al menos 26 personas mueren tras incendiarse y explotar un camión dentro de un túnel en China",
-  "titulo": "Al menos 26 personas murieron tras el incendio de un camión en un túnel en China",
-  "urls": [
-   "https://es.euronews.com/2026/12/05/china-investiga-el-incendio-en-un-tunel-que-ha-dejado-26-muertos",
-   "https://www.20minutos.es/internacional/mueren-26-personas-tras-incendiarse-un-camion-dentro-un-tunel-china_7070179_0.html",
-   "https://www.clarin.com/mundo/autos-atrapados-decenas-muertos-incendio-explosion-camion-tunel-china_0_Z8d4xuscuq.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/05/6b14094bce4f59-78217338.jpeg",
-  "huella": "a4d692a2868a2a26",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-05T19:03:36+00:00",
-  "tema": "El CEO de Nvidia comparece ante el Congreso de EE. UU. por el presunto desvío de chips a China",
-  "titulo": "El CEO de Nvidia enfrentará una tercera citación en el Congreso de EE. UU. por sospechas de espionaje",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss",
-   "https://www.france24.com/es/programas/una-semana-en-el-mundo/20261205-nvidia-es-realmente-un-peligro-para-ee-uu",
-   "https://www.20minutos.es/internacional/jesen-huang-nvidia-dijo-no-se-recuerdo-veces-comparecencia-ante-congreso-eeuu_7070171_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/ceo-de-nvidia-jensen-huang-es-citado-por-tercera-vez-ante-el-congreso-de-estados-unidos-por-el-escandalo-del-desvio-de-chips-a-china-3607252"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b118e18eb8e58-56972574.jpeg",
-  "huella": "8d2a2aebe9cdc9cd",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-05T20:05:19+00:00",
   "tema": "Luigi Mangione pide al juez limitar a 25 años su condena por el homicidio del CEO de UnitedHealthcare",
   "titulo": "Luigi Mangione pide limitar su condena a 25 años y asegura que no es un héroe",
@@ -1511,6 +1480,41 @@
   "huella": "ead64aac0f830707",
   "figuras": [],
   "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-12T19:16:24+00:00",
+  "tema": "Naomi Whitehead se convierte en la persona más anciana del mundo tras fallecer Ethel Caterham a los 117 años",
+  "titulo": "Falleció a los 117 años Ethel Caterham, la persona más longeva del mundo",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/12/6b1cea40e9cf4acd5e8b457a.html",
+   "https://www.20minutos.es/internacional/asi-es-naomi-whitehead-nueva-persona-mas-anciana-mundo-tataranietos-bebido-fumado_7072667_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/0fdd7294ec6f5ef04d1d5812724976a9/crop/151x0/1501x900/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/12/17970671185009.jpg",
+  "huella": "0e8d8d0c0312470b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-12T19:21:33+00:00",
+  "tema": "Naomi Whitehead se convierte en la persona más anciana del mundo tras fallecer Ethel Caterham a los 117 años",
+  "titulo": "Muere la británica Ethel Caterham a los 117 años y la estadounidense Naomi Whitehead asume el título",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/12/6b1cea40e9cf4acd5e8b457a.html",
+   "https://www.20minutos.es/internacional/asi-es-naomi-whitehead-nueva-persona-mas-anciana-mundo-tataranietos-bebido-fumado_7072667_0.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
  }
