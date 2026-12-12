@@ -2,43 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-05T12:00:37+00:00",
-  "tema": "Crece el misterio y la tensión tras la caída de un caza F-16 de EE. UU. en el estrecho de Ormuz",
-  "titulo": "Un caza F-16 de EE. UU. cae en el estrecho de Ormuz entre versiones encontradas",
-  "urls": [
-   "https://www.dw.com/es/irán-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.dw.com/es/eeuu-rescata-a-piloto-de-avión-estrellado-cerca-del-estrecho-de-ormuz/a-80147500?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html",
-   "https://www.20minutos.es/internacional/un-avion-militar-estadounidense-se-estrella-estrecho-ormuz-su-piloto-es-rescatado_7070096_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/258096cfdaf295886193c9fb63c977c0/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964632695007.jpg",
-  "huella": "2231c3e67c9ca7c1",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-05T13:16:11+00:00",
-  "tema": "Donald Trump nombra al embajador ante la ONU, Mike Waltz, como nuevo secretario de Prensa de la Casa Blanca",
-  "titulo": "Donald Trump nombra al embajador ante la ONU Mike Waltz como nuevo portavoz de la Casa Blanca",
-  "urls": [
-   "https://www.dw.com/es/mike-waltz-es-nombrado-nuevo-portavoz-de-la-casa-blanca/a-80147791?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/video/20261205-qui%C3%A9n-es-mike-waltz-el-nuevo-portavoz-de-la-casa-blanca",
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261205-donald-trump-nombra-nuevo-portavoz-de-la-casa-blanca",
-   "https://www.europapress.es/internacional/noticia-trump-nombra-embajador-onu-mike-waltz-secretario-prensa-casa-blanca-20261205070931.html",
-   "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
-   "https://www.elmundo.es/internacional/2026/12/05/6b13b8c2fdddffe05e8b457a.html",
-   "https://www.abc.es/internacional/trump-elige-nuevo-portavoz-mike-waltz-embajador-20261205080109-nt.html",
-   "https://www.20minutos.es/internacional/trump-nombra-embajador-ante-onu-mike-waltz-secretario-prensa-casa-blanca_7070093_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-nombra-a-mike-waltz-como-nuevo-portavoz-de-la-casa-blanca-asumira-el-cargo-el-1-de-enero-de-3607228"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261205070931_1200.jpg",
-  "huella": "d7dcca98c8d8b8f8",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-05T14:57:01+00:00",
   "tema": "Ataque separatista a una mina en Pakistán deja cinco muertos y decenas de rehenes",
   "titulo": "Un ataque insurgente contra una mina en Pakistán deja al menos cinco muertos y decenas de rehenes",
@@ -1494,5 +1457,48 @@
   "video": null,
   "carril": "ambos",
   "viral": 6
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-12T14:32:37+00:00",
+  "tema": "El dictador nicaragüense Daniel Ortega es ingresado en estado grave de salud en Managua tras más de un mes de ausencia pública",
+  "titulo": "Reportan que el presidente Daniel Ortega está hospitalizado en estado grave en Managua",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261212-est%C3%A1-muy-grave-daniel-ortega-medios-independientes-afirman-que-est%C3%A1-hospitalizado",
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261212-est%C3%A1-muy-grave-daniel-ortega-medios-independientes-afirman-que-est%C3%A1-hospitalizado",
+   "https://es.euronews.com/2026/12/12/el-presidente-de-nicaragua-daniel-ortega-esta-hospitalizado-en-estado-grave",
+   "https://www.elmundo.es/internacional/2026/12/12/6b1d1fc3e4d4d8095d8b456f.html",
+   "https://www.clarin.com/mundo/presidente-nicaragua-daniel-ortega-internado-hospital-managua-estricto-hermetismo-oficial-estado-grave_0_vWuGFiM2IO.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/daniel-ortega-lider-del-regimen-de-nicaragua-estaria-hospitalizado-en-grave-estado-de-salud-lleva-mas-de-30-dias-sin-apariciones-publicas-3608863"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/03/17/23/1200x675_cmsv2_ae95ae5e-860e-5f84-83fb-069def4f1069-10031723.jpg",
+  "huella": "58588c991961e9ad",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-12T14:36:43+00:00",
+  "tema": "El dictador nicaragüense Daniel Ortega es ingresado en estado grave de salud en Managua tras más de un mes de ausencia pública",
+  "titulo": "Reportan que Daniel Ortega se encuentra hospitalizado en estado grave bajo estricto hermetismo oficial",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261212-est%C3%A1-muy-grave-daniel-ortega-medios-independientes-afirman-que-est%C3%A1-hospitalizado",
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261212-est%C3%A1-muy-grave-daniel-ortega-medios-independientes-afirman-que-est%C3%A1-hospitalizado",
+   "https://es.euronews.com/2026/12/12/el-presidente-de-nicaragua-daniel-ortega-esta-hospitalizado-en-estado-grave",
+   "https://www.elmundo.es/internacional/2026/12/12/6b1d1fc3e4d4d8095d8b456f.html",
+   "https://www.clarin.com/mundo/presidente-nicaragua-daniel-ortega-internado-hospital-managua-estricto-hermetismo-oficial-estado-grave_0_vWuGFiM2IO.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/daniel-ortega-lider-del-regimen-de-nicaragua-estaria-hospitalizado-en-grave-estado-de-salud-lleva-mas-de-30-dias-sin-apariciones-publicas-3608863"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
