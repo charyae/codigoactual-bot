@@ -2,33 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-05T20:05:19+00:00",
-  "tema": "Luigi Mangione pide al juez limitar a 25 años su condena por el homicidio del CEO de UnitedHealthcare",
-  "titulo": "Luigi Mangione pide limitar su condena a 25 años y asegura que no es un héroe",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-mangione-pide-limitar-25-anos-carcel-condena-asesinato-consejero-delegado-unitedhealtcare-20261205181049.html",
-   "https://www.20minutos.es/internacional/luigi-mangione-pide-juez-juzga-matar-ceo-no-imponga-mas-25-anos-no-soy-heroe_7070241_0.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261205181049_1200.jpg",
-  "huella": "e56d6dcedce6c607",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-05T20:58:26+00:00",
-  "tema": "República Dominicana suspende las exportaciones de mango hacia la Unión Europea por la plaga de la mosca de la fruta",
-  "titulo": "República Dominicana suspende la exportación de mangos a la Unión Europea por plaga de insectos",
-  "urls": [
-   "https://www.infobae.com/republica-dominicana/2026/12/05/republica-dominicana-suspende-las-exportaciones-de-mango-a-la-union-europea-hasta-febrero-de-2027/"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/V5YUPZR2YNCV7PPM2RFK7VATPY.jpg?auth=20606f056280c2ca3ed90105925c1d47b599c3744c8876260e8640235bf7ab53&smart=true&width=1200&height=630&quality=85",
-  "huella": "b2939b93d3a32d8d",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-05T21:58:30+00:00",
   "tema": "Irán reporta explosiones e incendios en cinco petroleros en el estrecho de Ormuz",
   "titulo": "Reportan explosiones e incendios en varios buques petroleros en el estrecho de Ormuz",
@@ -1517,5 +1490,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-12T21:09:40+00:00",
+  "tema": "Desaparecen al menos 46 migrantes en el Mediterráneo al naufragar dos embarcaciones",
+  "titulo": "Buscan a 46 migrantes desaparecidos en el Mediterráneo tras zarpar desde costas de Argelia",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/12/6b1d7e33fc6c83f6238b45a0.html",
+   "https://www.20minutos.es/internacional/menos-46-migrantes-desaparecidos-mediterraneo-bordo-dos-pateras-segun-alarm-phone_7072668_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/83477cb867256ad3ad0fd443227e3330/f/webp/assets/multimedia/imagenes/2026/12/12/17970950127712.jpg",
+  "huella": "0507155fc1e41f96",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
