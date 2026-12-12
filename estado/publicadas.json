@@ -1438,5 +1438,43 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-12T01:46:51+00:00",
+  "tema": "Tensión diplomática entre España, la UE y Venezuela por el debate de sanciones a Delcy Rodríguez",
+  "titulo": "España pide a la Unión Europea aplazar la votación sobre sanciones a Delcy Rodríguez",
+  "urls": [
+   "https://es.euronews.com/2026/12/11/moncloa-deja-pp-pedir-ue-aplace-votacion-sanciones-delcy-rodriguez",
+   "https://www.europapress.es/internacional/noticia-malestar-ue-peticion-espana-aplazar-debate-sanciones-delcy-rodriguez-20261211194852.html",
+   "https://elpais.com/internacional/2026-12-11/la-batalla-politica-espanola-pone-en-riesgo-el-levantamiento-de-las-sanciones-de-la-ue-a-delcy-rodriguez.html",
+   "https://www.20minutos.es/internacional/venezuela-pide-futuro-gobierno-feijoo-enfoque-defender-intereses-espanoles_7072529_0.html",
+   "https://www.20minutos.es/internacional/malestar-ue-por-peticion-espana-aplazar-debate-sobre-las-sanciones-venezuela-no-entendemos_7072501_0.html",
+   "https://www.eltiempo.com/mundo/europa/gobierno-espanol-rechaza-votar-contra-el-levantamiento-de-sanciones-de-la-union-europea-a-delcy-rodriguez-y-propone-aplazamiento-esto-argumentaron-3608707"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/03/09/13/1200x675_cmsv2_ce29aa67-a06e-5195-886f-4652392428b8-10030913.jpg",
+  "huella": "346968a6260acd9d",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-12T01:49:03+00:00",
+  "tema": "Nayib Bukele difunde video de vigilancia y ataques aéreos contra pandilleros en Haití",
+  "titulo": "Nayib Bukele difundió un video de operativos aéreos contra pandillas en Haití",
+  "urls": [
+   "https://www.infobae.com/el-salvador/2026/12/12/bukele-difundio-un-video-de-vigilancia-aerea-y-ataques-contra-pandilleros-en-haiti/"
+  ],
+  "figuras": [],
+  "video": "https://www.infobae.com/el-salvador/2026/12/12/bukele-difundio-un-video-de-vigilancia-aerea-y-ataques-contra-pandilleros-en-haiti/",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
