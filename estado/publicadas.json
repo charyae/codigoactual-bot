@@ -2,20 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-05T17:01:02+00:00",
-  "tema": "Grupos chavistas agreden la caravana de María Corina Machado durante una peregrinación religiosa en Venezuela",
-  "titulo": "Atacan la caravana de María Corina Machado durante un recorrido religioso en Venezuela",
-  "urls": [
-   "https://www.abc.es/internacional/grupos-chavistas-agreden-caravana-machado-peregrinacion-20261205173447-nt.html",
-   "https://www.eltiempo.com/mundo/venezuela/caravana-de-maria-corina-machado-es-agredida-por-grupos-chavistas-durante-la-peregrinacion-por-la-virgen-de-coromoto-en-venezuela-3607259"
-  ],
-  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/05/corina-ki5C--1200x630@diario_abc.jpg",
-  "huella": "3ed6ceaca58c2e72",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-05T17:56:55+00:00",
   "tema": "Al menos 26 personas mueren tras incendiarse y explotar un camión dentro de un túnel en China",
   "titulo": "Al menos 26 personas murieron tras el incendio de un camión en un túnel en China",
@@ -1507,6 +1493,24 @@
   "figuras": [],
   "video": null,
   "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-12T17:19:32+00:00",
+  "tema": "Médicos en Gaza salvan a un bebé tras cesárea de emergencia a su madre fallecida en un ataque",
+  "titulo": "Médicos en Gaza logran salvar a un bebé tras la muerte de sus padres en un ataque",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-mueren-menos-cuatro-palestinos-ataques-israelies-franja-gaza-ellos-mujer-embarazada-20261212120943.html",
+   "https://www.elmundo.es/internacional/2026/12/12/6b1d79ae21efa0c60f8b45a9.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/a2a3fada83bcf2f07887a699f56f873e/f/webp/assets/multimedia/imagenes/2026/12/12/17970937316860.jpg",
+  "huella": "ead64aac0f830707",
+  "figuras": [],
+  "video": null,
   "carril": "ambos",
   "viral": 8
  }
