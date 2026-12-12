@@ -2,38 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-05T14:57:01+00:00",
-  "tema": "Ataque separatista a una mina en Pakistán deja cinco muertos y decenas de rehenes",
-  "titulo": "Un ataque insurgente contra una mina en Pakistán deja al menos cinco muertos y decenas de rehenes",
-  "urls": [
-   "https://www.dw.com/es/al-menos-5-muertos-y-14-heridos-en-ataque-a-mina-en-pakistán/a-80148170?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.elmundo.es/internacional/2026/12/05/6b13ca43e4d4d85b168b4573.html",
-   "https://www.infobae.com/america/mundo/2026/12/05/un-grupo-de-insurgentes-ataco-una-mina-de-oro-y-cobre-en-pakistan-tomaron-30-rehenes-y-piden-mediacion-de-la-onu/",
-   "https://www.eltiempo.com/mundo/medio-oriente/ataque-armado-contra-una-mina-en-pakistan-deja-al-menos-cinco-muertos-y-24-rehenes-hay-trabajadores-extranjeros-entre-los-secuestrados-3607229"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/f129e3afba11e6c5686685f3c0b2e6d7/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/05/17964590375983.jpg",
-  "huella": "3c3c3a1b44666e57",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-05T15:58:35+00:00",
-  "tema": "Nuevos ataques masivos con misiles y drones rusos dejan muertos y heridos en Kiev y otras regiones de Ucrania",
-  "titulo": "Una nueva ola de bombardeos rusos deja muertos en Kiev mientras Ucrania pide más misiles antiaéreos",
-  "urls": [
-   "https://www.dw.com/es/ucrania-sufre-nuevo-ataque-nocturno-sobre-kiev-y-otras-regiones/a-80148945?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-ue-acusa-rusia-aterrorizar-poblacion-ucraniana-continuos-ataques-objetivos-civiles-20261205111301.html",
-   "https://www.20minutos.es/internacional/menos-dos-muertos-17-heridos-una-nueva-oleada-ataques-rusos-con-drones-misiles-contra-kiev_7070210_0.html",
-   "https://www.infobae.com/america/mundo/2026/12/05/las-tropas-de-putin-lanzaron-un-nuevo-ataque-masivo-contra-la-poblacion-ucraniana-al-menos-cuatro-muertos-y-17-heridos/"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/05/6b142cb41c4741-70673992.jpeg",
-  "huella": "262627b933664191",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-05T17:01:02+00:00",
   "tema": "Grupos chavistas agreden la caravana de María Corina Machado durante una peregrinación religiosa en Venezuela",
   "titulo": "Atacan la caravana de María Corina Machado durante un recorrido religioso en Venezuela",
@@ -1500,5 +1468,46 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-12T16:14:42+00:00",
+  "tema": "Ciberataque afecta a la agencia nuclear del Reino Unido",
+  "titulo": "La agencia nuclear del Reino Unido sufre un ciberataque que bloqueó sus sistemas informáticos",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-agencia-nuclear-britanica-sufre-incidente-informatico-20261212160136.html",
+   "https://www.20minutos.es/internacional/agencia-nuclear-britanica-es-victima-un-ciberataque-pero-sin-afectar-su-seguridad_7072641_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/12/alerta-en-reino-unido-la-agencia-nuclear-britanica-sufrio-un-incidente-de-ciberseguridad/"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/10/17/central-nuclear-de-three-mile-island-harrisburg.jpeg",
+  "huella": "24222797f5c0b0bb",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-12T16:27:22+00:00",
+  "tema": "Carles Puigdemont regresa a España tras 9 años de exilio",
+  "titulo": "Carles Puigdemont regresa a España tras nueve años de exilio y pide reactivar la independencia catalana",
+  "urls": [
+   "https://www.dw.com/es/regresa-a-españa-el-líder-independentista-catalán-carles-puigdemont/a-80207561?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/europa/20261212-carles-puigdemont-regresa-a-catalu%C3%B1a-tras-nueve-a%C3%B1os-de-exilio-y-pide-relanzar-el-independentismo",
+   "https://www.rfi.fr/es/europa/20261212-espa%C3%B1a-el-independentista-carles-puigdemont-vuelve-tras-nueve-a%C3%B1os-en-el-exilio",
+   "https://es.euronews.com/video/2026/12/12/puigdemont-recibe-ovacion-en-el-parlamento-catalan-tras-volver-a-barcelona",
+   "https://es.euronews.com/2026/12/12/puigdemont-vuelve-a-cataluna-tras-9-anos-en-belgica-tras-recibir-la-amnistia-en-espana",
+   "https://www.clarin.com/mundo/puigdemont-volvio-espana-anos-auxilio-llamo-reactivar-independencia-cataluna_0_wn0Yol3aqb.html",
+   "https://www.eltiempo.com/mundo/europa/en-su-primer-discurso-al-regresar-a-cataluna-carles-puigdemont-reitera-legalidad-de-referendo-y-declaracion-separatista-de-2017-y-llama-a-reactivarlo-3608877"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
