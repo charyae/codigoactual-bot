@@ -1476,5 +1476,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-12T03:37:31+00:00",
+  "tema": "Carles Puigdemont prepara su regreso a España tras abandonar definitivamente Bélgica",
+  "titulo": "El expresidente catalán Carles Puigdemont regresa a España tras nueve años",
+  "urls": [
+   "https://www.france24.com/es/video/20261212-empiezan-los-preparativos-para-el-regreso-de-puigdemont-a-espa%C3%B1a",
+   "https://www.20minutos.es/internacional/puigdemont-deja-definitivamente-su-casa-waterloo-para-regresar-este-sabado-cataluna_7072503_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/11/6b1c4f15c027e5-16179800.r_d.987-183-12425.jpeg",
+  "huella": "2f2f2f27276d2d17",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 6
  }
 ]
