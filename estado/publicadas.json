@@ -1542,5 +1542,29 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-13T01:53:14+00:00",
+  "tema": "Protestas masivas y disturbios en Tel Aviv por el nuevo gobierno de Gadi Eisenkot",
+  "titulo": "Miles de personas protestan en Tel Aviv a favor y en contra del nuevo gobierno israelí",
+  "urls": [
+   "https://www.dw.com/es/miles-se-manifiestan-en-tel-aviv-a-favor-y-en-contra-de-eisenkot/a-80210742?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/medio-oriente/20261213-israel-dividido-en-las-calles-marcha-de-apoyo-a-gadi-eisenkot-y-detenciones-en-protestas-opositoras",
+   "https://www.france24.com/es/video/20261213-protestas-a-favor-y-en-contra-del-nuevo-gobierno-israel%C3%AD-de-gadi-eisenkot",
+   "https://www.europapress.es/internacional/noticia-egipto-insta-eisenkot-lograr-solucion-justa-cuestion-palestina-20261212190715.html",
+   "https://www.europapress.es/internacional/noticia-manifestantes-derecha-protestan-contra-nuevo-gobierno-israel-20261212224947.html",
+   "https://www.abc.es/internacional/miles-personas-participan-manifestaciones-apoyo-rechazo-nuevo-20261212204940-nt.html",
+   "https://www.20minutos.es/internacional/detenidos-disturbios-producidos-manifestacion-conta-nuevo-gobierno-gadi-eisenkot-tel-aviv_7072694_0.html",
+   "https://www.clarin.com/mundo/violenta-marcha-israel-cientos-manifestantes-convocados-benjamin-netanyahu-chocan-policia-gritan-muerte-arabes_0_895ATyCDbm.html"
+  ],
+  "foto": "https://s.france24.com/media/display/f0e4c9d8-f689-11f1-9ffa-79671445f994/w:1024/p:16x9/2026-12-12T212408Z-1987269589-RC2K6PAQS11X-RTRMADP-3-ISRAEL-POLITICS-NETANYAHU-RALLY.jpg",
+  "huella": "3b1c33094d5e1c38",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
