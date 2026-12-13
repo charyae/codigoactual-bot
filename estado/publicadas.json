@@ -2,55 +2,6 @@
  {
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-06T12:00:52+00:00",
-  "tema": "Israel confirma que abatió al jefe del brazo militar de Hamás durante un bombardeo en Gaza",
-  "titulo": "Israel anuncia la muerte de Nafez Sabih, jefe del brazo armado de Hamás, en Gaza",
-  "urls": [
-   "https://www.dw.com/es/israel-mata-a-líder-del-brazo-armado-de-hamás-en-el-norte-de-gaza/a-80152204?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.rfi.fr/es/oriente-medio/20261206-israel-anuncia-haber-asesinado-al-jefe-militar-de-ham%C3%A1s-en-gaza",
-   "https://es.euronews.com/2026/12/06/israel-confirma-la-muerte-del-jefe-militar-de-hamas-en-gaza",
-   "https://www.europapress.es/internacional/noticia-ejercito-israeli-anuncia-muerte-jefe-brazo-militar-hamas-franja-gaza-20261206094055.html",
-   "https://www.elmundo.es/internacional/2026/12/06/6b150339fdddffb03a8b456d.html",
-   "https://www.20minutos.es/internacional/ejercito-israeli-anuncia-muerte-jefe-brazo-militar-hamas-franja-gaza_7070294_0.html",
-   "https://www.infobae.com/america/mundo/2026/12/06/el-ejercito-de-israel-lanzo-una-ofensiva-contra-jefe-militar-de-hamas-en-gaza/",
-   "https://www.eltiempo.com/mundo/medio-oriente/israel-mata-al-jefe-del-brazo-armado-de-hamas-en-un-ataque-en-gaza-que-tambien-dejo-cinco-muertos-entre-ellos-dos-ninos-3607374"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/02/24/14/1200x675_cmsv2_08b63ea5-5773-5fd7-ab8e-df743714a3ef-10022414.jpg",
-  "huella": "0f0f2b3e1927cf5f",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-06T13:12:05+00:00",
-  "tema": "Ataque con drones de Ucrania a una planta química cerca de Moscú",
-  "titulo": "Ucrania atacó con drones una planta química vinculada a misiles cerca de Moscú",
-  "urls": [
-   "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.elmundo.es/internacional/2026/12/06/6b1515f8e4d4d85b168b459d.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/a6add9799ccf6994e33c43ae7738cd11/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965450943077.jpg",
-  "huella": "764f4e88b0e4c498",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-06T14:18:52+00:00",
-  "tema": "Ataque armado a proyecto minero en Pakistán deja varios muertos",
-  "titulo": "Confirman ocho muertos tras un ataque insurgente en un yacimiento minero en Pakistán",
-  "urls": [
-   "https://www.dw.com/es/minera-barrick-confirma-8-muertos-tras-ataque-al-proyecto-en-pakistán/a-80151891?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-eeuu-condena-cobarde-ataque-terrorista-contra-mina-oro-pakistan-agradece-intervencion-ejercito-20261206091222.html",
-   "https://www.elmundo.es/internacional/2026/12/06/6b15565521efa0042e8b4582.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/109846ad944d46a1c05b0c256f781c24/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/06/17965601161248.jpg",
-  "huella": "4b8a8696e3e1069e",
-  "figuras": []
- },
- {
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-06T15:58:31+00:00",
   "tema": "Gadi Eisenkot avanza en la formación de un nuevo Gobierno en Israel para desplazar a Netanyahu",
   "titulo": "El líder opositor Gadi Eisenkot agota las últimas horas para definir si logra formar Gobierno en Israel",
@@ -1601,5 +1552,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-13T14:33:33+00:00",
+  "tema": "Tres buques petroleros incendiados tras chocar con minas en el estrecho de Ormuz",
+  "titulo": "Irán reporta el incendio de tres petroleros tras chocar con minas en el estrecho de Ormuz",
+  "urls": [
+   "https://www.dw.com/es/irán-tres-petroleros-se-incendiaron-tras-chocar-con-minas-en-ormuz/a-80211600?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-incendiados-tres-petroleros-chocar-minas-estrecho-ormuz-20261213102718.html",
+   "https://www.eltiempo.com/mundo/medio-oriente/iran-asegura-que-tres-buques-petroleros-sufrieron-explosiones-y-se-incendiaron-tras-chocar-con-minas-en-el-estrecho-de-ormuz-3609002"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/07/14/6a5668cb38314.jpeg",
+  "huella": "1f1f1f1f1f1f1f3f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
