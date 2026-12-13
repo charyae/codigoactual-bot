@@ -1566,5 +1566,40 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-13T03:54:43+00:00",
+  "tema": "Trump rechaza viajar a Ucrania hasta que haya paz tras nueva invitación formal de Zelenski",
+  "titulo": "Donald Trump respondió a la invitación de Zelenski y prometió viajar a Ucrania cuando haya paz",
+  "urls": [
+   "https://www.france24.com/es/europa/20261212-trump-rechaz%C3%B3-una-nueva-invitaci%C3%B3n-de-zelenski-a-ucrania-en-v%C3%ADsperas-de-un-cese-al-fuego-temporal-con-rusia",
+   "https://www.20minutos.es/internacional/trump-responde-invitacion-zelenski-ucrania-cuanto-paz-ire_7072704_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/07/28/6a68d8a5b119b2-18623440.jpeg",
+  "huella": "de4c58e8d454ec69",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-13T04:00:46+00:00",
+  "tema": "Trump rechaza viajar a Ucrania hasta que haya paz tras nueva invitación formal de Zelenski",
+  "titulo": "Donald Trump rechazó invitación de Zelenski y aseguró que visitará Ucrania cuando haya paz",
+  "urls": [
+   "https://www.france24.com/es/europa/20261212-trump-rechaz%C3%B3-una-nueva-invitaci%C3%B3n-de-zelenski-a-ucrania-en-v%C3%ADsperas-de-un-cese-al-fuego-temporal-con-rusia",
+   "https://www.20minutos.es/internacional/trump-responde-invitacion-zelenski-ucrania-cuanto-paz-ire_7072704_0.html"
+  ],
+  "figuras": [],
+  "video": "https://x.com/ZelenskyyUa/status/2131515627957281152",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
