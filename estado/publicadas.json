@@ -3,43 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-06T20:02:17+00:00",
-  "tema": "La empresa que halló el ARA San Juan buscará el avión desaparecido del vuelo MH370",
-  "titulo": "Reanudan la búsqueda del vuelo MH370 de Malaysia Airlines en el océano Índico tras doce años",
-  "urls": [
-   "https://www.clarin.com/mundo/empresa-hallo-ara-san-juan-intentara-develar-mayores-misterios-aviacion-desaparicion-vuelo-mh370_0_Lx03Tc4Izt.html",
-   "https://www.eltiempo.com/mundo/asia/como-sera-la-nueva-busqueda-del-avion-mh370-de-malaysia-airlines-lo-que-se-sabe-del-operativo-para-resolver-el-misterio-tras-12-anos-3607431",
-   "https://www.eltiempo.com/mundo/asia/comienza-nueva-busqueda-de-vuelo-mh370-de-malaysia-airlines-desaparecido-hace-12-anos-con-239-personas-a-bordo-cuando-viajaba-de-kuala-lumpur-y-pekin-3607397"
-  ],
-  "foto": "https://www.clarin.com/img/2018/07/28/SkSpdSnNQ_1256x620__1.jpg",
-  "huella": "2939190804060602",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-06T20:54:44+00:00",
-  "tema": "Tormentas y deslizamientos de tierra dejan cinco niños muertos en Ecuador",
-  "titulo": "Cinco hermanos mueren soterrados por un deslizamiento en Ecuador debido a lluvias",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-mueren-cinco-ninos-deslizamiento-tierra-tormentas-ecuador-20261206212934.html",
-   "https://www.clarin.com/mundo/tragedia-ecuador-hermanos-incluido-bebe-murieron-deslizamiento-tierras-provocado-nino_0_BN47uwgHrb.html"
-  ],
-  "foto": "https://www.clarin.com/img/2026/12/06/iWAvjbfnd_2000x1500__1.jpg",
-  "huella": "59b1953c2e2f1b03",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-06T21:56:07+00:00",
   "tema": "Devastadores tornados golpean el sur de Estados Unidos causando graves destrozos",
   "titulo": "Poderosos tornados arrasan Texas y Arkansas y dejan viviendas destrozadas",
@@ -1553,5 +1516,22 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "fecha": "2026-12-13T21:02:14+00:00",
+  "tema": "Reino Unido abre investigación penal contra el expríncipe Andrés por nexos con Jeffrey Epstein y la Libia de Gadafi",
+  "titulo": "La policía del Reino Unido investiga al expríncipe Andrés por sus nexos con Gadafi y Epstein",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-13/el-reino-unido-investiga-al-exprincipe-andres-por-facilitar-tratos-entre-epstein-y-gadafi.html",
+   "https://www.elmundo.es/internacional/2026/12/13/6b1efb37fc6c83921f8b457a.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/UZEJOHYFFJOHPNYGK3Q2R3BUEA.jpg?auth=30dd9918388dc57beb32087ef235535af74bd265aea14159a25f423f57117921&width=1200",
+  "huella": "ed6746d2d983930d",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
