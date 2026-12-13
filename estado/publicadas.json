@@ -1,22 +1,5 @@
 [
  {
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-06T15:58:31+00:00",
-  "tema": "Gadi Eisenkot avanza en la formación de un nuevo Gobierno en Israel para desplazar a Netanyahu",
-  "titulo": "El líder opositor Gadi Eisenkot agota las últimas horas para definir si logra formar Gobierno en Israel",
-  "urls": [
-   "https://www.france24.com/es/medio-oriente/20261206-israel-eisenkot-tiene-hasta-medianoche-del-domingo-para-formar-gobierno-a-14-esca%C3%B1os-de-la-mayor%C3%ADa-absoluta",
-   "https://www.france24.com/es/video/20261206-carrera-contrarreloj-en-israel-para-que-eisenkot-forme-gobierno-y-releve-a-netanyahu",
-   "https://www.france24.com/es/video/20261206-gadi-eisenkot-prev%C3%A9-anunciar-este-domingo-un-nuevo-gobierno-en-israel-que-destronar%C3%ADa-a-netanyahu",
-   "https://www.elmundo.es/internacional/2026/12/06/6b152cece9cf4a2d7a8b4573.html",
-   "https://www.infobae.com/america/mundo/2026/12/06/expectativa-en-israel-eisenkot-anuncia-hoy-si-puede-formar-gobierno-y-desplazar-a-netanyahu/"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/a79001dc6f15276c0eee7adf703748fd/f/webp/assets/multimedia/imagenes/2026/12/06/17965499642894.jpg",
-  "huella": "e92e2d2432313132",
-  "figuras": []
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -1571,5 +1554,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-13T16:15:52+00:00",
+  "tema": "Putin activa el misil nuclear intercontinental Sarmat y advierte a Europa que responderá con armas nucleares",
+  "titulo": "Vladimir Putin afirma que Rusia está preparada para repeler un posible ataque europeo",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-putin-asegura-rusia-preparada-repeler-posible-ataque-europeo-incluso-utilizando-armas-nucleares-20261213160854.html",
+   "https://www.20minutos.es/internacional/putin-asegura-que-misil-intercontinental-sarmat-esta-operativo-desde-hace-un-par-meses_7072764_0.html",
+   "https://www.clarin.com/mundo/rusia-activo-misil-intercontinental-sarmat-puede-lanzar-ojivas-nucleares-4-veces-potente-sistemas-occidente_0_FW4cHBrZ5N.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261213160854_1200.jpg",
+  "huella": "c8cacbc9cccc9cac",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
