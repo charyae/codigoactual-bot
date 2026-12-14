@@ -3,62 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-07T21:02:14+00:00",
-  "tema": "Multimillonario francés Vincent Bolloré es abofeteado por un desconocido al llegar a su juicio por corrupción",
-  "titulo": "Abofetean al magnate Vincent Bolloré a su llegada a un tribunal en París",
-  "urls": [
-   "https://www.france24.com/es/video/20261207-vincent-bollor%C3%A9-es-abofeteado-al-entrar-en-el-tribunal-de-par%C3%ADs",
-   "https://www.rfi.fr/es/francia/20261207-el-multimillonario-vincent-bollor%C3%A9-comparece-ante-la-justicia-por-sospechas-de-corrupci%C3%B3n-en-togo",
-   "https://www.elmundo.es/internacional/2026/12/07/6b16aa39fc6c83c7268b4596.html",
-   "https://www.abc.es/internacional/hombre-abofetea-millonario-frances-vincent-bollore-juicio-20261207185633-nt.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/4aa3ede555555a02bddc0e2e1adc8cf2/f/webp/assets/multimedia/imagenes/2026/12/07/17966475355315.jpg",
-  "huella": "3337667a72633b3a",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-07T21:03:27+00:00",
-  "tema": "Donald Trump amenaza con retirar tropas de la OTAN y cortar toda la ayuda militar a Ucrania",
-  "titulo": "Trump amenaza con retirar tropas y cortar ayuda si ocurre un cierre de gobierno",
-  "urls": [
-   "https://www.dw.com/es/trump-amenaza-con-reducción-de-tropas-y-de-ayuda-a-ucrania/a-80163365?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-trump-avisa-tendra-retirar-fuerzas-otan-cortar-ayuda-kiev-si-gobierno-cierra-cinco-dias-20261207195719.html",
-   "https://www.20minutos.es/internacional/trump-amenaza-con-retirar-las-tropas-europa-otan-ucrania-asia-si-congreso-eeuu-no-aprueba-los-presupuestos_7070641_0.html"
-  ],
-  "figuras": [],
-  "video": "https://x.com/TrumpTruthOnX/status/2130005586981032087",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-07T22:05:41+00:00",
-  "tema": "Comando armado asalta clínica en Bolivia para liberar a un narco",
-  "titulo": "Comando armado asalta clínica en Bolivia para liberar a presunto líder del Primer Comando de la Capital",
-  "urls": [
-   "https://es.euronews.com/2026/12/07/un-comando-armado-brasileno-asalta-una-clinica-en-bolivia",
-   "https://www.clarin.com/mundo/rehenes-escudos-humanos-grupo-comando-intento-liberar-narco-pablo-escobar-goias-clinica-bolivia_0_sKNfcH0u5a.html"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/02/43/98/1200x675_cmsv2_7914dc61-c83d-5c40-9fc3-3cfe5ca6e0df-10024398.jpg",
-  "huella": "bc6c44c4c5c7c5c5",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-07T23:15:44+00:00",
   "tema": "Irán ataca petroleros con minas submarinas en el Estrecho de Ormuz",
   "titulo": "Tres petroleros resultan alcanzados por minas submarinas en el estrecho de Ormuz",
@@ -1595,6 +1539,43 @@
    "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
    "https://www.clarin.com/mundo/arranca-cumbre-g20-miami-rusia-china-presentes-gran-ausencia-ucrania-respetuosos-putin-pide-trump_0_CHL8Bs7BjV.html",
    "https://www.eltiempo.com/mundo/eeuu-y-canada/trump-inaugura-la-cumbre-del-g20-en-florida-estados-unidos-con-una-defensa-de-los-aranceles-china-y-brasil-cuestionan-el-proteccionismo-comercial-3609264"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-14T22:12:21+00:00",
+  "tema": "Devastador terremoto en China deja más de 60 muertos y más de 100 heridos",
+  "titulo": "Terremoto en China deja al menos 62 muertos y más de un centenar de heridos",
+  "urls": [
+   "https://www.dw.com/es/terremoto-dejó-más-de-60-muertos-y-un-centenar-de-heridos-en-china/a-80218242?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.eltiempo.com/mundo/asia/terremoto-en-china-suben-a-62-los-muertos-y-a-124-los-heridos-por-sismo-de-magnitud-5-8-en-la-provincia-de-gansu-3609299",
+   "https://www.vaticannews.va/es/mundo/news/2026-12/china-y-gansu-balance-victimas-del-terremoto-se-agrava.html"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/14/6b20529dbe97b.jpeg",
+  "huella": "3f67765858d8eafb",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-14T22:16:03+00:00",
+  "tema": "Devastador terremoto en China deja más de 60 muertos y más de 100 heridos",
+  "titulo": "Al menos 62 muertos y 124 heridos deja un fuerte sismo en China",
+  "urls": [
+   "https://www.dw.com/es/terremoto-dejó-más-de-60-muertos-y-un-centenar-de-heridos-en-china/a-80218242?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.eltiempo.com/mundo/asia/terremoto-en-china-suben-a-62-los-muertos-y-a-124-los-heridos-por-sismo-de-magnitud-5-8-en-la-provincia-de-gansu-3609299",
+   "https://www.vaticannews.va/es/mundo/news/2026-12/china-y-gansu-balance-victimas-del-terremoto-se-agrava.html"
   ],
   "figuras": [],
   "video": null,
