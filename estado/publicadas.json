@@ -1,43 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-06T23:54:24+00:00",
-  "tema": "Destrozos y heridos por tornados en el sur de EE. UU.",
-  "titulo": "Varios tornados dejan daños materiales, cortes de luz y heridos en el sur de EE. UU.",
-  "urls": [
-   "https://www.20minutos.es/internacional/varios-tornados-causan-destrozos-estados-sur-eeuu_7070423_0.html",
-   "https://www.clarin.com/mundo/destrozos-decenas-heridos-tornado-sur-estados-unidos-miles-usuarios-luz_0_m3tc2gfzQL.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-07T01:24:54+00:00",
-  "tema": "Estados Unidos admite que derribó por error uno de sus propios cazas F-16 en el Golfo Pérsico",
-  "titulo": "El CENTCOM confirma que un caza F-16 estadounidense fue derribado por error cerca del estrecho de Ormuz",
-  "urls": [
-   "https://www.dw.com/es/ee-uu-derriba-por-error-uno-de-sus-propios-cazas-f-16-cerca-de-ormuz/a-80154222?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-eeuu-confirma-derribo-fuego-amigo-16-golfo-persico-20261206214019.html",
-   "https://www.elmundo.es/internacional/2026/12/06/6b15e1f7e4d4d8b6368b4572.html",
-   "https://www.20minutos.es/internacional/eeuu-confirma-derribo-fuego-amigo-f16-golfo-persico_7070424_0.html",
-   "https://www.clarin.com/mundo/estados-unidos-admitio-caza-f-16-derribado-ormuz-atacado-error-propias-fuerzas_0_hPCRDFpfWo.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261206214019_1200.jpg",
-  "huella": "c3144d69e4f879fe",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -1559,5 +1521,22 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-14T01:51:16+00:00",
+  "tema": "El régimen de Cuba anuncia el cierre de consulados en varios países del mundo",
+  "titulo": "Cuba anuncia el cierre de varias sedes consulares en España y otros países desde 2027",
+  "urls": [
+   "https://www.20minutos.es/internacional/cuba-anuncia-cierre-varios-consulados-incluidos-sevilla-santiago-compostela_7072907_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1efddb78b277-63816766.jpeg",
+  "huella": "4e48091959498128",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
