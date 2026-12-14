@@ -1520,5 +1520,41 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-14T18:26:33+00:00",
+  "tema": "Ecuador declara emergencia nacional por fuertes lluvias y temores sobre el fenómeno de El Niño",
+  "titulo": "Ecuador declara la emergencia nacional por las devastadoras lluvias vinculadas al fenómeno de El Niño",
+  "urls": [
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261214-ecuador-declaran-emergencia-nacional-por-lluvias-asociadas-a-el-ni%C3%B1o",
+   "https://www.infobae.com/america/america-latina/2026/12/14/ecuador-declaro-la-emergencia-nacional-por-temor-a-que-el-fenomeno-de-el-nino-se-intensifique-en-2027/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/H3VH23O2SJFC7OHXUPRIY6S3BM.jpg?auth=dbeae080108991c1cfd07a3ea634f3b5c9b81aeaf646f199a9612acd3b50489f&smart=true&width=1200&height=630&quality=85",
+  "huella": "230333336ab3b303",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-14T18:36:55+00:00",
+  "tema": "Indignación por video de arresto a anciana con táser que provocó renuncia policial en Oklahoma",
+  "titulo": "Renuncia toda la policía de un pueblo en Oklahoma tras brutal arresto de anciana con táser y gas pimienta",
+  "urls": [
+   "https://www.20minutos.es/internacional/brutal-detencion-una-anciana-desata-dimision-bloque-los-agentes-un-pueblo-oklahoma-que-se-queda-sin-policia_7073147_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/violento-arresto-a-mujer-de-70-anos-en-oklahoma-quedo-registrado-en-video-agente-le-aplico-descargas-electricas-y-gas-pimienta-3609150",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/una-mujer-de-70-anos-fue-rociada-con-gas-pimienta-y-recibio-descargas-electricas-el-caso-hace-que-todo-departamento-policial-en-oklahoma-renuncie-3609151"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
