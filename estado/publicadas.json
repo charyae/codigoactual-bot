@@ -1556,5 +1556,50 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-14T20:30:11+00:00",
+  "tema": "Tenso enfrentamiento en el G20: Putin niega invasión a Ucrania y Von der Leyen lo encara",
+  "titulo": "Vladimir Putin niega la invasión de Ucrania en el G20 y Von der Leyen le exige terminar la guerra",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-putin-niega-g20-invasion-ucrania-cuestiona-legitimidad-autoridades-kiev-20261214181550.html",
+   "https://www.europapress.es/internacional/noticia-von-der-leyen-dirige-directamente-putin-g20-le-pide-ponga-fin-hoy-guerra-ucrania-20261214194835.html",
+   "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html",
+   "https://www.abc.es/internacional/g20-miami-20261214210903-nt.html",
+   "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
+   "https://www.clarin.com/mundo/arranca-cumbre-g20-miami-rusia-china-presentes-gran-ausencia-ucrania-respetuosos-putin-pide-trump_0_CHL8Bs7BjV.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/trump-inaugura-la-cumbre-del-g20-en-florida-estados-unidos-con-una-defensa-de-los-aranceles-china-y-brasil-cuestionan-el-proteccionismo-comercial-3609264"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261214194835_1200.jpg",
+  "huella": "206a6a6e6e2e2c2c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-14T20:41:33+00:00",
+  "tema": "Tenso enfrentamiento en el G20: Putin niega invasión a Ucrania y Von der Leyen lo encara",
+  "titulo": "Líderes europeos exigen a Vladímir Putin detener la guerra en Ucrania durante la cumbre del G20",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-putin-niega-g20-invasion-ucrania-cuestiona-legitimidad-autoridades-kiev-20261214181550.html",
+   "https://www.europapress.es/internacional/noticia-von-der-leyen-dirige-directamente-putin-g20-le-pide-ponga-fin-hoy-guerra-ucrania-20261214194835.html",
+   "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html",
+   "https://www.abc.es/internacional/g20-miami-20261214210903-nt.html",
+   "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
+   "https://www.clarin.com/mundo/arranca-cumbre-g20-miami-rusia-china-presentes-gran-ausencia-ucrania-respetuosos-putin-pide-trump_0_CHL8Bs7BjV.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/trump-inaugura-la-cumbre-del-g20-en-florida-estados-unidos-con-una-defensa-de-los-aranceles-china-y-brasil-cuestionan-el-proteccionismo-comercial-3609264"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
