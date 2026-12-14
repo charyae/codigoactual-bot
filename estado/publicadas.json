@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-07T03:09:20+00:00",
-  "tema": "Jefe de la CIA advierte a Cuba con una posible operación militar al estilo Venezuela",
-  "titulo": "Director de la CIA advierte a Cuba que evite la misma suerte de Nicolás Maduro",
-  "urls": [
-   "https://www.france24.com/es/video/20261207-advertencia-o-propaganda-jefe-de-la-cia-amenaza-a-cuba-con-la-misma-operaci%C3%B3n-militar-en-venezuela",
-   "https://www.infobae.com/cuba/2026/12/06/director-de-la-cia-advierte-a-cuba-que-evite-la-suerte-de-nicolas-maduro/"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/OMR4V5QFEJHMBDOVADGHC7IJEM.JPG?auth=eef0af6e4903c6120483495e8cd29b4eb2474fd9a904dbd52184e82fe739f22e&smart=true&width=1200&height=630&quality=85",
-  "huella": "060ece8eceefa727",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-07T14:34:29+00:00",
   "tema": "El piloto desaparecido en los Everglades tras sobrevolar La Habana es hallado a salvo",
   "titulo": "Aparece a salvo el piloto canadiense que sobrevoló La Habana con panfletos tras estrellarse en los Everglades",
@@ -1538,5 +1520,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-14T03:48:12+00:00",
+  "tema": "Indignación en EE. UU. por agentes policiales que rociaron con gas pimienta y aplicaron descargas eléctricas a una anciana de 70 años",
+  "titulo": "Indignación en Oklahoma por ataque policial contra una anciana de 70 años en una detención",
+  "urls": [
+   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261214-las-l%C3%A1grimas-de-cocodrilo-no-funcionan-conmigo-una-maniobra-policial-contra-una-anciana-estremece-a-oklahoma",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/nuevo-caso-de-abuso-policial-en-estados-unidos-adulta-mayor-de-70-anos-fue-rociada-con-gas-pimienta-y-recibio-varias-descargas-electricas-de-agentes-3609080"
+  ],
+  "foto": "https://s.france24.com/media/display/b024b8ca-f75d-11f1-a1de-efe0e62d6892/w:1024/p:16x9/Screenshot-2026-12-13-202641.png",
+  "huella": "3f7ef65ecc4ccd4f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
