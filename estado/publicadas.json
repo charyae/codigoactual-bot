@@ -3,26 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-07T14:34:29+00:00",
-  "tema": "El piloto desaparecido en los Everglades tras sobrevolar La Habana es hallado a salvo",
-  "titulo": "Aparece a salvo el piloto canadiense que sobrevoló La Habana con panfletos tras estrellarse en los Everglades",
-  "urls": [
-   "https://www.dw.com/es/desaparece-en-los-everglades-el-piloto-que-sobrevoló-la-habana/a-80154298?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.elmundo.es/internacional/2026/12/07/6b160f5ce9cf4a62288b4593.html",
-   "https://www.clarin.com/mundo/piloto-lanzo-panfletos-cuba-reportado-desaparecido-volaba-avioneta-florida_0_n5WfZLIB24.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/desaparece-piloto-canadiense-que-lanzo-panfletos-sobre-la-habana-su-avioneta-se-estrello-en-los-everglades-florida-3607519"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/9c46424fa36a04954d7c93691b0b1e1e/crop/0x0/1080x720/f/webp/assets/multimedia/imagenes/2026/12/07/17966078848109.jpg",
-  "huella": "8f969b9999a32561",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-07T16:15:44+00:00",
   "tema": "Zelenski advierte que Rusia planea ataques híbridos contra el sistema financiero del Reino Unido",
   "titulo": "Zelenski advierte que Rusia planea ataques híbridos contra el sector financiero del Reino Unido",
@@ -1538,5 +1518,25 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-14T15:03:42+00:00",
+  "tema": "Rusia anuncia un alto el fuego en Ucrania para Navidad y Año Nuevo",
+  "titulo": "Rusia confirma altos el fuego en Ucrania durante las festividades de fin de año",
+  "urls": [
+   "https://www.dw.com/es/rusia-confirma-alto-al-fuego-en-ucrania-por-navidades-y-fin-de-año/a-80221324?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-rusia-confirma-varios-altos-fuego-ucrania-fechas-navidad-ano-nuevo-navidad-ortodoxa-20261214144622.html",
+   "https://www.20minutos.es/internacional/rusia-amplia-alto-fuego-ucrania-por-navidad-incluyendo-24-25-diciembre_7073218_0.html",
+   "https://www.eltiempo.com/mundo/europa/atencion-ejercito-de-rusia-anuncia-un-alto-el-fuego-con-ucrania-durante-las-fiestas-de-fin-de-ano-3609161"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/10/6b1a7a2108bff1-86929895.r_d.959-560-10000.jpeg",
+  "huella": "4f4d4d6d6d6c6c6c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
