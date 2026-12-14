@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-07T23:15:44+00:00",
-  "tema": "Irán ataca petroleros con minas submarinas en el Estrecho de Ormuz",
-  "titulo": "Tres petroleros resultan alcanzados por minas submarinas en el estrecho de Ormuz",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-iran-anuncia-otros-tres-petroleros-alcanzados-minas-submarinas-desviarse-ruta-establecida-ormuz-20261207194215.html",
-   "https://www.20minutos.es/internacional/un-buque-cisterna-es-alcanzado-por-un-proyectil-estrecho-ormuz-segundo-24-horas_7070633_0.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/04/11/69daba12555c64-22822201.r_d.1530-1543-6400.jpeg",
-  "huella": "070a030584991925",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-08T01:26:29+00:00",
   "tema": "Menor de 17 años es acusado del brutal asesinato a golpes de un chef en el subte de Nueva York",
   "titulo": "Acusan a un menor de 17 años por el asesinato de un chef en Nueva York",
@@ -1580,6 +1562,29 @@
   "figuras": [],
   "video": null,
   "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-14T23:31:50+00:00",
+  "tema": "Fallecimiento a los 94 años del cacique Raoni Metuktire, histórico líder defensor de la Amazonía indígena",
+  "titulo": "Fallece a los 94 años el cacique Raoni, histórico defensor de la Amazonía en Brasil",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/ckz74zzxgrpno?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261214-el-cacique-raoni-una-vida-dedicada-a-la-defensa-de-la-amazon%C3%ADa",
+   "https://www.france24.com/es/video/20261214-informe-desde-r%C3%ADo-de-janeiro-brasil-despide-al-cacique-raoni-metuktire-muri%C3%B3-a-sus-94-a%C3%B1os",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261214-muere-el-cacique-brasile%C3%B1o-raoni-metuktire-referente-mundial-de-la-defensa-de-los-pueblos-ind%C3%ADgenas",
+   "https://www.elmundo.es/internacional/2026/12/14/6b203da421efa0d65a8b45c1.html",
+   "https://www.20minutos.es/internacional/muere-los-94-anos-cacique-raoni-metuktire-simbolo-lucha-indigena-defensa-amazonia_7073453_0.html",
+   "https://www.clarin.com/mundo/murio-94-anos-cacique-raoni-mayor-lider-indigena-brasil-defensor-amazonia_0_rs2K629L8e.html"
+  ],
+  "foto": "https://s.france24.com/media/display/008624cc-f810-11f1-a0e0-a1bd325140ba/w:1024/p:16x9/2026-12-14T203429Z-789095808-RC2TH2ASTVC9-RTRMADP-3-PEOPLE-RAONIMETUKTIRE.jpg",
+  "huella": "1f4f5b0d0d0f0752",
+  "figuras": [],
+  "video": null,
   "carril": "ambos",
   "viral": 8
  }
