@@ -1628,5 +1628,28 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-15T16:46:23+00:00",
+  "tema": "Extrema derecha en Alemania anuncia la creación de una oficina de 'remigración' y deportaciones",
+  "titulo": "Gobierno regional de ultraderecha en Alemania crea oficina para gestionar deportaciones masivas",
+  "urls": [
+   "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigración-en-sajonia-anhalt/a-80230068?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/europa/20261215-sajonia-anhalt-la-extrema-derecha-alemana-lanza-su-ofensiva-en-favor-de-la-remigraci%C3%B3n",
+   "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html",
+   "https://www.elmundo.es/internacional/2026/12/15/6b214de3e85ece45418b45b3.html",
+   "https://www.abc.es/internacional/gobierno-extrema-derecha-afd-sajoniaanhalt-anuncia-creacion-20261215134553-nt.html",
+   "https://www.20minutos.es/internacional/primer-gobierno-afd-alemania-exhibe-su-hoja-ruta-oficina-remigracion-deportaciones-aulas-divididas_7073774_0.html",
+   "https://www.eltiempo.com/mundo/europa/la-extrema-derecha-alemana-crea-una-oficina-remigracion-en-sajonia-anhalt-en-que-consiste-el-proceso-de-deportacion-masiva-3609458"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/FJPKQY5QH5OAZBHEDMRLC4EJE4.jpg?auth=9beb61330727895355eec0dbaa90299792df1d2b628a0b0a25bebe82dc3937c4&width=1200",
+  "huella": "d93a2e1c34b42e62",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
