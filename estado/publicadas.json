@@ -2,43 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-08T21:02:12+00:00",
-  "tema": "EE. UU. acusa a ejecutivos por desviar servidores con chips avanzados de inteligencia artificial de Nvidia a China",
-  "titulo": "EE. UU. acusa a Megaspeed de desviar chips de Nvidia a China mediante contrabando",
-  "urls": [
-   "https://es.euronews.com/2026/12/08/acusan-al-ceo-vinculado-a-megaspeed-de-conspirar-para-desviar-chips-de-nvidia-a-china",
-   "https://www.abc.es/internacional/eeuu-acusa-compania-amante-jensen-huang-contrabando-20261208211539-nt.html",
-   "https://www.20minutos.es/internacional/eeuu-acusa-tres-personas-desviar-tecnologia-nvidia-china-traves-megaspeed_7070897_0.html"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/02/59/18/1200x675_cmsv2_6781f696-be39-51ad-be25-6e6494ea8e41-10025918.jpg",
-  "huella": "62376b629030c807",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-08T22:03:24+00:00",
-  "tema": "Comité de la ONU falla a favor de Rafael Correa y pide restituir sus derechos políticos",
-  "titulo": "Comité de la ONU pide a Ecuador revisar condena contra Rafael Correa y restituir sus derechos políticos",
-  "urls": [
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261208-la-onu-ordena-a-ecuador-restituir-los-derechos-pol%C3%ADticos-de-rafael-correa-y-revisar-su-condena",
-   "https://www.eltiempo.com/mundo/latinoamerica/comite-de-la-onu-falla-a-favor-del-expresidente-de-ecuador-rafael-correa-y-determina-que-el-juicio-en-su-contra-vulnero-sus-derechos-3607910"
-  ],
-  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/04/09/661529f75f1b6.r_d.1595-377-0.jpeg",
-  "huella": "2135353979d3f3c3",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
   "ig_historia": true,
   "fecha": "2026-12-08T23:05:43+00:00",
   "tema": "El Papa reúne a miles en Roma por la Inmaculada y clama por la paz",
@@ -1595,5 +1558,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-15T22:23:30+00:00",
+  "tema": "Agente federal de EE. UU. imputado por matar a tiros a civil en Minneapolis",
+  "titulo": "Imputan por asesinato a un agente federal en Mineápolis por la muerte del enfermero Alex Pretti",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-imputado-agente-federal-matar-tiros-civil-alex-pretti-redadas-migratorias-minneapolis-20261215214559.html",
+   "https://www.elmundo.es/internacional/2026/12/15/6b21a9ebe9cf4abe558b458e.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261215214559_1200.jpg",
+  "huella": "de1e1e379b1b9755",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
