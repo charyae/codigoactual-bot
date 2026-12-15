@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-08T01:26:29+00:00",
-  "tema": "Menor de 17 años es acusado del brutal asesinato a golpes de un chef en el subte de Nueva York",
-  "titulo": "Acusan a un menor de 17 años por el asesinato de un chef en Nueva York",
-  "urls": [
-   "https://www.20minutos.es/internacional/acusan-un-menor-17-anos-asesinato-un-cocinero-chino-nueva-york_7070679_0.html",
-   "https://www.clarin.com/mundo/brutal-ataque-subte-nueva-york-chico-17-anos-juzgado-adulto-matar-golpes-chef_0_xalqZZtkxx.html",
-   "https://www.clarin.com/mundo/liang-jie-cai-chef-chino-murio-golpeado-patota-subte-nueva-york_0_vNPJGlpKEo.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/07/6b17263773c7e6-83092067.r_d.1596-1722-6400.jpeg",
-  "huella": "e547999939092929",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-08T03:07:58+00:00",
   "tema": "Brasil anuncia duro paquete fiscal con recortes y nuevos impuestos a bancos y tecnológicas",
   "titulo": "Gobierno de Lula da Silva anuncia nuevo paquete fiscal con recortes y mayores impuestos en Brasil",
@@ -1587,5 +1568,48 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-15T01:51:28+00:00",
+  "tema": "Delcy Rodríguez anuncia indulto presidencial a más de mil personas vinculadas a violencia política en Venezuela",
+  "titulo": "Delcy Rodríguez anuncia un indulto presidencial para más de 1.000 personas en Venezuela",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261214-delcy-rodr%C3%ADguez-anuncia-indultos-para-m%C3%A1s-de-1-000-detenidos-en-venezuela",
+   "https://www.europapress.es/internacional/noticia-delcy-rodriguez-firma-indulto-presidencial-mas-1000-procesados-condenados-violencia-politica-venezuela-20261215005101.html",
+   "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
+   "https://www.abc.es/internacional/delcy-rodriguez-autoriza-1200-indultos-personas-vinculadas-20261215003109-nt.html",
+   "https://www.eltiempo.com/mundo/venezuela/delcy-rodriguez-anuncia-indulto-a-mas-de-mil-personas-en-venezuela-procesadas-o-condenadas-por-violencia-politica-por-el-regimen-3609354"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261215005101_1200_v2.jpg",
+  "huella": "3b3332b327071616",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-15T01:53:57+00:00",
+  "tema": "Delcy Rodríguez anuncia indulto presidencial a más de mil personas vinculadas a violencia política en Venezuela",
+  "titulo": "Venezuela otorga un indulto presidencial a más de 1.000 personas vinculadas al conflicto político",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261214-delcy-rodr%C3%ADguez-anuncia-indultos-para-m%C3%A1s-de-1-000-detenidos-en-venezuela",
+   "https://www.europapress.es/internacional/noticia-delcy-rodriguez-firma-indulto-presidencial-mas-1000-procesados-condenados-violencia-politica-venezuela-20261215005101.html",
+   "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
+   "https://www.abc.es/internacional/delcy-rodriguez-autoriza-1200-indultos-personas-vinculadas-20261215003109-nt.html",
+   "https://www.eltiempo.com/mundo/venezuela/delcy-rodriguez-anuncia-indulto-a-mas-de-mil-personas-en-venezuela-procesadas-o-condenadas-por-violencia-politica-por-el-regimen-3609354"
+  ],
+  "figuras": [],
+  "video": "https://x.com/delcyrodriguezv/status/2132622425955434875",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
