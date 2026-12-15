@@ -1593,5 +1593,40 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-15T14:57:54+00:00",
+  "tema": "Irán inicia operación marítima y ordena atacar buques de EE. UU.",
+  "titulo": "Irán ordena atacar buques de guerra estadounidenses que se acerquen a sus embarcaciones",
+  "urls": [
+   "https://es.euronews.com/2026/12/15/iran-anuncia-el-inicio-de-una-operacion-para-romper-el-bloqueo-maritimo-de-eeuu",
+   "https://www.eltiempo.com/mundo/medio-oriente/iran-ordena-atacar-buques-de-guerra-de-estados-unidos-que-se-acerquen-a-sus-naves-y-empieza-a-romper-el-bloqueo-naval-es-solo-el-comienzo-3609389"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/07/14/6a56b5263922d.r_d.635-388-10000.jpeg",
+  "huella": "0f17170b1b0d3433",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-15T15:12:36+00:00",
+  "tema": "Irán inicia operación marítima y ordena atacar buques de EE. UU.",
+  "titulo": "Irán anuncia ofensiva para romper el bloqueo naval de Estados Unidos y ordena atacar buques",
+  "urls": [
+   "https://es.euronews.com/2026/12/15/iran-anuncia-el-inicio-de-una-operacion-para-romper-el-bloqueo-maritimo-de-eeuu",
+   "https://www.eltiempo.com/mundo/medio-oriente/iran-ordena-atacar-buques-de-guerra-de-estados-unidos-que-se-acerquen-a-sus-naves-y-empieza-a-romper-el-bloqueo-naval-es-solo-el-comienzo-3609389"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
