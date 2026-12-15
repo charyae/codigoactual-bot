@@ -3,44 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-08T19:09:08+00:00",
-  "tema": "Gobierno francés aprueba presupuestos por decreto y enfrenta moción de censura",
-  "titulo": "Primer ministro francés aprueba por decreto los presupuestos de la Seguridad Social sin votación",
-  "urls": [
-   "https://www.dw.com/es/gobierno-de-macron-activa-polémico-método-para-aprobar-presupuesto/a-80172669?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/francia/20261208-francia-lecornu-fuerza-la-aprobaci%C3%B3n-del-presupuesto-social-sin-votaci%C3%B3n",
-   "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
-   "https://www.elmundo.es/internacional/2026/12/08/6b184ee7e4d4d811618b4581.html"
-  ],
-  "foto": "https://imagenes.elpais.com/resizer/v2/BECO5GMTKNNSPM55VZSZFLBF6Y.jpg?auth=985a23dfe96e973e8df5719a8398519b6aa0b2abe65f3c18ba700abb1270ab1d&width=1200",
-  "huella": "8d2d6d8e6273e1c7",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-08T20:13:47+00:00",
-  "tema": "Hombre amenaza con prenderse fuego y explota carro en el Ministerio de Exteriores de Brasil",
-  "titulo": "Evacúan la sede de la Cancillería de Brasil tras la detención de un hombre en Brasilia",
-  "urls": [
-   "https://www.20minutos.es/internacional/detienen-un-hombre-tras-amenazar-con-prenderse-fuego-provocar-evacuacion-ministerio-exteriores-brasil_7070899_0.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/emergencia-en-sede-del-ministerio-de-exteriores-en-brasil-arrestan-a-hombre-que-amenazo-con-prenderse-fuego-y-explotar-su-carro-3607872"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/08/6b1859e41db417-23301997.jpeg",
-  "huella": "8606c4c44c0d2d33",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-08T21:02:12+00:00",
   "tema": "EE. UU. acusa a ejecutivos por desviar servidores con chips avanzados de inteligencia artificial de Nvidia a China",
   "titulo": "EE. UU. acusa a Megaspeed de desviar chips de Nvidia a China mediante contrabando",
@@ -1614,5 +1576,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-15T20:24:42+00:00",
+  "tema": "Brasil, México y Canadá forman alianza comercial y de seguridad frente a Trump",
+  "titulo": "Brasil, Canadá y México acuerdan una nueva alianza comercial y de seguridad ante los aranceles de Estados Unidos",
+  "urls": [
+   "https://www.clarin.com/mundo/cumbre-g20-brasil-canada-mexico-arman-frente-comun-desafios-arancelarios-donald-trump_0_eDva9INWhX.html",
+   "https://www.clarin.com/mundo/cumbre-g20-canada-iniciara-conversaciones-libre-comercio-brasil_0_GujVXAivIJ.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/duro-golpe-contra-trump-y-mercosur-brasil-canada-y-mexico-anuncian-acuerdo-de-cooperacion-en-comercio-y-lucha-contra-el-crimen-organizado-3609516"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/15/GYvu_U63z_2000x1500__1.jpg",
+  "huella": "4853530226764349",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
