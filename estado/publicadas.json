@@ -1594,5 +1594,40 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T19:43:39+00:00",
+  "tema": "Cinco muertos y más de veinte intoxicados en Kenia por comer carne de hipopótamo infectada con ántrax",
+  "titulo": "Mueren cinco personas en Kenia tras consumir carne de hipopótamo infectada con ántrax",
+  "urls": [
+   "https://www.abc.es/internacional/cinco-muertos-despues-comer-carne-hipopotamo-contaminada-20261216183327-nt.html",
+   "https://www.20minutos.es/internacional/cinco-muertos-23-hospitalizados-tras-consumir-carne-hipopotamo-infectada-con-antrax-kenia_7074411_0.html"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/16/1521690118-kvFH--1200x630@diario_abc.jpg",
+  "huella": "bcb8b2f2f2b3f1f0",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-16T19:47:56+00:00",
+  "tema": "Cinco muertos y más de veinte intoxicados en Kenia por comer carne de hipopótamo infectada con ántrax",
+  "titulo": "Al menos cinco personas murieron en Kenia tras consumir carne de hipopótamo infectada con ántrax",
+  "urls": [
+   "https://www.abc.es/internacional/cinco-muertos-despues-comer-carne-hipopotamo-contaminada-20261216183327-nt.html",
+   "https://www.20minutos.es/internacional/cinco-muertos-23-hospitalizados-tras-consumir-carne-hipopotamo-infectada-con-antrax-kenia_7074411_0.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
