@@ -2,42 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-08T23:05:43+00:00",
-  "tema": "El Papa reúne a miles en Roma por la Inmaculada y clama por la paz",
-  "titulo": "El papa León XIV rinde homenaje a la Inmaculada Concepción con miles de fieles",
-  "urls": [
-   "https://www.clarin.com/mundo/festejo-multitudinario-roma-papa-homenajeo-virgen-inmaculada-concepcion-dejo-mensaje-esperanza_0_aCVF7cRrME.html",
-   "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-pide-a-la-inmaculada-concepcion-por-el-mundo-igleisa.html"
-  ],
-  "foto": "https://www.clarin.com/img/2026/12/08/h9toPM839_2000x1500__1.jpg",
-  "huella": "6aca0e0a0e262627",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 6
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-09T00:05:26+00:00",
-  "tema": "Afganistán lanza ataques aéreos contra Pakistán en escalada militar",
-  "titulo": "Ataques aéreos de Afganistán contra Pakistán dejan decenas de bajas tras una escalada fronteriza",
-  "urls": [
-   "https://www.dw.com/es/el-ejército-de-afganistán-lanza-ataques-aéreos-contra-pakistán/a-80174101?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-taliban-bombardean-pakistan-respuesta-ataque-paquistani-contra-provincia-nimroz-20261208222011.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261208222011_1200.jpg",
-  "huella": "1b32333031313333",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
   "ig_img": true,
   "fecha": "2026-12-09T01:31:34+00:00",
   "tema": "Ataque con misiles de rebeldes hutíes impacta el rascacielos Kingdom Centre en Riad",
@@ -1574,6 +1538,24 @@
   "huella": "de1e1e379b1b9755",
   "figuras": [],
   "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-16T00:24:10+00:00",
+  "tema": "Rusia y Ucrania ejecutan masivo canje de más de 3.000 prisioneros de guerra",
+  "titulo": "Rusia y Ucrania inician histórico canje de prisioneros con la entrega de los primeros mil combatientes",
+  "urls": [
+   "https://www.dw.com/es/rusia-y-ucrania-concretan-primera-fase-de-intercambio-de-prisioneros/a-80234527?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/europa/20261215-rusia-y-ucrania-inician-el-mayor-intercambio-de-prisioneros-de-guerra-con-3-404-capturados",
+   "https://www.europapress.es/internacional/noticia-rusia-ucrania-comienzan-gran-canje-prisioneros-entrega-primeros-1000-combatientes-20261215163416.html"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=1516654060329757",
+  "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
  }
