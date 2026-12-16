@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-09T01:31:34+00:00",
-  "tema": "Ataque con misiles de rebeldes hutíes impacta el rascacielos Kingdom Centre en Riad",
-  "titulo": "Arabia Saudita confirmó daños en el rascacielos Kingdom Centre tras un ataque hutí",
-  "urls": [
-   "https://www.dw.com/es/hutíes-de-yemen-amenazan-rascacielos-de-riad-tras-nuevo-ataque-saudita/a-80173624?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.eltiempo.com/mundo/medio-oriente/arabia-saudita-confirmo-danos-en-el-iconico-rascacielos-kingdom-centre-de-riad-tras-ataques-de-los-huties-con-misiles-3607942"
-  ],
-  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/08/6b18a8ccc2a8d.jpeg",
-  "huella": "6c6c4d4d4d4d4dcc",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-09T15:04:29+00:00",
   "tema": "La extrema derecha (AfD) llega al poder regional en Alemania desatando un terremoto político",
   "titulo": "Estados de Alemania proponen prohibir el partido ultraderechista AfD tras su llegada al poder regional",
@@ -1577,5 +1559,26 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T02:51:36+00:00",
+  "tema": "Indulto masivo de presos en Cuba por Navidad",
+  "titulo": "Gobierno de Cuba anuncia el indulto de 709 presos por Navidad tras comunicación con el Vaticano",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
+   "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html",
+   "https://www.abc.es/internacional/cuba-anuncia-indulto-709-presos-motivo-navidad-20261216015940-nt.html",
+   "https://www.20minutos.es/internacional/gobierno-cuba-anuncia-indulto-709-presos-con-motivo-navidad_7074008_0.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/gobierno-de-cuba-anuncio-que-indultara-a-mas-de-700-presos-con-motivo-de-festividades-de-navidad-la-decision-fue-comunicada-al-papa-leon-xiv-3609670"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/84664deb99c47464978c4274aa210ef0/crop/0x130/2856x2034/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17973849371494.jpg",
+  "huella": "e6464782c293284a",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
