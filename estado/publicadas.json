@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-09T18:26:59+00:00",
-  "tema": "El icónico 'vestido de la venganza' de la princesa Diana se vende por millones en subasta",
-  "titulo": "El emblemático vestido de la venganza de la princesa Diana se vende por 5.8 millones de dólares",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/c624l137qypo?at_medium=RSS&at_campaign=rss",
-   "https://es.euronews.com/2026/12/09/el-vestido-de-la-venganza-de-diana-se-vende-por-662-millones-de-euros"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/02/75/24/1200x675_cmsv2_74f55cf9-f122-5b9c-adbd-8e11a60660a4-10027524.jpg",
-  "huella": "361bd99b9b9bdb93",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-09T20:27:35+00:00",
   "tema": "Eisenkot sella pacto y tiene los votos para desalojar a Netanyahu del poder en Israel",
   "titulo": "El Parlamento de Israel votará este jueves la investidura de Gadi Eisenkot para desplazar a Netanyahu",
@@ -1590,6 +1572,24 @@
   ],
   "foto": "https://e01-phantom-elmundo.uecdn.es/dfc55273b3dd8dbad46000ba210c04b4/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17974374630668.jpg",
   "huella": "270bdbb2f2a24f13",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T18:49:21+00:00",
+  "tema": "Tres soldados salvadoreños mueren tras enfrentamiento con pandillas en Haití",
+  "titulo": "Tres militares salvadoreños murieron y otros dos resultaron heridos tras enfrentamiento con pandillas en Haití",
+  "urls": [
+   "https://www.france24.com/es/video/20261216-mueren-tres-soldados-salvadore%C3%B1os-en-un-enfrentamiento-con-pandillas-en-hait%C3%AD",
+   "https://www.infobae.com/el-salvador/2026/12/16/estos-son-los-tres-salvadorenos-fallecidos-en-haiti-tras-enfrentamiento-con-pandilleros/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/V56NBZ2QCFBGLPL646IE4LRZUU.jpg?auth=247233fcc742951ba6b71be53c912721b446a23af536db1fbcd3cc835cf4c5a7&smart=true&width=1200&height=630&quality=85",
+  "huella": "01160454d4d4151a",
   "figuras": [],
   "video": null,
   "carril": "ambos",
