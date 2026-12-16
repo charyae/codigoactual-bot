@@ -3,41 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-09T16:54:05+00:00",
-  "tema": "Zelenski afirma que Trump no quiere la victoria de Ucrania por miedo a Rusia",
-  "titulo": "Zelenski afirma que el gobierno de Donald Trump no quiere una victoria de Ucrania ante Rusia",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-zelenski-afirma-administracion-trump-no-quiere-ucrania-gane-guerra-rusia-20261209101444.html",
-   "https://www.20minutos.es/internacional/zelenski-asegura-que-trump-no-quiere-una-victoria-ucrania-guerra-por-miedo-reaccion-rusia_7071273_0.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261209101444_1200.jpg",
-  "huella": "dfd7d7cfcfc5c1cb",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-09T16:58:34+00:00",
-  "tema": "India despliega elefantes y fuerzas de élite para cazar a un tigre fugado de un zoo",
-  "titulo": "India despliega dos elefantes adiestrados para recapturar a un tigre fugado en el sur",
-  "urls": [
-   "https://elpais.com/internacional/2026-12-09/elefantes-y-fuerzas-de-elite-se-unen-para-dar-captura-a-un-tigre-fugado-de-un-zoo-de-la-india.html",
-   "https://www.infobae.com/america/mundo/2026/12/09/india-recluto-dos-elefantes-para-recapturar-al-tigre-suelto-que-tiene-en-vilo-al-pais-que-plan-traman-con-los-paquidermos/"
-  ],
-  "figuras": [],
-  "video": "https://www.infobae.com/america/mundo/2026/12/09/india-recluto-dos-elefantes-para-recapturar-al-tigre-suelto-que-tiene-en-vilo-al-pais-que-plan-traman-con-los-paquidermos/",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-09T18:26:59+00:00",
   "tema": "El icónico 'vestido de la venganza' de la princesa Diana se vende por millones en subasta",
   "titulo": "El emblemático vestido de la venganza de la princesa Diana se vende por 5.8 millones de dólares",
@@ -1608,5 +1573,26 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T17:40:30+00:00",
+  "tema": "Ataque aéreo de Israel mata a tres cascos azules de la ONU en Siria",
+  "titulo": "Un ataque con artillería de Israel en Siria deja dos cascos azules muertos",
+  "urls": [
+   "https://www.dw.com/es/dos-muertos-en-ataque-por-error-de-israel-contra-puesto-de-la-onu/a-80244539?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-ejercito-israeli-confirma-bombardeo-accidente-instalacion-onu-siria-20261216160326.html",
+   "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html",
+   "https://www.abc.es/internacional/dos-muertos-ataque-error-ejercito-israel-instalaciones-20261216163059-nt.html",
+   "https://www.20minutos.es/internacional/israel-ataca-accidentalmente-una-instalacion-onu-siria-prensa-israeli-apunta-dos-cascos-azules-muertos_7074380_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/dfc55273b3dd8dbad46000ba210c04b4/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17974374630668.jpg",
+  "huella": "270bdbb2f2a24f13",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
