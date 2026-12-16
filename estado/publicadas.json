@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-09T22:19:18+00:00",
-  "tema": "Ataque masivo ucraniano en territorio ruso deja al menos 8 muertos y decenas de heridos",
-  "titulo": "Ataque ucraniano con misiles y drones deja ocho muertos y 78 heridos en el sur de Rusia",
-  "urls": [
-   "https://www.dw.com/es/ocho-muertos-y-78-heridos-en-ataque-masivo-ucraniano-en-rusia/a-80185374?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-autoridades-rusas-denuncian-grave-tragedia-muertos-ataque-ucraniano-rostov-20261209145621.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261209145621_1200.jpg",
-  "huella": "8b1b1b4b4d0d8cae",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-10T00:12:43+00:00",
   "tema": "Trágico temporal mortal en Paraguay declara emergencia",
   "titulo": "Paraguay declara estado de emergencia tras un feroz temporal que dejó al menos 11 muertos",
@@ -1656,5 +1638,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T22:40:21+00:00",
+  "tema": "Corte de financiación a medios públicos en Sajonia-Anhalt por ultraderecha",
+  "titulo": "El Parlamento de Sajonia-Anhalt aprueba rescindir los contratos de la radiotelevisión pública alemana",
+  "urls": [
+   "https://www.dw.com/es/afd-en-sajonia-anhalt-remigración-y-ofensiva-contra-los-medios/a-80245522?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.dw.com/es/ultraderecha-de-sajonia-anhalt-mueve-ficha-contra-la-radiotelevisión/a-80245849?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.abc.es/internacional/ultraderecha-extrema-izquierda-cortan-financiacion-medios-publicos-20261216162043-nt.html"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/16/1521728385-U87243632713YIZ-1200x630@diario_abc.jpg",
+  "huella": "e3d3c0d36362c0c4",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
