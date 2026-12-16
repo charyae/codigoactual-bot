@@ -1580,5 +1580,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T14:58:14+00:00",
+  "tema": "CEO de Nvidia admite relaciones extramaritales cuestionado bajo juramento",
+  "titulo": "CEO de Nvidia admite relaciones con mujeres extranjeras tras ser cuestionado por el Congreso",
+  "urls": [
+   "https://www.dw.com/es/ceo-de-nvidia-admite-más-relaciones-con-mujeres-extranjeras-según-nyt/a-80238250?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.abc.es/internacional/jensen-huang-relaciones-sexuales-mujeres-extranjeras-pese-20261216025809-nt.html"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/16/1521498841-k5pD--1200x630@diario_abc.jpg",
+  "huella": "9b968d4d9f5e4c9c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
