@@ -1573,5 +1573,40 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T16:45:34+00:00",
+  "tema": "Ola de ciberataques paraliza supermercados en Australia y Nueva Zelanda pide almacenar efectivo y comida",
+  "titulo": "Supermercados Woolworths suspenden ventas en línea tras masivo robo de datos en Australia",
+  "urls": [
+   "https://www.clarin.com/mundo/ciberataques-mayor-cadena-supermercados-australia-suspendio-ventas-online-masivo-robo-datos-clientes_0_jg8aktMhlL.html",
+   "https://www.eltiempo.com/mundo/mas-regiones/que-hay-detras-de-la-ola-de-ciberataques-que-golpea-australia-claves-de-los-incidentes-que-elevan-las-alarmas-sobre-la-inteligencia-artificial-3609612"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/16/RxWDI0e86_2000x1500__1.jpg",
+  "huella": "010103318a466d52",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-16T16:53:30+00:00",
+  "tema": "Ola de ciberataques paraliza supermercados en Australia y Nueva Zelanda pide almacenar efectivo y comida",
+  "titulo": "Una ola de ciberataques en Australia compromete los datos de millones de personas en servicios esenciales",
+  "urls": [
+   "https://www.clarin.com/mundo/ciberataques-mayor-cadena-supermercados-australia-suspendio-ventas-online-masivo-robo-datos-clientes_0_jg8aktMhlL.html",
+   "https://www.eltiempo.com/mundo/mas-regiones/que-hay-detras-de-la-ola-de-ciberataques-que-golpea-australia-claves-de-los-incidentes-que-elevan-las-alarmas-sobre-la-inteligencia-artificial-3609612"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
