@@ -1558,5 +1558,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T01:22:52+00:00",
+  "tema": "Denuncias de presos muertos y enterrados en fosas comunes en cárceles de El Salvador",
+  "titulo": "Denuncian que reclusos muertos en cárceles de El Salvador fueron enterrados en fosas comunes",
+  "urls": [
+   "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261215-presos-en-c%C3%A1rceles-de-bukele-terminaron-en-fosas-comunes-revela-afp",
+   "https://www.clarin.com/mundo/fosas-comunes-signos-violencia-muertos-carceles-nayib-bukele-salvador_0_W74srwvAnA.html"
+  ],
+  "foto": "https://www.clarin.com/img/2023/03/05/FK5DhNYjS_2000x1500__1.jpg",
+  "huella": "4bcc8bc9c8484048",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
