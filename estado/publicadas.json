@@ -3,36 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-09T20:27:35+00:00",
-  "tema": "Eisenkot sella pacto y tiene los votos para desalojar a Netanyahu del poder en Israel",
-  "titulo": "El Parlamento de Israel votará este jueves la investidura de Gadi Eisenkot para desplazar a Netanyahu",
-  "urls": [
-   "https://www.dw.com/es/parlamento-de-israel-votará-el-jueves-sobre-el-gobierno-de-eisenkot/a-80183277?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/video/20261209-eisenkot-firma-coalici%C3%B3n-con-un-partido-ultraortodoxo-se-acerca-a-destronar-este-jueves-a-netanyahu",
-   "https://www.france24.com/es/medio-oriente/20261209-eisenkot-suma-el-apoyo-de-un-partido-ultraortodoxo-y-allana-el-camino-para-desplazar-a-netanyahu-del-gobierno-israel%C3%AD",
-   "https://www.rfi.fr/es/programas/enfoque-internacional/20261209-eisenkot",
-   "https://www.rfi.fr/es/oriente-medio/20261209-el-parlamento-israel%C3%AD-vota-el-jueves-sobre-la-investidura-de-un-gobierno-de-eisenkot",
-   "https://es.euronews.com/2026/12/09/partido-ultraortodoxo-israeli-respalda-eisenkot-otorgando-votos-clave-nuevo-gobierno",
-   "https://www.europapress.es/internacional/noticia-eisenkot-llega-acuerdo-partido-ultraortodoxo-cuenta-mayoria-desalojar-netanyahu-20261209142511.html",
-   "https://www.europapress.es/internacional/noticia-netanyahu-avisa-no-retrocedera-gobierno-terroristas-medio-nuevas-protestas-knesset-20261209194644.html",
-   "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
-   "https://www.elmundo.es/internacional/2026/12/09/6b195152e9cf4a21368b45aa.html",
-   "https://www.abc.es/internacional/eisenkot-cierra-pacto-partido-ultraortodoxo-gobernar-israel-20261209141753-nt.html",
-   "https://www.20minutos.es/internacional/eisenkot-cierra-un-pacto-con-los-ultraortodoxos-para-desbancar-netanyahu-israel-votacion-este-jueves_7071211_0.html",
-   "https://www.clarin.com/mundo/eisenkot-cierra-acuerdo-ultraortodoxos-refuerza-candidatura-primer-ministro-israel-jueves-somete-voto-parlamento_0_TXMxnPBVpd.html",
-   "https://www.eltiempo.com/mundo/medio-oriente/lider-de-la-oposicion-israeli-gadi-eisenkot-firma-acuerdo-con-partidos-ultraortodoxos-y-se-encamina-a-formar-un-gobierno-sin-netanyahu-3608023"
-  ],
-  "foto": "https://s.rfi.fr/media/display/b6d5df24-ecdf-11f1-9fd6-2196f73d5710/w:1024/p:16x9/2026-11-30T134631Z-292020638-RC2CYOABG57M-RTRMADP-3-ISRAEL-POLITICS.jpg",
-  "huella": "0d2da92d6decec8c",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-09T22:19:18+00:00",
   "tema": "Ataque masivo ucraniano en territorio ruso deja al menos 8 muertos y decenas de heridos",
   "titulo": "Ataque ucraniano con misiles y drones deja ocho muertos y 78 heridos en el sur de Rusia",
@@ -1629,5 +1599,44 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-16T20:46:52+00:00",
+  "tema": "Trump presiona a Zelenski para negociar la paz y convocar elecciones en Ucrania",
+  "titulo": "Donald Trump afirma que Zelenski no quiere la paz y le exige convocar elecciones en Ucrania",
+  "urls": [
+   "https://es.euronews.com/2026/12/16/euronews-hoy-las-noticias-del-miercoles-16-de-diciembre-de-2026-trump-aumenta-la-presion-s",
+   "https://www.abc.es/internacional/trump-g20-grandes-logros-culpando-zelenski-guerra-20261216023016-nt.html",
+   "https://www.20minutos.es/internacional/trump-exige-zelenski-convocar-elecciones-ucrania-defiende-su-relacion-con-putin-hacen-falta-dos-para-bailar-un-tango_7074333_0.html",
+   "https://www.20minutos.es/internacional/macron-arropa-zelenski-frente-trump-con-nuevas-ayudas-militares-un-escudo-antimisiles-para-ucrania_7074316_0.html"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/16/1521705060-klCD--1200x630@diario_abc.jpg",
+  "huella": "2d66535159591111",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-16T20:50:53+00:00",
+  "tema": "Trump presiona a Zelenski para negociar la paz y convocar elecciones en Ucrania",
+  "titulo": "Donald Trump exige elecciones a Zelenski y cuestiona su postura de paz tras el G20",
+  "urls": [
+   "https://es.euronews.com/2026/12/16/euronews-hoy-las-noticias-del-miercoles-16-de-diciembre-de-2026-trump-aumenta-la-presion-s",
+   "https://www.abc.es/internacional/trump-g20-grandes-logros-culpando-zelenski-guerra-20261216023016-nt.html",
+   "https://www.20minutos.es/internacional/trump-exige-zelenski-convocar-elecciones-ucrania-defiende-su-relacion-con-putin-hacen-falta-dos-para-bailar-un-tango_7074333_0.html",
+   "https://www.20minutos.es/internacional/macron-arropa-zelenski-frente-trump-con-nuevas-ayudas-militares-un-escudo-antimisiles-para-ucrania_7074316_0.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
