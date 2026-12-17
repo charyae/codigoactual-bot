@@ -1,27 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-10T20:36:23+00:00",
-  "tema": "Putin desafía a la OTAN y alardea de un arsenal nuclear superior sin fin a la guerra",
-  "titulo": "Vladimir Putin asegura que el arsenal nuclear de Rusia supera al de todos los países de la OTAN",
-  "urls": [
-   "https://www.dw.com/es/putin-se-jacta-del-arsenal-nuclear-ruso-superior-al-de-la-otan/a-80188833?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/europa/20261210-guerra-sin-fecha-de-cierre-y-desaf%C3%ADo-a-la-otan-claves-de-la-rueda-de-prensa-anual-de-putin-en-rusia",
-   "https://www.rfi.fr/es/europa/20261210-putin-asegura-que-rusia-cuenta-con-un-arsenal-nuclear-superior-al-de-la-otan",
-   "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html",
-   "https://www.abc.es/internacional/putin-fechas-sobre-posible-fin-guerra-ucrania-20261210114649-nt.html",
-   "https://www.clarin.com/mundo/vladimir-putin-jacta-arsenal-nuclear-promete-seguir-guerra-ucrania-habla-tradicional-conferencia-fin-ano_0_BIdVUVbCnh.html"
-  ],
-  "foto": "https://s.france24.com/media/display/57ea7822-f4c7-11f1-a11b-f11af202405b/w:1024/p:16x9/FOTO-PORTADA-RUSIA-PUTIN-CONFERENCIA.jpg",
-  "huella": "0d4d4d494d4dd959",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -1731,5 +1709,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T20:45:08+00:00",
+  "tema": "El Senado de Filipinas destituye e inhabilita a la vicepresidenta Sara Duterte",
+  "titulo": "Senado de Filipinas destituye e inhabilita a la vicepresidenta Sara Duterte por enriquecimiento ilícito",
+  "urls": [
+   "https://www.dw.com/es/filipinas-senado-destituye-e-inhabilita-a-vicepresidenta-sara-duterte/a-80248008?maca=spa-rss-sp-all-1122-rdf",
+   "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html",
+   "https://www.elmundo.es/internacional/2026/12/17/6b23d40ffc6c83792c8b45dc.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/1d536eb6b5023694f76635fbb5aeb31f/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975100038856.jpg",
+  "huella": "245853535434b3d1",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
