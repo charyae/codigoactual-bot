@@ -1640,5 +1640,42 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T02:54:45+00:00",
+  "tema": "Cuba se prepara ante una posible intervención militar de EE. UU. mientras Brasil ofrece mediación",
+  "titulo": "Gobierno de Cuba se prepara ante una posible acción militar de Estados Unidos",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/17/6b22df6521efa02c298b4572.html",
+   "https://www.abc.es/internacional/brasil-ofrece-eeuu-acoger-jerarcas-regimen-cubano-20261216174626-nt.html",
+   "https://www.infobae.com/cuba/2026/12/17/vicecanciller-cubano-afirma-que-la-habana-se-prepara-ante-una-posible-accion-militar-estadounidense/",
+   "https://www.clarin.com/mundo/afirman-estados-unidos-comenzado-tomar-control-partes-vitales-economia-cuba_0_xmfoV4Psam.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/ff71d9b0cbe9fef2593a0803a394c487/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17974480647823.jpg",
+  "huella": "415634d4d2c3636b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-17T02:56:57+00:00",
+  "tema": "Trump y Xi Jinping acuerdan inesperada cooperación en semiconductores tras cumbre en Miami",
+  "titulo": "Donald Trump y Xi Jinping acuerdan cooperar en comercio de semiconductores tras reunión",
+  "urls": [
+   "https://www.abc.es/internacional/cortejo-trump-miami-cierra-ofrecimiento-enviar-chips-20261216173839-nt.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-xi-jinping-muestran-su-sintonia-y-acuerdan-cooperar-en-los-semiconductores-durante-encuentro-en-miami-3609886"
+  ],
+  "figuras": [],
+  "video": "https://x.com/porquetendencia/status/2133184597588615566",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
