@@ -1,26 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-10T20:49:11+00:00",
-  "tema": "Putin desafía a la OTAN y alardea de un arsenal nuclear superior sin fin a la guerra",
-  "titulo": "Vladimir Putin afirmó que el arsenal nuclear de Rusia supera al de toda la OTAN",
-  "urls": [
-   "https://www.dw.com/es/putin-se-jacta-del-arsenal-nuclear-ruso-superior-al-de-la-otan/a-80188833?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/europa/20261210-guerra-sin-fecha-de-cierre-y-desaf%C3%ADo-a-la-otan-claves-de-la-rueda-de-prensa-anual-de-putin-en-rusia",
-   "https://www.rfi.fr/es/europa/20261210-putin-asegura-que-rusia-cuenta-con-un-arsenal-nuclear-superior-al-de-la-otan",
-   "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html",
-   "https://www.abc.es/internacional/putin-fechas-sobre-posible-fin-guerra-ucrania-20261210114649-nt.html",
-   "https://www.clarin.com/mundo/vladimir-putin-jacta-arsenal-nuclear-promete-seguir-guerra-ucrania-habla-tradicional-conferencia-fin-ano_0_BIdVUVbCnh.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -1728,5 +1707,30 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-17T21:49:20+00:00",
+  "tema": "CPI ordena arresto de altos mandos militares venezolanos por crímenes de lesa humanidad",
+  "titulo": "La Corte Penal Internacional ordena el arresto de dos altos mandos militares de Venezuela",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-cpi-publica-sus-primeras-%C3%B3rdenes-de-arresto-contra-militares-venezolanos-por-cr%C3%ADmenes-de-lesa-humanidad",
+   "https://www.europapress.es/internacional/noticia-tpi-ordena-arresto-dos-altos-mandos-militares-venezuela-crimenes-lesa-humanidad-20261217131440.html",
+   "https://www.elmundo.es/internacional/2026/12/17/6b23c0f621efa02c298b4589.html",
+   "https://www.elmundo.es/internacional/2026/12/17/6b242fc0e9cf4a630d8b459b.html",
+   "https://www.abc.es/internacional/cpi-emite-orden-detencion-mayor-torturador-chavismo-20261217194734-nt.html",
+   "https://www.abc.es/internacional/corte-penal-internacional-publicas-ordenes-arresto-dos-20261217124159-nt.html",
+   "https://www.clarin.com/mundo/corte-penal-internacional-ordeno-detencion-altos-mandos-venezuela-crimenes-lesa-humanidad_0_9MIEJI2Kkv.html",
+   "https://www.eltiempo.com/mundo/venezuela/opositores-y-partidos-politicos-de-venezuela-califican-como-un-avance-hacia-la-transicion-la-orden-de-arresto-de-la-cpi-contra-dos-mandos-militares-3610136",
+   "https://www.eltiempo.com/mundo/venezuela/quienes-son-granko-arteaga-y-hernandez-dala-los-dos-hombres-del-aparato-de-inteligencia-de-maduro-que-ahora-busca-la-corte-penal-internacional-3610043"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 10
  }
 ]
