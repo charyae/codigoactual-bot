@@ -3,44 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-10T00:12:43+00:00",
-  "tema": "Trágico temporal mortal en Paraguay declara emergencia",
-  "titulo": "Paraguay declara estado de emergencia tras un feroz temporal que dejó al menos 11 muertos",
-  "urls": [
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261209-paraguay-declara-un-mes-de-emergencia-nacional-por-temporal-que-deja-al-menos-11-muertos",
-   "https://www.france24.com/es/video/20261209-informe-desde-asunci%C3%B3n-temporal-en-paraguay-deja-al-menos-11-muertos-y-cortes-de-servicios-b%C3%A1sicos",
-   "https://www.elmundo.es/internacional/2026/12/10/6b19e3c9e85ece84608b45b1.html",
-   "https://www.20minutos.es/internacional/menos-once-muertos-por-un-temporal-paraguay-gobierno-declara-estado-emergencia-cinco-regiones_7071453_0.html",
-   "https://www.clarin.com/mundo/tragico-temporal-paraguay-11-muertos-argentino-calle-laberinto-salida_0_swHZJxXzqJ.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/87bc90f75fff8a90b54849ccd50f285e/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/10/17968587492312.jpg",
-  "huella": "78d7e6c86a765260",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-10T00:15:02+00:00",
-  "tema": "Atentado fallido contra Abelardo de la Espriella en Colombia",
-  "titulo": "Ataque con dron presuntamente dirigido al presidente de Colombia deja una mujer muerta",
-  "urls": [
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261209-el-presidente-de-colombia-afirma-que-%C3%A9l-era-el-blanco-del-ataque-que-dej%C3%B3-una-mujer-muerta-en-el-sur-del-pa%C3%ADs",
-   "https://www.20minutos.es/internacional/abelardo-espriella-denuncia-un-atentado-terrorista-su-contra-una-mujer-ha-sido-asesinada-otra-persona-esta-critica_7071461_0.html"
-  ],
-  "figuras": [],
-  "video": "https://www.20minutos.es/internacional/abelardo-espriella-denuncia-un-atentado-terrorista-su-contra-una-mujer-ha-sido-asesinada-otra-persona-esta-critica_7071461_0.html",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-10T01:51:29+00:00",
   "tema": "Marco Rubio advierte a María Corina Machado sobre la revisión de contratos petroleros en Venezuela",
   "titulo": "Marco Rubio advierte que en Venezuela sería sumamente destructivo",
@@ -1681,5 +1643,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 6
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T01:06:30+00:00",
+  "tema": "Revelan que El Salvador admitió ante EE. UU. haber encarcelado a decenas de miles de personas sin pruebas",
+  "titulo": "Un cable diplomático revela que El Salvador admitió detenciones sin pruebas en su plan antipandillas",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/17/6b22c71ee4d4d8af348b457f.html",
+   "https://www.clarin.com/mundo/guerra-antipandillas-revelan-salvador-admitio-eeuu-encarcelo-decenas-miles-personas-pruebas_0_nXE7LYocp7.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/fbf024d646280b99b46507eb6a8ed7ce/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17974463221402.jpg",
+  "huella": "94c7164a494782d2",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
