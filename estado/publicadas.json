@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-10T16:45:45+00:00",
-  "tema": "Jensen Huang acepta salario simbólico de un dólar en Nvidia",
-  "titulo": "Jensen Huang percibirá un dólar anual y perderá millones en acciones tras regresar a Nvidia",
-  "urls": [
-   "https://www.dw.com/es/jensen-huang-ganará-1-usd-al-año-en-su-regreso-como-jefe-de-nvidia/a-80194031?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261210-nvidia-jensen-huang-acepta-salario-de-un-d%C3%B3lar-y-renuncia-a-millones-en-acciones",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/nvidia-redujo-a-un-dolar-el-salario-anual-de-jensen-huang-hasta-enero-de-2028-el-ejecutivo-perdio-acciones-valoradas-en-189-millones-de-dolares-3608337"
-  ],
-  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/02/6b10208e7966e.r_d.595-325-10000.jpeg",
-  "huella": "4666b2dacaeb49cc",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-10T18:36:28+00:00",
   "tema": "Tensa votación en el Parlamento israelí para destituir a Netanyahu y nombrar a Eisenkot",
   "titulo": "El Parlamento israelí vota la confianza al nuevo Gobierno liderado por Gadi Eisenkot",
@@ -1686,5 +1667,26 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T16:51:21+00:00",
+  "tema": "EE. UU. anuncia la imputación de la amante del CEO de Nvidia acusada de espionaje",
+  "titulo": "EE. UU. imputará muy pronto a la presunta espía china vinculada al desvío de chips de Nvidia",
+  "urls": [
+   "https://elpais.com/us/2026-12-17/el-secretario-de-comercio-de-estados-unidos-anuncia-que-alice-huang-la-amante-del-jefe-de-nvidia-sera-imputada-muy-pronto.html",
+   "https://www.abc.es/internacional/secretario-comercio-eeuu-afirma-alice-huang-imputada-20261217155454-nt.html",
+   "https://www.infobae.com/america/mundo/2026/12/17/el-secretario-de-comercio-de-eeuu-confirmo-ante-el-senado-que-chips-de-nvidia-llegaron-a-china-el-contrabando-existe/",
+   "https://www.clarin.com/mundo/alice-huang-amante-ceo-nvidia-supuesta-espia-acusada-pronto-secretario-comercio-eeuu_0_NAvdYcfzVg.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/secretario-de-comercio-de-estados-unidos-asegura-que-pronto-imputaran-a-alice-huang-supuesta-espia-vinculada-a-jensen-huang-ceo-de-nvidia-esto-dijo-3610055"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/PO7L2JLPCVLOJCCB22NREF5GFU.jpg?auth=bd22ddca1f79d6b5c13e9684e6c8514f208dcbb2602e5dcd6926756116205d11&width=1200",
+  "huella": "0212928d4a84c55a",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
