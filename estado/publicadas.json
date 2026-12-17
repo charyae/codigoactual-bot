@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-10T22:24:51+00:00",
-  "tema": "Nestlé sufre grave ciberataque con robo de datos y rescate de 80 millones de dólares",
-  "titulo": "La multinacional Nestlé confirma un ciberataque con robo de datos de empleados y clientes",
-  "urls": [
-   "https://www.20minutos.es/internacional/nestle-denuncia-un-ciberataque-con-robo-datos-empleados-consumidores_7071967_0.html",
-   "https://www.clarin.com/mundo/nestle-admitio-sufrido-ciberataque-aseguran-hackers-pedian-us-80-millones-criptomonedas_0_sac4k8XGKf.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/07/27/li_nestle-sede.jpeg",
-  "huella": "18705412883331a5",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-11T00:16:06+00:00",
   "tema": "Sismo de magnitud 4,3 sacude Caracas y alarma a los ciudadanos con evacuaciones",
   "titulo": "Un temblor de magnitud 4,3 sacude Caracas y genera evacuaciones preventivas en varios edificios",
@@ -1732,5 +1714,42 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T22:39:58+00:00",
+  "tema": "Al menos 13 muertos y varios desaparecidos por un fuerte deslizamiento de tierra y alud en Perú",
+  "titulo": "Al menos 13 muertos deja un deslizamiento de tierra en el sur de Perú",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261217-al-menos-13-muertos-y-cuatro-desaparecidos-por-un-deslizamiento-de-tierra-en-per%C3%BA",
+   "https://es.euronews.com/2026/12/17/alud-sur-peru-deja-menos-13-muertos-4-desaparecidos-plena-emergencia-el-nino"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/03/98/65/1200x675_cmsv2_7f5ea988-c28a-551a-97d9-59335305fe21-10039865.jpg",
+  "huella": "20c8980ecbcb9a19",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-17T22:43:43+00:00",
+  "tema": "Multa récord de casi 2.000 millones de euros a TikTok en Europa por diseño adictivo tipo tragamonedas",
+  "titulo": "La Unión Europea sanciona a TikTok con una multa récord por diseño adictivo",
+  "urls": [
+   "https://www.dw.com/es/multa-multimillonaria-la-ue-castiga-a-tiktok-por-su-diseño-adictivo/a-80251435?maca=spa-rss-sp-all-1122-rdf",
+   "https://es.euronews.com/2026/12/17/europa-tonight-ucrania-avanza-hacia-la-ue-y-bruselas-multa-a-tiktok-con-1910-millones-de-e",
+   "https://www.clarin.com/mundo/maquina-tragamonedas-europa-impone-multa-us-2000-millones-tiktok-fomentar-adiccion_0_veTXC7Aoa7.html",
+   "https://www.eltiempo.com/mundo/europa/union-europea-impone-millonaria-multa-a-tiktok-por-perjudicar-el-bienestar-de-usuarios-con-funciones-adictivas-y-ordena-eliminarlas-3610142"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
