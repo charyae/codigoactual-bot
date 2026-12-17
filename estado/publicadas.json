@@ -1,28 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-10T18:36:28+00:00",
-  "tema": "Tensa votación en el Parlamento israelí para destituir a Netanyahu y nombrar a Eisenkot",
-  "titulo": "El Parlamento israelí vota la confianza al nuevo Gobierno liderado por Gadi Eisenkot",
-  "urls": [
-   "https://www.france24.com/es/medio-oriente/20261210-en-directo-el-parlamento-israel%C3%AD-decide-si-eisenkot-sustituye-a-netanyahu-como-primer-ministro",
-   "https://es.euronews.com/2026/12/10/eisenkot-presenta-nuevo-gobierno-tensa-sesion-kneset-marcada-ataques-netanyahu",
-   "https://elpais.com/internacional/2026-12-10/eisenkot-afronta-en-el-parlamento-de-israel-la-votacion-de-investidura-para-desbancar-a-netanyahu.html",
-   "https://www.abc.es/internacional/comienza-bronca-sesion-investidura-eisenkot-verguenza-20261210170329-nt.html",
-   "https://www.20minutos.es/internacional/investidura-israel-directo-eisenkot-llega-toma-posesion-con-posibles-deserciones-apoyo-los-arabes_7071836_6.html",
-   "https://www.20minutos.es/internacional/trump-da-por-amortizado-netanyahu-dice-que-eisenkot-hara-un-buen-trabajo-si-es-investido-primer-ministro-israel_7071883_0.html",
-   "https://www.infobae.com/america/mundo/2026/12/10/eisenkot-presento-su-gobierno-en-el-parlamento-israeli-abrimos-un-nuevo-capitulo/"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/02/92/97/1200x675_cmsv2_c3ee2af1-2380-57ae-8e5e-4a4ba8221533-10029297.jpg",
-  "huella": "ccccccfcacaca4c4",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -1712,5 +1689,28 @@
   "video": null,
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T18:48:38+00:00",
+  "tema": "El primer ministro británico propone abolir y reemplazar la Cámara de los Lores por un Senado electo",
+  "titulo": "Reino Unido anuncia plan para eliminar la histórica Cámara de los Lores y crear un Senado electo",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-burnham-plantea-sustitucion-camara-lores-senado-votado-ciudadania-20261217141611.html",
+   "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
+   "https://www.elmundo.es/internacional/2026/12/17/6b23d85ae9cf4a0f738b4593.html",
+   "https://www.abc.es/internacional/burnham-plan-diez-anos-20261217130947-nt.html",
+   "https://www.20minutos.es/internacional/burnham-propone-que-camara-los-lores-sea-sustituida-por-un-senado-regional-asi-es-su-plan-para-transformar-reino-unido_7074863_0.html",
+   "https://www.clarin.com/mundo/primer-ministro-britanico-propone-eliminar-camara-lores-implicaria_0_ed2eFvUHsl.html",
+   "https://www.eltiempo.com/mundo/europa/reino-unido-busca-transformar-su-parlamento-el-gobierno-laborista-propone-sustituir-la-camara-de-los-lores-por-un-senado-electo-3610114"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261217141611_1200.jpg",
+  "huella": "69e9e989a9291959",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
