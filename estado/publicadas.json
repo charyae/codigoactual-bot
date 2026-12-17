@@ -1751,5 +1751,25 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T23:38:02+00:00",
+  "tema": "Audiencia en NY: Jueza evalúa inmunidad de Nicolás Maduro tras su detención",
+  "titulo": "La jueza Analisa Torres evaluará la inmunidad soberana de Nicolás Maduro y Cilia Flores en Nueva York",
+  "urls": [
+   "https://www.france24.com/es/video/20261217-informe-desde-nueva-york-termina-quinta-audiencia-de-maduro-y-flores-primera-con-jueza-torres",
+   "https://www.abc.es/internacional/maduro-comparece-ante-nueva-jueza-nueva-york-20261217214249-nt.html",
+   "https://www.20minutos.es/internacional/jueza-caso-nicolas-maduro-se-muestra-esceptica-sobre-su-inmunidad-eeuu-no-reconocerle-como-presidente_7074977_0.html",
+   "https://www.eltiempo.com/mundo/venezuela/audiencia-de-nicolas-maduro-y-cilia-flores-en-nueva-york-nueva-jueza-concluye-la-sesion-sin-pronunciarse-sobre-la-solicitud-de-inmunidad-3610058"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b2420ed6b5073-36098164.jpeg",
+  "huella": "a7e7154d8fd733e1",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
