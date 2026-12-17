@@ -1667,5 +1667,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-17T14:58:59+00:00",
+  "tema": "Europa impone una multa récord de 2.000 millones a TikTok por diseño adictivo tipo tragamonedas",
+  "titulo": "La Unión Europea aplica una multa récord a TikTok por el impacto de su diseño adictivo",
+  "urls": [
+   "https://www.dw.com/es/multa-multimillonaria-la-ue-castiga-a-tiktok-por-su-diseño-adictivo/a-80251435?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.20minutos.es/internacional/multa-record-bruselas-tiktok-por-su-diseno-adictivo-aplicacion-funciona-como-una-tragaperras_7074588_0.html",
+   "https://www.clarin.com/mundo/maquina-tragamonedas-europa-impone-multa-us-2000-millones-tiktok-fomentar-adiccion_0_veTXC7Aoa7.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/05/07/logo-tiktok.jpeg",
+  "huella": "4275d5d91e061d0d",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
