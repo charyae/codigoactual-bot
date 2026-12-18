@@ -1760,5 +1760,48 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-18T19:47:27+00:00",
+  "tema": "Trágico naufragio de migrantes frente a la isla de Lampedusa",
+  "titulo": "Al menos 15 migrantes mueren tras naufragio de su embarcación frente a la isla de Lampedusa",
+  "urls": [
+   "https://www.dw.com/es/al-menos-15-migrantes-mueren-ahogados-frente-a-isla-de-lampedusa/a-80263132?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/europa/20261218-italia-quince-migrantes-mueren-al-chocar-su-lancha-contra-unas-rocas-frente-a-lampedusa",
+   "https://www.france24.com/es/video/20261218-informe-desde-roma-al-menos-15-migrantes-mueren-en-naufragio-frente-a-lampedusa",
+   "https://www.europapress.es/internacional/noticia-mueren-14-migrantes-ellos-seis-ninos-chocar-barca-hinchable-rocas-cerca-lampedusa-italia-20261218111901.html",
+   "https://elpais.com/internacional/2026-12-18/mas-de-una-decena-de-muertos-seis-de-ellos-menores-en-el-peor-naufragio-de-migrantes-del-ano-en-lampedusa.html",
+   "https://www.elmundo.es/internacional/2026/12/18/6b250a50e4d4d8d93b8b457a.html",
+   "https://www.abc.es/internacional/mueren-ahogados-migrantes-naufragio-frente-isla-italiana-20261218112701-nt.html",
+   "https://www.20minutos.es/internacional/mueren-menos-14-migrantes-entre-ellos-seis-ninos-naufragar-una-embarcacion-cerca-lampedusa_7075330_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261218111901_1200.jpg",
+  "huella": "0f07070d0b0f1707",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-18T19:52:51+00:00",
+  "tema": "Primer ministro israelí Eisenkot advierte despliegue prolongado en Gaza",
+  "titulo": "El primer ministro israelí Gadi Eisenkot advierte que el despliegue militar en Gaza durará mucho tiempo",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261218-eisenkot-ratifica-que-israel-seguir%C3%A1-ocupando-gaza-y-no-descarta-desarmar-a-la-fuerza-a-ham%C3%A1s",
+   "https://www.europapress.es/internacional/noticia-eisenkot-preve-despliegue-mucho-tiempo-gaza-objetivo-desmantelar-hamas-no-logrado-20261218172208.html",
+   "https://www.abc.es/internacional/eisenkot-senala-gaza-mano-dura-despliegue-durara-20261218183933-nt.html",
+   "https://www.eltiempo.com/mundo/medio-oriente/primer-ministro-de-israel-gadi-eisenkot-advierte-que-la-presencia-militar-en-la-franja-de-gaza-durara-mucho-tiempo-debido-a-la-guerra-con-hamas-3610420"
+  ],
+  "figuras": [],
+  "video": "https://x.com/HatsOffff/status/2133939432046596479",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
