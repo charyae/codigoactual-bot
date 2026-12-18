@@ -1,24 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-11T16:38:48+00:00",
-  "tema": "EE. UU. propone exilio en Turquía a la cúpula cubana bajo amenaza de intervención",
-  "titulo": "Estados Unidos plantea a la cúpula de Cuba aceptar el exilio en Turquía o enfrentar acciones militares",
-  "urls": [
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261211-estados-unidos-propuso-a-la-c%C3%BApula-dirigente-cubana-exiliarse-en-turqu%C3%ADa-afirma-el-new-york-times",
-   "https://www.abc.es/internacional/trump-ofrece-exilio-turquia-diazcanel-castro-detendra-20261211170045-nt.html",
-   "https://www.clarin.com/new-york-times-international-weekly/eeuu-intensifica-presion-lideres-cubanos-acepten-exilio-arriesgan-invasion_0_lKnT89Tm3F.html"
-  ],
-  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/10/diaz-canel-cuba-U47818836001lNk-1200x630@diario_abc.jpg",
-  "huella": "c56d64b5dd2e2c34",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 10
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -1789,6 +1770,24 @@
   ],
   "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c2ebda5ebc.r_d.1283-952-0.jpeg",
   "huella": "aeaea8a467190d4e",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-18T16:45:11+00:00",
+  "tema": "Máxima alerta en Francia y 70.000 agentes desplegados ante riesgo de insurrección",
+  "titulo": "Francia desplegará a 70 mil agentes por temor a una insurrección en protestas",
+  "urls": [
+   "https://www.rfi.fr/es/francia/20261218-francia-movilizar%C3%A1-a-70-000-agentes-frente-a-las-protestas-del-s%C3%A1bado-contra-la-carest%C3%ADa",
+   "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/64a0be9a82bb4112cebfacb2e887795a/f/webp/assets/multimedia/imagenes/2026/12/18/17976015025131.jpg",
+  "huella": "31636393f3fbf973",
   "figuras": [],
   "video": null,
   "carril": "ambos",
