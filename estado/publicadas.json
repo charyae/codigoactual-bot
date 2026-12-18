@@ -1786,5 +1786,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-18T21:40:41+00:00",
+  "tema": "Condena a más de 35 años de prisión a Luigi Mangione por el asesinato del CEO de UnitedHealthcare",
+  "titulo": "Luigi Mangione es condenado a 35 años de prisión por el asesinato del directivo Brian Thompson",
+  "urls": [
+   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261218-luigi-mangione-es-condenado-a-m%C3%A1s-de-35-a%C3%B1os-de-prisi%C3%B3n-por-el-asesinato-del-ceo-de-unitedhealthcare",
+   "https://www.france24.com/es/video/20261218-mangione-enfrenta-sentencia-por-el-presunto-asesinato-del-ceo-de-unitedhealthcare-en-ee-uu",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/atencion-luigi-mangione-el-joven-de-28-anos-que-asesino-al-ceo-de-unitedhealthcare-fue-condenado-a-35-anos-de-carcel-3610393"
+  ],
+  "foto": "https://s.france24.com/media/display/7c01e76c-fafe-11f1-83a6-216aed18483f/w:1024/p:16x9/ES-20261218-084046-084244-CS.jpg",
+  "huella": "4baca5c58dadacb3",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
