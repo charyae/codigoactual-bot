@@ -1,23 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-11T16:47:39+00:00",
-  "tema": "EE. UU. propone exilio en Turquía a la cúpula cubana bajo amenaza de intervención",
-  "titulo": "Estados Unidos ofrece exilio en Turquía a líderes de Cuba bajo amenaza militar",
-  "urls": [
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261211-estados-unidos-propuso-a-la-c%C3%BApula-dirigente-cubana-exiliarse-en-turqu%C3%ADa-afirma-el-new-york-times",
-   "https://www.abc.es/internacional/trump-ofrece-exilio-turquia-diazcanel-castro-detendra-20261211170045-nt.html",
-   "https://www.clarin.com/new-york-times-international-weekly/eeuu-intensifica-presion-lideres-cubanos-acepten-exilio-arriesgan-invasion_0_lKnT89Tm3F.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 10
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -1792,5 +1774,27 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-18T17:45:49+00:00",
+  "tema": "Alemania avanza en la propuesta para estudiar la ilegalización del partido opositor AfD",
+  "titulo": "Alemania aprueba crear grupo de trabajo para estudiar la posible ilegalización de AfD",
+  "urls": [
+   "https://www.dw.com/es/alemania-bundesrat-aprueba-examinar-una-ilegalización-de-afd/a-80261619?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/europa/20261218-alemania-avanza-una-propuesta-para-estudiar-la-posible-prohibici%C3%B3n-de-afd",
+   "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+   "https://www.elmundo.es/internacional/2026/12/18/6b2524cae9cf4ac5538b4581.html",
+   "https://www.abc.es/internacional/camara-alta-alemania-crea-comision-examinar-ilegalizacion-20261218124948-nt.html",
+   "https://www.20minutos.es/internacional/camara-alta-alemana-abre-puerta-estudiar-ilegalizacion-alternativa-para-alemania_7075320_0.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/PJCAO4WKIRLYTDNIWAOU76SH2E.jpg?auth=b02b328f23a70c94f99219119afd8d18147f3b76b79b3371bc369f70cb094e61&width=1200",
+  "huella": "5b5bba7a5abab4ae",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
