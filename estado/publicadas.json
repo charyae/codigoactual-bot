@@ -1756,5 +1756,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-18T14:53:43+00:00",
+  "tema": "Dos reclusos protagonizan fuga de película en Bélgica serrando barrotes y usando sábanas",
+  "titulo": "Dos reclusos escapan de una prisión en Bélgica tras serrar los barrotes y descender con sábanas",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/18/6b251162fdddffa2508b4589.html",
+   "https://www.20minutos.es/internacional/dos-reclusos-protagonizan-una-fuga-pelicula-belgica-escapan-prision-tras-serrar-los-barrotes-bajar-con-sabanas-atadas_7075277_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/8fb3c0c0cbbe90a9ba6c8ae8b06b9898/crop/0x0/736x491/f/webp/assets/multimedia/imagenes/2026/12/18/17975920474000.jpg",
+  "huella": "e3239ec4626e4a97",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
