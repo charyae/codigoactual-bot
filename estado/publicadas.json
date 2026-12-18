@@ -1,24 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-11T03:50:31+00:00",
-  "tema": "Jensen Huang testifica en el Congreso de EE. UU. por presunto contrabando de chips a China y eslabones de espionaje",
-  "titulo": "Jensen Huang reduce su sueldo a un dólar tras escándalo de chips",
-  "urls": [
-   "https://www.france24.com/es/video/20261210-jensen-huang-reduce-su-salario-a-1-d%C3%B3lar-tras-pol%C3%A9mica-por-presuntos-v%C3%ADnculos-con-esp%C3%ADa-china",
-   "https://www.abc.es/internacional/huang-vuelve-congreso-criticas-democratas-papel-trump-20261211010730-nt.html",
-   "https://www.20minutos.es/internacional/huang-anuncia-nuevos-controles-para-que-los-chips-nvidia-eviten-contrabando-china_7072013_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/jensen-huang-presenta-ante-el-congreso-de-ee-uu-nuevos-controles-de-exportacion-para-impedir-que-los-chips-de-nvidia-lleguen-de-contrabando-a-china-3608474"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 7
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -1732,5 +1713,48 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-18T14:01:17+00:00",
+  "tema": "Ataque ucraniano corta tráfico en puente de Crimea",
+  "titulo": "Rusia reporta nuevo ataque ucraniano contra el estratégico puente de Crimea",
+  "urls": [
+   "https://www.dw.com/es/rusia-reporta-nuevo-ataque-de-ucrania-contra-puente-de-crimea/a-80261094?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/europa/20261218-en-directo-ucrania-ataca-el-puente-de-rusia-hacia-crimea-seg%C3%BAn-un-funcionario-designado-por-mosc%C3%BA",
+   "https://www.europapress.es/internacional/noticia-rusia-denuncia-nuevo-ataque-ucrania-contra-puente-crimea-corta-trafico-infraestructura-20261218085800.html",
+   "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html",
+   "https://www.elmundo.es/internacional/2026/12/18/6b253b3ae9cf4a30158b4596.html",
+   "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
+   "https://www.abc.es/internacional/ucrania-ataca-nuevo-puente-crimea-deja-tres-20261218083259-nt.html",
+   "https://www.20minutos.es/internacional/rusia-denuncia-una-nueva-ofensiva-ucrania-sobre-puente-crimea-enemigo-ha-atacado-nuevo_7075164_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261218085800_1200.jpg",
+  "huella": "174f6c6c6c3c1f4f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-18T14:13:43+00:00",
+  "tema": "Ataque de EE. UU. a lancha en el Caribe deja muertos",
+  "titulo": "Tres muertos deja un nuevo ataque militar de EE. UU. contra una presunta lancha con drogas en el Caribe",
+  "urls": [
+   "https://www.dw.com/es/tres-muertos-en-nuevo-ataque-de-ee-uu-contra-una-lancha-en-el-caribe/a-80260452?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-menos-tres-muertos-nuevo-ataque-eeuu-contra-supuesta-narcolancha-mar-caribe-20261218050633.html",
+   "https://www.20minutos.es/internacional/tres-muertos-un-nuevo-ataque-eeuu-contra-una-narcolancha-caribe_7075080_0.html",
+   "https://www.infobae.com/america/america-latina/2026/12/18/el-comando-sur-de-estados-unidos-ataco-una-lancha-que-transportaba-drogas-en-el-mar-caribe-tres-muertos/"
+  ],
+  "figuras": [],
+  "video": "https://x.com/Southcom/status/2133762146538271220",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
