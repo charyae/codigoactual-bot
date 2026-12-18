@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-11T23:21:18+00:00",
-  "tema": "Super El Niño calificado de 'monstruo' rompe récords climáticos mundiales",
-  "titulo": "Científicos alertan que el actual fenómeno de El Niño es el más intenso registrado en décadas",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cm2klynd5gpdo?at_medium=RSS&at_campaign=rss",
-   "https://www.france24.com/es/video/20261211-polinizaci%C3%B3n-en-riesgo-el-fen%C3%B3meno-de-el-ni%C3%B1o-afecta-de-manera-directa-a-las-abejas",
-   "https://www.infobae.com/america/medio-ambiente/2026/12/11/un-nuevo-pronostico-de-la-noaa-anticipa-como-el-nino-alterara-el-pacifico-y-la-vida-marina/"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/FW2WKBDNMVAR5CFXZUD7LGGGQA.png?auth=f45bee4e74ea03d9f1600df451af249724ac275e7e13c53e69ff3adcaf5216ce&smart=true&width=1200&height=630&quality=85",
-  "huella": "0f0f074bc5a971b5",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-12T01:46:51+00:00",
   "tema": "Tensión diplomática entre España, la UE y Venezuela por el debate de sanciones a Delcy Rodríguez",
   "titulo": "España pide a la Unión Europea aplazar la votación sobre sanciones a Delcy Rodríguez",
@@ -1786,5 +1767,46 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-18T23:33:58+00:00",
+  "tema": "Rumanía confirma el impacto de un dron en un petrolero dentro de sus aguas en el mar Negro",
+  "titulo": "Un dron impacta contra un petrolero en aguas territoriales de Rumania este viernes",
+  "urls": [
+   "https://www.dw.com/es/rumania-confirma-que-dron-impactó-un-petrolero-en-sus-aguas/a-80265123?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.20minutos.es/internacional/rumania-confirma-impacto-un-dron-contra-un-petrolero-sus-aguas-territoriales-mar-negro_7075559_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b258721517c62-91792965.jpeg",
+  "huella": "6365151d8d8c5d5d",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-18T23:36:33+00:00",
+  "tema": "Luigi Mangione es condenado a más de 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
+  "titulo": "Condenan a Luigi Mangione a 35 años de prisión por el asesinato de un directivo médico",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261218-luigi-mangione-es-condenado-a-m%C3%A1s-de-35-a%C3%B1os-de-prisi%C3%B3n-por-el-asesinato-del-ceo-de-unitedhealthcare",
+   "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
+   "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
+   "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
+   "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/luigi-mangione-hablo-antes-de-conocer-su-condena-de-35-anos-de-carcel-por-asesinato-de-ceo-de-unitedhealthcare-idea-de-que-yo-pudiera-ser-un-heroe-3610506",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/sentencia-a-luigi-mangione-el-joven-de-28-anos-que-asesino-al-ceo-de-unitedhealthcare-recibio-una-condena-de-3610393"
+  ],
+  "figuras": [],
+  "video": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
