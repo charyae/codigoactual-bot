@@ -1807,5 +1807,42 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-19T20:41:19+00:00",
+  "tema": "EE.UU. apunta a Rusia por la explosión en una fábrica de municiones en Serbia",
+  "titulo": "Inteligencia rusa estaría detrás de explosión en fábrica de municiones que dejó 14 muertos en Serbia",
+  "urls": [
+   "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+   "https://www.elmundo.es/internacional/2026/12/19/6b26dc6a21efa0e1678b457a.html",
+   "https://www.20minutos.es/internacional/eeuu-concluye-que-inteligencia-rusa-esta-detras-las-explosiones-una-fabrica-militar-serbia_7075754_0.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/KGWZCW5A7ZPVND6SNJLVYOOXCU.jpg?auth=9330eb752302b58210b88d46cde6a5cac87a49c3c30db4275f3f4b6f8b0b8327&width=1200",
+  "huella": "8f535391d6564f1c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-19T20:44:06+00:00",
+  "tema": "EE.UU. apunta a Rusia por la explosión en una fábrica de municiones en Serbia",
+  "titulo": "Inteligencia de Estados Unidos apunta a Rusia por la explosión mortal en una fábrica de Serbia",
+  "urls": [
+   "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+   "https://www.elmundo.es/internacional/2026/12/19/6b26dc6a21efa0e1678b457a.html",
+   "https://www.20minutos.es/internacional/eeuu-concluye-que-inteligencia-rusa-esta-detras-las-explosiones-una-fabrica-militar-serbia_7075754_0.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
