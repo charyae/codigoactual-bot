@@ -2,24 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-12T03:37:31+00:00",
-  "tema": "Carles Puigdemont prepara su regreso a España tras abandonar definitivamente Bélgica",
-  "titulo": "El expresidente catalán Carles Puigdemont regresa a España tras nueve años",
-  "urls": [
-   "https://www.france24.com/es/video/20261212-empiezan-los-preparativos-para-el-regreso-de-puigdemont-a-espa%C3%B1a",
-   "https://www.20minutos.es/internacional/puigdemont-deja-definitivamente-su-casa-waterloo-para-regresar-este-sabado-cataluna_7072503_0.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/11/6b1c4f15c027e5-16179800.r_d.987-183-12425.jpeg",
-  "huella": "2f2f2f27276d2d17",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 6
- },
- {
-  "reel": false,
-  "fb_img": true,
   "ig_img": true,
   "fecha": "2026-12-12T14:32:37+00:00",
   "tema": "El dictador nicaragüense Daniel Ortega es ingresado en estado grave de salud en Managua tras más de un mes de ausencia pública",
@@ -1770,5 +1752,42 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-19T13:46:39+00:00",
+  "tema": "EE. UU. prepara operación militar en Cuba",
+  "titulo": "Altos mandos de Estados Unidos evalúan opciones para una posible operación militar en Cuba",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
+   "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+   "https://www.abc.es/internacional/cuba-proxima-orilla-20261219135612-nt.html",
+   "https://www.20minutos.es/internacional/eeuu-organiza-su-ejercito-para-una-posible-operacion-militar-cuba-segun-cnn_7075604_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/c554769ec6af3ff2872b6d3bb50d0f5a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/19/17976693456802.jpg",
+  "huella": "00004004042560e4",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-19T13:53:43+00:00",
+  "tema": "Inundaciones catastróficas por El Niño en Ecuador",
+  "titulo": "Fuertes inundaciones dejan al menos doce muertos y catorce desaparecidos en la costa de Ecuador",
+  "urls": [
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261219-las-inundaciones-provocadas-por-el-ni%C3%B1o-dejan-11-muertos-y-12-desaparecidos-en-ecuador",
+   "https://www.europapress.es/internacional/noticia-menos-doce-muertos-14-desaparecidos-intensas-lluvias-centro-costa-ecuador-20261219054237.html"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=1916425699702845",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
