@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-12T21:09:40+00:00",
-  "tema": "Desaparecen al menos 46 migrantes en el Mediterráneo al naufragar dos embarcaciones",
-  "titulo": "Buscan a 46 migrantes desaparecidos en el Mediterráneo tras zarpar desde costas de Argelia",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/12/6b1d7e33fc6c83f6238b45a0.html",
-   "https://www.20minutos.es/internacional/menos-46-migrantes-desaparecidos-mediterraneo-bordo-dos-pateras-segun-alarm-phone_7072668_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/83477cb867256ad3ad0fd443227e3330/f/webp/assets/multimedia/imagenes/2026/12/12/17970950127712.jpg",
-  "huella": "0507155fc1e41f96",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-12T22:20:53+00:00",
   "tema": "Rebeldes hutíes atacan con misiles el aeropuerto de Yeda y refinerías en Arabia Saudita",
   "titulo": "Cuatro muertos deja un ataque con drones de rebeldes hutíes en Adén",
@@ -1838,6 +1820,46 @@
    "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
    "https://www.elmundo.es/internacional/2026/12/19/6b26dc6a21efa0e1678b457a.html",
    "https://www.20minutos.es/internacional/eeuu-concluye-que-inteligencia-rusa-esta-detras-las-explosiones-una-fabrica-militar-serbia_7075754_0.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-19T21:35:17+00:00",
+  "tema": "Netanyahu promete protestas para tumbar al gobierno israelí y crece la tensión",
+  "titulo": "Miles de personas protestan en Tel Aviv convocadas por Benjamín Netanyahu contra el Gobierno",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
+   "https://www.abc.es/internacional/israel-cierra-frontera-cisjordania-emprende-operaciones-frustrar-20261219190725-nt.html",
+   "https://www.20minutos.es/internacional/cientos-manifestantes-pro-netanyahu-acorralan-presidente-parlamento-israeli_7075768_0.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/JTIRZYCHZBIZRD5YIE3G3NWJ2I.jpg?auth=19f15dbbbffed649e74d9f858209c4b522e91efc95171fe5fe89f31dfcc80661&width=1200",
+  "huella": "0404941010a00081",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-19T21:38:00+00:00",
+  "tema": "Masivas protestas en Francia con más de 70.000 policías y cientos de detenidos",
+  "titulo": "Las protestas en Francia contra el coste de la vida dejan más de 660 detenidos este sábado",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-mas-70000-personas-manifiestan-toda-francia-jornada-salda-casi-400-detenciones-20261219192154.html",
+   "https://elpais.com/internacional/2026-12-19/manifestaciones-dispersas-y-mas-de-600-detenidos-en-la-jornada-de-insurreccion-en-francia.html",
+   "https://www.abc.es/internacional/350-detenidos-protestas-poco-multitudinarias-francia-20261219203231-nt.html",
+   "https://www.20minutos.es/internacional/personas-manifiestan-toda-francia-jornada-salda-detenciones_7075773_0.html",
+   "https://www.clarin.com/mundo/nuevas-marchas-protesta-francia-enfrentamientos-manifestantes-70000-policias-desplegados-pais_0_sm0zz5wBgT.html",
+   "https://www.eltiempo.com/mundo/europa/protestas-en-francia-despliegan-mas-de-70-000-policias-ante-un-nuevo-llamado-a-manifestaciones-en-vispera-de-navidad-3610622"
   ],
   "figuras": [],
   "video": null,
