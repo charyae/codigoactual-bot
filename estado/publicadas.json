@@ -1765,5 +1765,48 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-19T15:43:38+00:00",
+  "tema": "Despliegue policial masivo en Francia ante protestas navideñas",
+  "titulo": "Francia moviliza a 70.000 policías y blinda sus ciudades ante nueva jornada de protestas",
+  "urls": [
+   "https://www.france24.com/es/video/20261219-francia-se-prepara-para-nuevas-protestas-comercios-cierran-y-despliegan-70-000-polic%C3%ADas",
+   "https://www.rfi.fr/es/francia/20261219-la-polic%C3%ADa-se-moviliza-en-francia-por-las-nuevas-protestas-en-v%C3%ADsperas-de-navidad",
+   "https://www.rfi.fr/es/francia/20261219-el-gobierno-franc%C3%A9s-aprueba-los-presupuestos-de-2027-con-fuerte-ajuste-fiscal",
+   "https://www.elmundo.es/internacional/2026/12/19/6b26859621efa01e6d8b456e.html",
+   "https://www.eltiempo.com/mundo/europa/protestas-en-francia-despliegan-mas-de-70-000-policias-ante-un-nuevo-llamado-a-manifestaciones-en-vispera-de-navidad-3610622"
+  ],
+  "foto": "https://s.france24.com/media/display/91f3d62a-fbb2-11f1-8534-c96e65c7c051/w:1024/p:16x9/ES-20261219-080145-080337-CS.jpg",
+  "huella": "829a9b9b131f9396",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-19T15:54:08+00:00",
+  "tema": "EE.UU. prepara posible operación militar en Cuba",
+  "titulo": "Pentágono evalúa planes para una potencial intervención militar en Cuba",
+  "urls": [
+   "https://www.france24.com/es/video/20261219-cuba-ciudadanos-buscan-alternativas-ante-los-apagones-y-las-restricciones-petroleras-de-ee-uu",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261219-trump-anticipa-que-algo-muy-dram%C3%A1tico-y-positivo-ocurrir%C3%A1-en-cuba",
+   "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
+   "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+   "https://www.abc.es/internacional/cuba-proxima-orilla-20261219135612-nt.html",
+   "https://www.20minutos.es/internacional/trump-vuelve-senalar-gobierno-cubano-apunta-que-algo-sucedera-menos-dos-anos_7075697_0.html",
+   "https://www.20minutos.es/internacional/eeuu-organiza-su-ejercito-para-una-posible-operacion-militar-cuba-segun-cnn_7075604_0.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
