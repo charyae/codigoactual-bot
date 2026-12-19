@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-12T17:19:32+00:00",
-  "tema": "Médicos en Gaza salvan a un bebé tras cesárea de emergencia a su madre fallecida en un ataque",
-  "titulo": "Médicos en Gaza logran salvar a un bebé tras la muerte de sus padres en un ataque",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-mueren-menos-cuatro-palestinos-ataques-israelies-franja-gaza-ellos-mujer-embarazada-20261212120943.html",
-   "https://www.elmundo.es/internacional/2026/12/12/6b1d79ae21efa0c60f8b45a9.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/a2a3fada83bcf2f07887a699f56f873e/f/webp/assets/multimedia/imagenes/2026/12/12/17970937316860.jpg",
-  "huella": "ead64aac0f830707",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-12T19:16:24+00:00",
   "tema": "Naomi Whitehead se convierte en la persona más anciana del mundo tras fallecer Ethel Caterham a los 117 años",
   "titulo": "Falleció a los 117 años Ethel Caterham, la persona más longeva del mundo",
@@ -1805,5 +1787,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-19T17:38:17+00:00",
+  "tema": "Detienen a sospechoso en Berlín que planeaba un atentado en un mercado navideño",
+  "titulo": "Detienen en Alemania a un sospechoso islamista ante el temor de un atentado navideño",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-detenido-alemania-sospechoso-islamista-cuando-pais-conmemora-10-anos-atentando-mercado-berlin-20261219173156.html",
+   "https://www.elmundo.es/internacional/2026/12/19/6b26b5f5fdddff8a788b45bc.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/1fd59a620641834ceaa7a2b9040bdca1/crop/0x0/3059x2039/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/19/17976995869339.jpg",
+  "huella": "9d0d336363e34cdc",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
