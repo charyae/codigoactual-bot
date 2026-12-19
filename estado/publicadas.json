@@ -1805,5 +1805,42 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-19T18:45:30+00:00",
+  "tema": "Juez de EE. UU. reconoce inmunidad a Delcy Rodríguez y desestima demanda por torturas",
+  "titulo": "Tribunal de Estados Unidos desestima demanda contra Delcy Rodríguez tras reconocer su inmunidad soberana",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html",
+   "https://www.20minutos.es/internacional/un-tribunal-eeuu-reconoce-inmunidad-soberana-delcy-rodriguez-desestima-las-demandas-su-contra_7075609_0.html",
+   "https://www.eltiempo.com/mundo/venezuela/nuevo-espaldarazo-de-estados-unidos-a-delcy-rodriguez-washington-reconoce-su-inmunidad-judicial-mientras-permanezca-en-el-cargo-3610644"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/16/6b22832d65f6e0-15593190.r_d.1128-1037-13358.jpeg",
+  "huella": "6f3732323a695372",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-19T18:49:03+00:00",
+  "tema": "Juez de EE. UU. reconoce inmunidad a Delcy Rodríguez y desestima demanda por torturas",
+  "titulo": "Tribunal de reconoce la inmunidad soberana de la presidenta encargada de Venezuela,",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html",
+   "https://www.20minutos.es/internacional/un-tribunal-eeuu-reconoce-inmunidad-soberana-delcy-rodriguez-desestima-las-demandas-su-contra_7075609_0.html",
+   "https://www.eltiempo.com/mundo/venezuela/nuevo-espaldarazo-de-estados-unidos-a-delcy-rodriguez-washington-reconoce-su-inmunidad-judicial-mientras-permanezca-en-el-cargo-3610644"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
