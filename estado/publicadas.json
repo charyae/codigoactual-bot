@@ -3,47 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-12T16:14:42+00:00",
-  "tema": "Ciberataque afecta a la agencia nuclear del Reino Unido",
-  "titulo": "La agencia nuclear del Reino Unido sufre un ciberataque que bloqueó sus sistemas informáticos",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-agencia-nuclear-britanica-sufre-incidente-informatico-20261212160136.html",
-   "https://www.20minutos.es/internacional/agencia-nuclear-britanica-es-victima-un-ciberataque-pero-sin-afectar-su-seguridad_7072641_0.html",
-   "https://www.infobae.com/america/mundo/2026/12/12/alerta-en-reino-unido-la-agencia-nuclear-britanica-sufrio-un-incidente-de-ciberseguridad/"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/10/17/central-nuclear-de-three-mile-island-harrisburg.jpeg",
-  "huella": "24222797f5c0b0bb",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-12T16:27:22+00:00",
-  "tema": "Carles Puigdemont regresa a España tras 9 años de exilio",
-  "titulo": "Carles Puigdemont regresa a España tras nueve años de exilio y pide reactivar la independencia catalana",
-  "urls": [
-   "https://www.dw.com/es/regresa-a-españa-el-líder-independentista-catalán-carles-puigdemont/a-80207561?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/europa/20261212-carles-puigdemont-regresa-a-catalu%C3%B1a-tras-nueve-a%C3%B1os-de-exilio-y-pide-relanzar-el-independentismo",
-   "https://www.rfi.fr/es/europa/20261212-espa%C3%B1a-el-independentista-carles-puigdemont-vuelve-tras-nueve-a%C3%B1os-en-el-exilio",
-   "https://es.euronews.com/video/2026/12/12/puigdemont-recibe-ovacion-en-el-parlamento-catalan-tras-volver-a-barcelona",
-   "https://es.euronews.com/2026/12/12/puigdemont-vuelve-a-cataluna-tras-9-anos-en-belgica-tras-recibir-la-amnistia-en-espana",
-   "https://www.clarin.com/mundo/puigdemont-volvio-espana-anos-auxilio-llamo-reactivar-independencia-cataluna_0_wn0Yol3aqb.html",
-   "https://www.eltiempo.com/mundo/europa/en-su-primer-discurso-al-regresar-a-cataluna-carles-puigdemont-reitera-legalidad-de-referendo-y-declaracion-separatista-de-2017-y-llama-a-reactivarlo-3608877"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-12T17:19:32+00:00",
   "tema": "Médicos en Gaza salvan a un bebé tras cesárea de emergencia a su madre fallecida en un ataque",
   "titulo": "Médicos en Gaza logran salvar a un bebé tras la muerte de sus padres en un ataque",
@@ -1802,6 +1761,44 @@
    "https://www.abc.es/internacional/cuba-proxima-orilla-20261219135612-nt.html",
    "https://www.20minutos.es/internacional/trump-vuelve-senalar-gobierno-cubano-apunta-que-algo-sucedera-menos-dos-anos_7075697_0.html",
    "https://www.20minutos.es/internacional/eeuu-organiza-su-ejercito-para-una-posible-operacion-militar-cuba-segun-cnn_7075604_0.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-19T16:45:37+00:00",
+  "tema": "Papa León XIV recibe al rey emérito Juan Carlos I en el Vaticano",
+  "titulo": "El papa León XIV sostuvo un encuentro privado en el Vaticano con el rey emérito Juan Carlos I",
+  "urls": [
+   "https://es.euronews.com/2026/12/19/leon-xiv-recibe-a-juan-carlos-i-en-el-vaticano-su-primer-encuentro-con-un-papa-desde-2014",
+   "https://www.20minutos.es/internacional/papa-leon-xiv-recibe-audiencia-privada-vaticano-juan-carlos-i_7075708_0.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/04/19/07/1200x675_cmsv2_4f83a544-4f1f-50a0-93b5-fe19e94d1996-10041907.jpg",
+  "huella": "9a92da7ef2f2d3a6",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-19T16:53:53+00:00",
+  "tema": "Rumania acusa a Rusia de ataques a buques mercantes en el mar Negro y derriba dron",
+  "titulo": "Rumania acusa a Rusia tras el ataque con drones a tres buques en el mar Negro",
+  "urls": [
+   "https://www.rfi.fr/es/europa/20261219-rumania-acusa-a-rusia-de-ataques-a-tres-buques-mercantes-en-el-mar-negro",
+   "https://es.euronews.com/2026/12/19/desaparece-un-capitan-tras-ataque-de-drones-a-3-buques-en-el-mar-negro-frente-a-rumania",
+   "https://www.europapress.es/internacional/noticia-ue-denuncia-ataques-contra-buques-mar-negro-rusia-no-piensa-parar-guerra-20261219165643.html",
+   "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html",
+   "https://www.infobae.com/america/mundo/2026/12/19/tras-los-ataques-rusos-contra-barcos-mercantes-rumania-derribo-un-dron-que-violo-su-espacio-aereo-sobre-el-mar-negro/"
   ],
   "figuras": [],
   "video": null,
