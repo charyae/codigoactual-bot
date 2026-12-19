@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-12T22:20:53+00:00",
-  "tema": "Rebeldes hutíes atacan con misiles el aeropuerto de Yeda y refinerías en Arabia Saudita",
-  "titulo": "Cuatro muertos deja un ataque con drones de rebeldes hutíes en Adén",
-  "urls": [
-   "https://www.dw.com/es/autoridades-yemeníes-informan-de-cuatro-muertos-en-ataque-hutí-en-adén/a-80209475?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/medio-oriente/20261212-en-directo-hut%C3%ADes-elevan-a-57-los-muertos-por-ataque-atribuido-a-arabia-saudita-en-una-prisi%C3%B3n-en-yemen",
-   "https://www.france24.com/es/video/20261212-yemen-ataques-a%C3%A9reos-dejan-decenas-de-muertos-y-los-hut%C3%ADes-amenazan-a-arabia-saudita"
-  ],
-  "foto": "https://s.france24.com/media/display/d9791b04-f649-11f1-8d9d-250d84a13695/w:1024/p:16x9/FOTO-PORTADA-YEMEN-HUTIES-ATAQUE-PRISION.jpg",
-  "huella": "f1668ae44c6060cd",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-13T00:09:01+00:00",
   "tema": "Colapso del gobierno en Bélgica tras dimisión del primer ministro por crisis presupuestaria",
   "titulo": "El rey de Bélgica acepta la dimisión del primer ministro Bart De Wever tras fracasar el presupuesto",
@@ -1860,6 +1841,43 @@
    "https://www.20minutos.es/internacional/personas-manifiestan-toda-francia-jornada-salda-detenciones_7075773_0.html",
    "https://www.clarin.com/mundo/nuevas-marchas-protesta-francia-enfrentamientos-manifestantes-70000-policias-desplegados-pais_0_sm0zz5wBgT.html",
    "https://www.eltiempo.com/mundo/europa/protestas-en-francia-despliegan-mas-de-70-000-policias-ante-un-nuevo-llamado-a-manifestaciones-en-vispera-de-navidad-3610622"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-19T22:38:38+00:00",
+  "tema": "Soldado salvadoreño muere en combates contra pandillas en Haití",
+  "titulo": "Despiden con honores a soldados salvadoreños caídos durante operaciones contra pandillas en Haití",
+  "urls": [
+   "https://www.france24.com/es/video/20261219-hait%C3%AD-despiden-a-dos-soldados-salvadore%C3%B1os-mientras-contin%C3%BAan-los-combates-en-puerto-pr%C3%ADncipe",
+   "https://www.infobae.com/el-salvador/2026/12/19/recuerdame-como-un-heroe-el-mensaje-que-un-soldado-salvadoreno-dejo-a-su-esposa-antes-de-morir-en-haiti/",
+   "https://www.infobae.com/el-salvador/2026/12/19/despiden-con-honores-a-jose-cruz-linares-subsargento-salvadoreno-que-perdio-la-vida-durante-enfrentamiento-con-pandillas-en-haiti/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/RPHXSJEUXRDQLN333RJOFD2FMY.jpg?auth=c1fc916c21c6895a604cb715777e0aa680eaab800f82b43d9c151b6b2eec85cc&smart=true&width=1200&height=630&quality=85",
+  "huella": "d828d29c2c8c9c98",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-19T22:44:15+00:00",
+  "tema": "Soldado salvadoreño muere en combates contra pandillas en Haití",
+  "titulo": "El Salvador despide con honores a militares fallecidos en Haití en combate contra pandillas",
+  "urls": [
+   "https://www.france24.com/es/video/20261219-hait%C3%AD-despiden-a-dos-soldados-salvadore%C3%B1os-mientras-contin%C3%BAan-los-combates-en-puerto-pr%C3%ADncipe",
+   "https://www.infobae.com/el-salvador/2026/12/19/recuerdame-como-un-heroe-el-mensaje-que-un-soldado-salvadoreno-dejo-a-su-esposa-antes-de-morir-en-haiti/",
+   "https://www.infobae.com/el-salvador/2026/12/19/despiden-con-honores-a-jose-cruz-linares-subsargento-salvadoreno-que-perdio-la-vida-durante-enfrentamiento-con-pandillas-en-haiti/"
   ],
   "figuras": [],
   "video": null,
