@@ -3,49 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-12T14:32:37+00:00",
-  "tema": "El dictador nicaragüense Daniel Ortega es ingresado en estado grave de salud en Managua tras más de un mes de ausencia pública",
-  "titulo": "Reportan que el presidente Daniel Ortega está hospitalizado en estado grave en Managua",
-  "urls": [
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261212-est%C3%A1-muy-grave-daniel-ortega-medios-independientes-afirman-que-est%C3%A1-hospitalizado",
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261212-est%C3%A1-muy-grave-daniel-ortega-medios-independientes-afirman-que-est%C3%A1-hospitalizado",
-   "https://es.euronews.com/2026/12/12/el-presidente-de-nicaragua-daniel-ortega-esta-hospitalizado-en-estado-grave",
-   "https://www.elmundo.es/internacional/2026/12/12/6b1d1fc3e4d4d8095d8b456f.html",
-   "https://www.clarin.com/mundo/presidente-nicaragua-daniel-ortega-internado-hospital-managua-estricto-hermetismo-oficial-estado-grave_0_vWuGFiM2IO.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/daniel-ortega-lider-del-regimen-de-nicaragua-estaria-hospitalizado-en-grave-estado-de-salud-lleva-mas-de-30-dias-sin-apariciones-publicas-3608863"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/03/17/23/1200x675_cmsv2_ae95ae5e-860e-5f84-83fb-069def4f1069-10031723.jpg",
-  "huella": "58588c991961e9ad",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-12T14:36:43+00:00",
-  "tema": "El dictador nicaragüense Daniel Ortega es ingresado en estado grave de salud en Managua tras más de un mes de ausencia pública",
-  "titulo": "Reportan que Daniel Ortega se encuentra hospitalizado en estado grave bajo estricto hermetismo oficial",
-  "urls": [
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261212-est%C3%A1-muy-grave-daniel-ortega-medios-independientes-afirman-que-est%C3%A1-hospitalizado",
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261212-est%C3%A1-muy-grave-daniel-ortega-medios-independientes-afirman-que-est%C3%A1-hospitalizado",
-   "https://es.euronews.com/2026/12/12/el-presidente-de-nicaragua-daniel-ortega-esta-hospitalizado-en-estado-grave",
-   "https://www.elmundo.es/internacional/2026/12/12/6b1d1fc3e4d4d8095d8b456f.html",
-   "https://www.clarin.com/mundo/presidente-nicaragua-daniel-ortega-internado-hospital-managua-estricto-hermetismo-oficial-estado-grave_0_vWuGFiM2IO.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/daniel-ortega-lider-del-regimen-de-nicaragua-estaria-hospitalizado-en-grave-estado-de-salud-lleva-mas-de-30-dias-sin-apariciones-publicas-3608863"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-12T16:14:42+00:00",
   "tema": "Ciberataque afecta a la agencia nuclear del Reino Unido",
   "titulo": "La agencia nuclear del Reino Unido sufre un ciberataque que bloqueó sus sistemas informáticos",
@@ -1789,5 +1746,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-19T14:44:11+00:00",
+  "tema": "Ataques y tensiones en el estrecho de Ormuz e Irán",
+  "titulo": "Dos petroleros se incendiaron tras chocar contra minas en el estrecho de Ormuz, según Irán",
+  "urls": [
+   "https://www.rfi.fr/es/oriente-medio/20261219-expertos-cuestionan-el-relato-de-ir%C3%A1n-sobre-las-explosiones-de-buques-en-ormuz",
+   "https://www.infobae.com/america/mundo/2026/12/19/el-regimen-de-iran-informo-que-otros-dos-petroleros-se-incendiaron-tras-chocar-contra-minas-navales-en-ormuz/",
+   "https://www.infobae.com/america/mundo/2026/12/19/alemania-y-otros-siete-paises-pidieron-evitar-una-nueva-escalada-en-medio-oriente-y-garantizar-la-navegacion-por-ormuz/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/W6RMLTW765CETC3L72SMSMRBRA.jpg?auth=f5063c7d1d363d0e8a028c0cd286a437c2268cbccae4e9195c859600adfe4953&smart=true&width=1200&height=630&quality=85",
+  "huella": "0f878b2c0c0f2f16",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
