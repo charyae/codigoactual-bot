@@ -2,42 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-13T19:16:32+00:00",
-  "tema": "Trump invita a Putin por Zoom al G20 en Miami y excluye a Zelenski",
-  "titulo": "Trump confirma que Vladímir Putin participará por videollamada en el G20 y excluye a Zelenski",
-  "urls": [
-   "https://www.france24.com/es/video/20261213-trump-prepara-el-g20-en-miami-con-xi-jinping-como-invitado-destacado",
-   "https://www.elmundo.es/internacional/2026/12/13/6b1e37aafc6c83f6328b457d.html",
-   "https://www.clarin.com/mundo/lideres-g20-reunen-club-golf-donald-trump-expectativas-acuerdos-iran-ucrania-mira_0_TYIF7jbRHm.html",
-   "https://www.clarin.com/mundo/confirmado-vladimir-putin-participara-forma-virtual-g20-miami_0_ukmVJlQkSv.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/593aeb611fe06890959372aedf0b4445/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/13/17971431218781.jpg",
-  "huella": "4c0e9c9d0c484d45",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-13T19:23:23+00:00",
-  "tema": "Capturan en India a tigre escapado tras ocho días de intensa búsqueda",
-  "titulo": "Autoridades de la India capturan vivo a un tigre escapado de un zoológico tras ocho días de búsqueda",
-  "urls": [
-   "https://www.20minutos.es/internacional/capturan-vivo-tigre-que-se-escapo-un-zoo-india-tras-ocho-dias-intensa-busqueda-con-drones-elefantes_7072765_0.html"
-  ],
-  "figuras": [],
-  "video": "https://x.com/RvRanjithtvk/status/2131946005939782134",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
   "fecha": "2026-12-13T21:02:14+00:00",
   "tema": "Reino Unido abre investigación penal contra el expríncipe Andrés por nexos con Jeffrey Epstein y la Libia de Gadafi",
   "titulo": "La policía del Reino Unido investiga al expríncipe Andrés por sus nexos con Gadafi y Epstein",
@@ -1899,5 +1863,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T19:43:22+00:00",
+  "tema": "Tiroteo en Beirut deja muertos tras protestas de Hezbolá",
+  "titulo": "Un muerto y varios heridos deja tiroteo tras movilización de Hezbolá en Beirut",
+  "urls": [
+   "https://www.dw.com/es/ataque-a-tiros-contra-simpatizantes-de-hezbolá-deja-al-menos-un-muerto/a-80268340?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.elmundo.es/internacional/2026/12/20/6b28189afdddff4c3a8b457e.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/fb054a79d5a832c944a8963f05feee6b/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/20/17977900430216.jpg",
+  "huella": "f46998516de834f4",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
