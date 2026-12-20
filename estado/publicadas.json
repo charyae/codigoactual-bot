@@ -3,51 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-13T00:09:01+00:00",
-  "tema": "Colapso del gobierno en Bélgica tras dimisión del primer ministro por crisis presupuestaria",
-  "titulo": "El rey de Bélgica acepta la dimisión del primer ministro Bart De Wever tras fracasar el presupuesto",
-  "urls": [
-   "https://www.dw.com/es/gobierno-de-bélgica-dimite-tras-fracaso-en-negociación-de-presupuesto/a-80209422?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/europa/20261212-colapsa-el-gobierno-en-b%C3%A9lgica-el-primer-ministro-dimite-por-falta-de-acuerdo-presupuestario",
-   "https://www.rfi.fr/es/europa/20261212-b%C3%A9lgica-el-gobierno-de-de-wever-dimite-al-fracasar-en-la-negociaci%C3%B3n-presupuestaria",
-   "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html",
-   "https://www.elmundo.es/internacional/2026/12/12/6b1d5d01fc6c83af728b45a4.html",
-   "https://www.abc.es/internacional/primer-ministro-belga-vuelve-presentar-dimision-ante-20261212131824-nt.html",
-   "https://www.20minutos.es/internacional/primer-ministro-belga-wever-presenta-nuevo-su-dimision-tras-fracasar-las-negociaciones-presupuestarias_7072647_0.html"
-  ],
-  "foto": "https://imagenes.elpais.com/resizer/v2/D647KA572ZOGLKXE4AJCY25HQU.jpg?auth=509a4903fe64832a82707143583c4daa297e07e6c0a2ec434567c0088992f7a0&width=1200",
-  "huella": "26b2ea5ac9c9cd8d",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-13T00:11:43+00:00",
-  "tema": "Colapso del gobierno en Bélgica tras dimisión del primer ministro por crisis presupuestaria",
-  "titulo": "El rey de Bélgica acepta la dimisión del primer ministro Bart De Wever tras colapsar el presupuesto",
-  "urls": [
-   "https://www.dw.com/es/gobierno-de-bélgica-dimite-tras-fracaso-en-negociación-de-presupuesto/a-80209422?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/europa/20261212-colapsa-el-gobierno-en-b%C3%A9lgica-el-primer-ministro-dimite-por-falta-de-acuerdo-presupuestario",
-   "https://www.rfi.fr/es/europa/20261212-b%C3%A9lgica-el-gobierno-de-de-wever-dimite-al-fracasar-en-la-negociaci%C3%B3n-presupuestaria",
-   "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html",
-   "https://www.elmundo.es/internacional/2026/12/12/6b1d5d01fc6c83af728b45a4.html",
-   "https://www.abc.es/internacional/primer-ministro-belga-vuelve-presentar-dimision-ante-20261212131824-nt.html",
-   "https://www.20minutos.es/internacional/primer-ministro-belga-wever-presenta-nuevo-su-dimision-tras-fracasar-las-negociaciones-presupuestarias_7072647_0.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-13T01:53:14+00:00",
   "tema": "Protestas masivas y disturbios en Tel Aviv por el nuevo gobierno de Gadi Eisenkot",
   "titulo": "Miles de personas protestan en Tel Aviv a favor y en contra del nuevo gobierno israelí",
@@ -1884,5 +1839,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T01:07:00+00:00",
+  "tema": "Melania Trump niega mentiras y vínculos vergonzosos con los archivos de Epstein",
+  "titulo": "Melania Trump rechaza acusaciones de congresista sobre archivos de Jeffrey Epstein",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-melania-trump-denuncia-mentiras-supuesta-vinculacion-archivos-epstein-20261219234450.html",
+   "https://www.20minutos.es/internacional/melania-trump-niega-archivos-epstein-tengan-informacion-vergonzosa-sobre-ella_7075772_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261219234450_1200.jpg",
+  "huella": "697923173333336b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
