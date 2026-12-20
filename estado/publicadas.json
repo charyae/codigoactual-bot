@@ -3,38 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-13T22:13:40+00:00",
-  "tema": "Nuevo primer ministro de Israel creará comisión del 7 de octubre que acorrala a Netanyahu",
-  "titulo": "El nuevo gobierno de Israel enviará embajadora a España y reabrirá su sede en Irlanda",
-  "urls": [
-   "https://www.dw.com/es/israel-reabrirá-embajada-en-irlanda-y-regresará-embajadora-a-españa/a-80213574?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.dw.com/es/situación-de-gaza-es-tragedia-humana-dice-canciller-israelí/a-80212915?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/video/20261213-el-nuevo-gobierno-de-israel-reinstaura-relaciones-con-espa%C3%B1a-e-irlanda-y-apunta-a-arrestar-a-colonos",
-   "https://www.france24.com/es/medio-oriente/20261213-eisenkot-traza-sus-l%C3%ADneas-en-israel-investigar-el-7-o-reimpulsar-la-diplomacia-y-condenar-el-terrorismo-colono",
-   "https://www.rfi.fr/es/oriente-medio/20261213-yair-lapid-nuevo-canciller-de-israel-promete-un-giro-de-diplom%C3%A1tico",
-   "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html",
-   "https://www.europapress.es/internacional/noticia-von-der-leyen-expresa-disposicion-resetear-relaciones-ue-nuevo-gobierno-israeli-20261213165141.html",
-   "https://www.europapress.es/internacional/noticia-israel-jordania-abogan-reforzar-cooperacion-lugares-sagrados-cisjordania-20261213184053.html",
-   "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
-   "https://www.elmundo.es/internacional/2026/12/13/6b1e8669e9cf4af2258b4583.html",
-   "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html",
-   "https://www.20minutos.es/internacional/donald-trump-reunira-gadi-eisenkot-nuevo-primer-ministro-israel-semana-proxima-estados-unidos_7072913_0.html",
-   "https://www.20minutos.es/internacional/von-der-leyen-expresa-su-disposicion-resetear-las-relaciones-ue-con-nuevo-gobierno-israel_7072856_0.html",
-   "https://www.clarin.com/mundo/nuevo-gobierno-israel-premier-gadi-eisenkot-anuncia-creacion-comision-estatal-7-octubre-rechazo-netanyahu_0_fOKHnd3yXS.html",
-   "https://www.eltiempo.com/mundo/medio-oriente/nuevo-canciller-de-israel-promete-un-giro-a-la-catastrofica-gestion-de-netanyahu-y-proteger-a-los-ninos-en-gaza-pero-dice-no-a-un-estado-palestino-3609050",
-   "https://www.eltiempo.com/mundo/medio-oriente/eisenkot-impulsara-investigacion-sobre-el-7-de-octubre-que-podria-acorralar-a-netanyahu-por-advertencias-desatendidas-antes-de-ataque-de-hamas-3609044"
-  ],
-  "foto": "https://s.france24.com/media/display/6ec2de30-f513-11f1-be6a-f11af202405b/w:1024/p:16x9/AP26344573232715.jpg",
-  "huella": "010662733735f0c1",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-13T23:16:11+00:00",
   "tema": "Devastadora explosión en fábrica militar de Serbia deja 14 muertos, 1.700 heridos y sospechas de sabotaje",
   "titulo": "Al menos 14 muertos y miles de heridos por explosiones en una fábrica militar en Serbia",
@@ -1921,5 +1889,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T22:49:27+00:00",
+  "tema": "La OMS confirma tres casos y una muerte en China por coronavirus MERS",
+  "titulo": "La OMS confirma tres casos de coronavirus MERS en China e investiga el origen de los contagios",
+  "urls": [
+   "https://www.infobae.com/america/mundo/2026/12/20/la-oms-informo-que-china-registro-tres-casos-de-coronavirus-mers-una-de-las-personas-infectadas-murio/",
+   "https://www.eltiempo.com/mundo/asia/detectan-tres-casos-de-coronavirus-mers-en-china-organizacion-mundial-de-la-salud-investiga-el-origen-de-los-contagios-uno-de-los-pacientes-murio-3610775"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/ERUP6LX7SK4MKMTJRYQ7WS3AGU.jpg?auth=311c10c491868812a76eae992e66f8570566ed6f022a53b0285d7eea35ff980d&smart=true&width=1200&height=630&quality=85",
+  "huella": "33029a838387c717",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
