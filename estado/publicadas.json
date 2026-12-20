@@ -1880,5 +1880,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T18:51:32+00:00",
+  "tema": "El Papa celebra la tregua navideña entre Rusia y Ucrania y pide paz permanente",
+  "titulo": "El papa León XIV pide que las armas callen tras la tregua entre Rusia y Ucrania",
+  "urls": [
+   "https://www.dw.com/es/papa-acoge-con-esperanza-las-treguas-acordadas-por-ucrania-y-rusia/a-80267914?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.clarin.com/mundo/leon-xiv-celebro-tregua-rusia-ucrania-fiestas-pidio-convierta-paz-permanente_0_nGVN6Faqff.html",
+   "https://www.vaticannews.va/es/papa/news/2026-12/leon-angelus-20-diciembre-rusia-ucrania-cuba-lampedusa.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/20/meRP_8iQ__2000x1500__1.jpg",
+  "huella": "14460e8747cfc6d4",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
