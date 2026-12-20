@@ -2,46 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "fecha": "2026-12-13T17:19:20+00:00",
-  "tema": "Trump no descarta acción militar contra Cuba en un futuro cercano",
-  "titulo": "Donald Trump descarta una acción militar inmediata contra Cuba pero advierte que algo ocurrirá pronto",
-  "urls": [
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261213-por-ahora-trump-asegura-que-no-prev%C3%A9-una-acci%C3%B3n-militar-contra-el-r%C3%A9gimen-cubano",
-   "https://www.elmundo.es/internacional/2026/12/13/6b1e4b3ce4d4d84d4b8b456d.html",
-   "https://www.abc.es/internacional/trump-asegura-eeuu-piensa-operacion-militar-cuba-20261213092755-nt.html",
-   "https://www.20minutos.es/internacional/trump-asegura-que-todavia-no-piensa-una-accion-militar-cuba-pero-que-sucedera-un-futuro-no-muy-lejano_7072753_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-descarto-por-ahora-una-accion-militar-contra-cuba-todavia-no-estamos-pensando-en-eso-3609005"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/eb975d99a07c3f72b6fbc69f1ccb5baa/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/13/17971475653879.jpg",
-  "huella": "02420bad28685818",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-13T17:26:46+00:00",
-  "tema": "Trump no descarta acción militar contra Cuba en un futuro cercano",
-  "titulo": "Donald Trump descarta una intervención militar inmediata en Cuba pero advierte cambios próximos",
-  "urls": [
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261213-por-ahora-trump-asegura-que-no-prev%C3%A9-una-acci%C3%B3n-militar-contra-el-r%C3%A9gimen-cubano",
-   "https://www.elmundo.es/internacional/2026/12/13/6b1e4b3ce4d4d84d4b8b456d.html",
-   "https://www.abc.es/internacional/trump-asegura-eeuu-piensa-operacion-militar-cuba-20261213092755-nt.html",
-   "https://www.20minutos.es/internacional/trump-asegura-que-todavia-no-piensa-una-accion-militar-cuba-pero-que-sucedera-un-futuro-no-muy-lejano_7072753_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-descarto-por-ahora-una-accion-militar-contra-cuba-todavia-no-estamos-pensando-en-eso-3609005"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
   "ig_img": true,
   "fecha": "2026-12-13T19:16:32+00:00",
   "tema": "Trump invita a Putin por Zoom al G20 en Miami y excluye a Zelenski",
@@ -1876,6 +1836,47 @@
   ],
   "figuras": [],
   "video": "https://x.com/TheOnlyEsta2/status/2134398597076521018",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T17:55:50+00:00",
+  "tema": "Hezbolá encabeza masiva protesta en Beirut contra el Gobierno y exige expulsar al embajador de EE. UU.",
+  "titulo": "Hezbolá encabeza una masiva protesta en Beirut y exige la expulsión del embajador estadounidense",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261220-l%C3%ADbano-hezbol%C3%A1-convoca-en-beirut-su-mayor-protesta-contra-el-gobierno-en-tres-semanas",
+   "https://www.rfi.fr/es/oriente-medio/20261220-l%C3%ADder-de-hezbol%C3%A1-en-l%C3%ADbano-afirma-que-su-movimiento-de-protesta-contra-el-desarme-no-tiene-l%C3%ADmites",
+   "https://www.europapress.es/internacional/noticia-decenas-miles-personas-secundan-manifestacion-hezbola-pide-expulsion-embajador-eeuu-20261220155911.html",
+   "https://www.20minutos.es/internacional/decenas-miles-personas-participan-una-manifestacion-hezbola-para-exigir-expulsion-embajador-eeuu_7075875_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/20/el-jefe-terrorista-de-hezbollah-amenazo-al-gobierno-libanes-con-escalar-las-protestas-en-beirut-no-pararemos/"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261220155911_1200.jpg",
+  "huella": "76bebbdc5a3a7571",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-20T17:57:25+00:00",
+  "tema": "Hezbolá encabeza masiva protesta en Beirut contra el Gobierno y exige expulsar al embajador de EE. UU.",
+  "titulo": "Multitudinaria protesta de Hezbolá en Beirut exige expulsar al embajador de Estados Unidos",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261220-l%C3%ADbano-hezbol%C3%A1-convoca-en-beirut-su-mayor-protesta-contra-el-gobierno-en-tres-semanas",
+   "https://www.rfi.fr/es/oriente-medio/20261220-l%C3%ADder-de-hezbol%C3%A1-en-l%C3%ADbano-afirma-que-su-movimiento-de-protesta-contra-el-desarme-no-tiene-l%C3%ADmites",
+   "https://www.europapress.es/internacional/noticia-decenas-miles-personas-secundan-manifestacion-hezbola-pide-expulsion-embajador-eeuu-20261220155911.html",
+   "https://www.20minutos.es/internacional/decenas-miles-personas-participan-una-manifestacion-hezbola-para-exigir-expulsion-embajador-eeuu_7075875_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/20/el-jefe-terrorista-de-hezbollah-amenazo-al-gobierno-libanes-con-escalar-las-protestas-en-beirut-no-pararemos/"
+  ],
+  "figuras": [],
+  "video": "https://www.20minutos.es/internacional/decenas-miles-personas-participan-una-manifestacion-hezbola-para-exigir-expulsion-embajador-eeuu_7075875_0.html",
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
