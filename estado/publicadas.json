@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-13T14:33:33+00:00",
-  "tema": "Tres buques petroleros incendiados tras chocar con minas en el estrecho de Ormuz",
-  "titulo": "Irán reporta el incendio de tres petroleros tras chocar con minas en el estrecho de Ormuz",
-  "urls": [
-   "https://www.dw.com/es/irán-tres-petroleros-se-incendiaron-tras-chocar-con-minas-en-ormuz/a-80211600?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-incendiados-tres-petroleros-chocar-minas-estrecho-ormuz-20261213102718.html",
-   "https://www.eltiempo.com/mundo/medio-oriente/iran-asegura-que-tres-buques-petroleros-sufrieron-explosiones-y-se-incendiaron-tras-chocar-con-minas-en-el-estrecho-de-ormuz-3609002"
-  ],
-  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/07/14/6a5668cb38314.jpeg",
-  "huella": "1f1f1f1f1f1f1f3f",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-13T16:15:52+00:00",
   "tema": "Putin activa el misil nuclear intercontinental Sarmat y advierte a Europa que responderá con armas nucleares",
   "titulo": "Vladimir Putin afirma que Rusia está preparada para repeler un posible ataque europeo",
@@ -1818,5 +1799,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T14:54:40+00:00",
+  "tema": "Ola de ciberataques de alta gravedad afecta a Australia",
+  "titulo": "Australia sufre nueva ola de ciberataques y eleva su alerta a nivel grave",
+  "urls": [
+   "https://www.france24.com/es/asia-pac%C3%ADfico/20261220-australia-investiga-un-incidente-cibern%C3%A9tico-que-afecta-a-servicios-del-departamento-del-interior",
+   "https://www.europapress.es/internacional/noticia-gobierno-australiano-vuelve-sufrir-serie-ciberataques-eleva-grave-alerta-amenaza-cibernetica-20261220063503.html",
+   "https://www.infobae.com/america/mundo/2026/12/20/el-gobierno-de-australia-sufrio-un-nuevo-incidente-cibernetico-en-medio-de-una-ola-de-ciberataques-a-empresas-y-organismos/"
+  ],
+  "foto": "https://s.france24.com/media/display/50d210dc-fc7d-11f1-9de8-216aed18483f/w:1024/p:16x9/bd20aac88124514b632988439a13f6daac463bcf.jpg",
+  "huella": "0909095c541c343c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
