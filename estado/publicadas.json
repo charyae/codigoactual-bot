@@ -1881,5 +1881,44 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T20:59:19+00:00",
+  "tema": "Ataque masivo de Ucrania contra el puente de Crimea con más de 200 drones y misiles",
+  "titulo": "Ucrania ataca el puente de Crimea con más de 200 drones y frena el tráfico de trenes",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-ucrania-ataca-nuevo-puente-estrecho-kerch-20261220212620.html",
+   "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html",
+   "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+   "https://www.clarin.com/mundo/200-drones-misiles-ucrania-volvio-atacar-puente-crimea_0_m3sMUv7AnH.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261220212620_1200.jpg",
+  "huella": "fff94c2d3b139796",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-20T21:02:35+00:00",
+  "tema": "Ataque masivo de Ucrania contra el puente de Crimea con más de 200 drones y misiles",
+  "titulo": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-ucrania-ataca-nuevo-puente-estrecho-kerch-20261220212620.html",
+   "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html",
+   "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+   "https://www.clarin.com/mundo/200-drones-misiles-ucrania-volvio-atacar-puente-crimea_0_m3sMUv7AnH.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 10
  }
 ]
