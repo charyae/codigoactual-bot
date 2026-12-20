@@ -2,23 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "fecha": "2026-12-13T21:02:14+00:00",
-  "tema": "Reino Unido abre investigación penal contra el expríncipe Andrés por nexos con Jeffrey Epstein y la Libia de Gadafi",
-  "titulo": "La policía del Reino Unido investiga al expríncipe Andrés por sus nexos con Gadafi y Epstein",
-  "urls": [
-   "https://elpais.com/internacional/2026-12-13/el-reino-unido-investiga-al-exprincipe-andres-por-facilitar-tratos-entre-epstein-y-gadafi.html",
-   "https://www.elmundo.es/internacional/2026/12/13/6b1efb37fc6c83921f8b457a.html"
-  ],
-  "foto": "https://imagenes.elpais.com/resizer/v2/UZEJOHYFFJOHPNYGK3Q2R3BUEA.jpg?auth=30dd9918388dc57beb32087ef235535af74bd265aea14159a25f423f57117921&width=1200",
-  "huella": "ed6746d2d983930d",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
   "ig_img": true,
   "fecha": "2026-12-13T22:13:40+00:00",
   "tema": "Nuevo primer ministro de Israel creará comisión del 7 de octubre que acorrala a Netanyahu",
@@ -1920,5 +1903,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T21:51:08+00:00",
+  "tema": "Senado de EE. UU. aprueba control a venta de chips tras escándalo de Nvidia",
+  "titulo": "El Senado de EE. UU. aprueba control a venta de chips tras escándalo",
+  "urls": [
+   "https://www.dw.com/es/eeuu-senado-aprueba-control-a-venta-de-chips-tras-escándalo-de-nvidia/a-80268587?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.clarin.com/mundo/campana-secreta-influencia-alta-presion-nvidia-cambio-normas-ia_0_Njwwnf9Bgg.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/20/ShRjQOD2J_2000x1500__1.jpg",
+  "huella": "479e0b5361361343",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
