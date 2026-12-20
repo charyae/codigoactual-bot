@@ -2,25 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-13T16:15:52+00:00",
-  "tema": "Putin activa el misil nuclear intercontinental Sarmat y advierte a Europa que responderá con armas nucleares",
-  "titulo": "Vladimir Putin afirma que Rusia está preparada para repeler un posible ataque europeo",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-putin-asegura-rusia-preparada-repeler-posible-ataque-europeo-incluso-utilizando-armas-nucleares-20261213160854.html",
-   "https://www.20minutos.es/internacional/putin-asegura-que-misil-intercontinental-sarmat-esta-operativo-desde-hace-un-par-meses_7072764_0.html",
-   "https://www.clarin.com/mundo/rusia-activo-misil-intercontinental-sarmat-puede-lanzar-ojivas-nucleares-4-veces-potente-sistemas-occidente_0_FW4cHBrZ5N.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261213160854_1200.jpg",
-  "huella": "c8cacbc9cccc9cac",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
   "fecha": "2026-12-13T17:19:20+00:00",
   "tema": "Trump no descarta acción militar contra Cuba en un futuro cercano",
   "titulo": "Donald Trump descarta una acción militar inmediata contra Cuba pero advierte que algo ocurrirá pronto",
@@ -1863,5 +1844,40 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T17:01:45+00:00",
+  "tema": "Abuchean al vicepresidente estadounidense JD Vance en evento conservador",
+  "titulo": "El vicepresidente estadounidense JD Vance es abucheado durante un evento conservador en Arizona",
+  "urls": [
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261220-abuchean-al-vicepresidente-de-eeuu-en-una-conferencia-conservadora",
+   "https://www.20minutos.es/internacional/jd-vance-fuertemente-abucheado-evento-conservador-arizona-se-mucha-gente-frustrada_7075805_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/20/6b27a91ab4fb48-00689363.jpeg",
+  "huella": "764e494d6e858687",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-20T17:05:11+00:00",
+  "tema": "Abuchean al vicepresidente estadounidense JD Vance en evento conservador",
+  "titulo": "El vicepresidente de Estados Unidos JD Vance sufre fuertes abucheos en un evento conservador en Arizona",
+  "urls": [
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261220-abuchean-al-vicepresidente-de-eeuu-en-una-conferencia-conservadora",
+   "https://www.20minutos.es/internacional/jd-vance-fuertemente-abucheado-evento-conservador-arizona-se-mucha-gente-frustrada_7075805_0.html"
+  ],
+  "figuras": [],
+  "video": "https://x.com/TheOnlyEsta2/status/2134398597076521018",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
