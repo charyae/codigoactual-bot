@@ -1818,5 +1818,50 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-20T15:42:29+00:00",
+  "tema": "Donald Trump presenta un informe sobre fraude electoral e injerencia extranjera que desclasificará",
+  "titulo": "Donald Trump presentó un informe clasificado sobre fraude electoral e injerencia extranjera en Estados Unidos",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-trump-entrega-informe-fraude-electoral-injerencia-extranjera-desclasificara-momento-oportuno-20261220151715.html",
+   "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261220151715_1200.jpg",
+  "huella": "373373c9c9c98807",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-20T15:46:18+00:00",
+  "tema": "Protestas masivas y disturbios contra el nuevo gobierno de Israel liderado por Netanyahu",
+  "titulo": "Disturbios en Israel dejan decenas de policías heridos tras masivas protestas convocadas por Netanyahu",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/video/20261220-eisenkot-condena-violencia-de-protestas-en-su-contra-convocadas-por-netanyahu",
+   "https://www.rfi.fr/es/oriente-medio/20261220-once-muertos-en-gaza-ham%C3%A1s-acusa-a-eisenkot-de-desprecio-flagrante-por-tregua",
+   "https://www.rfi.fr/es/oriente-medio/20261220-seis-polic%C3%ADas-heridos-en-marcha-contra-el-gobierno-de-eisenkot-en-tel-aviv",
+   "https://www.rfi.fr/es/oriente-medio/20261220-eisenkot-responde-a-los-disturbios-en-israel-no-cederemos",
+   "https://www.europapress.es/internacional/noticia-eisenkot-cifra-15000-soldados-ejercito-israeli-necesita-cubrir-carencias-20261220144239.html",
+   "https://www.europapress.es/internacional/noticia-mueren-menos-dos-palestinos-bombardeo-israeli-centro-gaza-pese-alto-fuego-20261220083358.html",
+   "https://www.europapress.es/internacional/noticia-ong-arabe-israeli-exige-investigar-agresiones-racistas-contra-palestinos-protesta-tel-aviv-20261220110137.html",
+   "https://www.abc.es/internacional/israel-cierra-frontera-cisjordania-emprende-operaciones-frustrar-20261219190725-nt.html",
+   "https://www.infobae.com/america/opinion/2026/12/20/a-que-viaja-eisenkot-a-estados-unidos/",
+   "https://www.infobae.com/america/mundo/2026/12/20/eisenkot-prometio-que-no-se-rendira-ante-la-violencia-tras-las-protestas-contra-su-gobierno-en-tel-aviv/",
+   "https://www.infobae.com/america/mundo/2026/12/20/gadi-eisenkot-converso-con-el-presidente-emiratos-arabes-unidos-y-acordaron-desarrollar-la-cooperacion-en-seguridad-y-tecnologia/"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=2727930477618556",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
