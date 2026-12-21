@@ -1878,5 +1878,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-21T01:35:46+00:00",
+  "tema": "Revelan pasado nazi de familiares alemanes de Trump",
+  "titulo": "Revelan documentos que vinculan a dos familiares alemanes de Trump con el partido nazi",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/20/6b281baee9cf4ac97e8b457b.html",
+   "https://www.20minutos.es/internacional/familiares-alemanes-trump-fueron-miembros-partido-nazi-segun-bild_7075941_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/878d804da3c1fa776df084c0f54eece8/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/20/17977908025631.jpg",
+  "huella": "aa9b3bebf9f3e9e9",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
