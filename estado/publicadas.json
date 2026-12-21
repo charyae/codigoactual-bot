@@ -3,23 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-14T01:51:16+00:00",
-  "tema": "El régimen de Cuba anuncia el cierre de consulados en varios países del mundo",
-  "titulo": "Cuba anuncia el cierre de varias sedes consulares en España y otros países desde 2027",
-  "urls": [
-   "https://www.20minutos.es/internacional/cuba-anuncia-cierre-varios-consulados-incluidos-sevilla-santiago-compostela_7072907_0.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1efddb78b277-63816766.jpeg",
-  "huella": "4e48091959498128",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-14T03:48:12+00:00",
   "tema": "Indignación en EE. UU. por agentes policiales que rociaron con gas pimienta y aplicaron descargas eléctricas a una anciana de 70 años",
   "titulo": "Indignación en Oklahoma por ataque policial contra una anciana de 70 años en una detención",
@@ -1896,5 +1879,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-21T02:59:32+00:00",
+  "tema": "Masacre y violencia extrema sacuden a Colombia tras ofensiva",
+  "titulo": "Ocho jóvenes fueron asesinados durante un ataque armado en una zona rural de Risaralda, Colombia",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261220-colombia-ocho-j%C3%B3venes-muertos-y-siete-heridos-por-una-masacre-en-el-departamento-de-risaralda",
+   "https://www.clarin.com/mundo/colombia-ofensiva-frontal-espriella-desata-oleadas-violentas-anos_0_xuLjzyWr2D.html"
+  ],
+  "foto": "https://s.france24.com/media/display/e3eacd5e-fca1-11f1-b8e4-dda51d11c6f2/w:1024/p:16x9/182331d0fcc02c258cc91bbe4f8b5ee0e67cab12w.jpg",
+  "huella": "070733e3edabe086",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
