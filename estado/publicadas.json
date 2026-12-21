@@ -1887,5 +1887,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-21T21:46:41+00:00",
+  "tema": "Sheinbaum rechaza una intervención militar en Cuba ante las amenazas y presiones de Trump",
+  "titulo": "La presidenta mexicana Claudia Sheinbaum rechaza una intervención militar extranjera en Cuba",
+  "urls": [
+   "https://es.euronews.com/2026/12/21/sheinbaum-rechaza-una-intervencion-militar-en-cuba-frente-a-las-amenazas-de-trump",
+   "https://www.elmundo.es/internacional/2026/12/21/6b292eb621efa080418b45a9.html",
+   "https://www.abc.es/internacional/trump-copia-obama-dos-ultimas-urgencias-iran-20261221164722-nt.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/5b088d6ec68651f1dc0a717df0481666/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/21/17978878916132.jpg",
+  "huella": "aff7fb3974dcd5c5",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
