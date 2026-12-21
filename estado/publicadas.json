@@ -3,43 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-14T22:12:21+00:00",
-  "tema": "Devastador terremoto en China deja más de 60 muertos y más de 100 heridos",
-  "titulo": "Terremoto en China deja al menos 62 muertos y más de un centenar de heridos",
-  "urls": [
-   "https://www.dw.com/es/terremoto-dejó-más-de-60-muertos-y-un-centenar-de-heridos-en-china/a-80218242?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.eltiempo.com/mundo/asia/terremoto-en-china-suben-a-62-los-muertos-y-a-124-los-heridos-por-sismo-de-magnitud-5-8-en-la-provincia-de-gansu-3609299",
-   "https://www.vaticannews.va/es/mundo/news/2026-12/china-y-gansu-balance-victimas-del-terremoto-se-agrava.html"
-  ],
-  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/14/6b20529dbe97b.jpeg",
-  "huella": "3f67765858d8eafb",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-14T22:16:03+00:00",
-  "tema": "Devastador terremoto en China deja más de 60 muertos y más de 100 heridos",
-  "titulo": "Al menos 62 muertos y 124 heridos deja un fuerte sismo en China",
-  "urls": [
-   "https://www.dw.com/es/terremoto-dejó-más-de-60-muertos-y-un-centenar-de-heridos-en-china/a-80218242?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.eltiempo.com/mundo/asia/terremoto-en-china-suben-a-62-los-muertos-y-a-124-los-heridos-por-sismo-de-magnitud-5-8-en-la-provincia-de-gansu-3609299",
-   "https://www.vaticannews.va/es/mundo/news/2026-12/china-y-gansu-balance-victimas-del-terremoto-se-agrava.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-14T23:31:50+00:00",
   "tema": "Fallecimiento a los 94 años del cacique Raoni Metuktire, histórico líder defensor de la Amazonía indígena",
   "titulo": "Fallece a los 94 años el cacique Raoni, histórico defensor de la Amazonía en Brasil",
@@ -1906,5 +1869,34 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-21T22:44:49+00:00",
+  "tema": "Cadena perpetua para el 'Pelicot británico' por drogar y violar a su esposa con desconocidos",
+  "titulo": "Cadena perpetua para hombre que drogó a su esposa para que fuera abusada en Reino Unido",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c6rrrlvvjwr8o?at_medium=RSS&at_campaign=rss",
+   "https://www.dw.com/es/condena-a-cadena-perpetua-en-el-primer-caso-pelicot-británico/a-80272354?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/europa/20261221-condenan-a-un-exconcejal-brit%C3%A1nico-por-drogar-a-su-esposa-y-ofrecerla-en-internet-las-claves-del-caso",
+   "https://www.rfi.fr/es/europa/20261221-perpetua-para-philip-young-por-drogar-violar-e-incitar-a-otros-a-violar-a-su-mujer-inconsciente",
+   "https://www.rfi.fr/es/europa/20261221-los-acusados-del-caso-pelicot-brit%C3%A1nico-esperan-sus-condenas",
+   "https://es.euronews.com/2026/12/21/un-britanico-es-condenado-a-cadena-perpetua-por-drogar-y-violar-a-su-esposa-durante-13-ano",
+   "https://www.europapress.es/internacional/noticia-condenado-cadena-perpetua-reino-unido-hombre-drogar-violar-mujer-desconocidos-20261221163117.html",
+   "https://www.elmundo.es/internacional/2026/12/21/6b2982d3e9cf4ac7418b4599.html",
+   "https://www.elmundo.es/internacional/2026/12/21/6b29250fe85ecea31c8b4587.html",
+   "https://www.abc.es/internacional/britanico-condenado-cadena-perpetua-drogar-esposa-permitir-20261221160904-nt.html",
+   "https://www.20minutos.es/internacional/condenan-cadena-perpetua-philip-young-por-drogar-abusar-su-mujer-durante-13-anos-primer-caso-pelicot-inglaterra_7076281_0.html",
+   "https://www.20minutos.es/internacional/victima-caso-pelicot-britanico-revela-que-sufrio-un-aborto-espontaneo-tras-quedarse-embarazada-por-las-violaciones_7076216_0.html",
+   "https://www.clarin.com/mundo/caso-pelicot-britanico-cadena-perpetua-exconcejal-drogaba-esposa-ofrecia-internet-desconocidos-violaran_0_q0tjrG9or8.html"
+  ],
+  "foto": "https://s.rfi.fr/media/display/76d16016-fd3c-11f1-86cf-c96e65c7c051/w:1024/p:16x9/f77df1ddbebbe7783f2d3af6a3fccd032f8c56e4.jpg",
+  "huella": "cece9696d2ccccce",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
  }
 ]
