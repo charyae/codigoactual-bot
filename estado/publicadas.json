@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-14T03:48:12+00:00",
-  "tema": "Indignación en EE. UU. por agentes policiales que rociaron con gas pimienta y aplicaron descargas eléctricas a una anciana de 70 años",
-  "titulo": "Indignación en Oklahoma por ataque policial contra una anciana de 70 años en una detención",
-  "urls": [
-   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261214-las-l%C3%A1grimas-de-cocodrilo-no-funcionan-conmigo-una-maniobra-policial-contra-una-anciana-estremece-a-oklahoma",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/nuevo-caso-de-abuso-policial-en-estados-unidos-adulta-mayor-de-70-anos-fue-rociada-con-gas-pimienta-y-recibio-varias-descargas-electricas-de-agentes-3609080"
-  ],
-  "foto": "https://s.france24.com/media/display/b024b8ca-f75d-11f1-a1de-efe0e62d6892/w:1024/p:16x9/Screenshot-2026-12-13-202641.png",
-  "huella": "3f7ef65ecc4ccd4f",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-14T15:03:42+00:00",
   "tema": "Rusia anuncia un alto el fuego en Ucrania para Navidad y Año Nuevo",
   "titulo": "Rusia confirma altos el fuego en Ucrania durante las festividades de fin de año",
@@ -1893,6 +1875,25 @@
   ],
   "foto": "https://s.france24.com/media/display/e3eacd5e-fca1-11f1-b8e4-dda51d11c6f2/w:1024/p:16x9/182331d0fcc02c258cc91bbe4f8b5ee0e67cab12w.jpg",
   "huella": "070733e3edabe086",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-21T14:10:35+00:00",
+  "tema": "China cancela estreno de 'Dune: Parte 3' por túnica del dalái lama",
+  "titulo": "China cancela el estreno de Dune: Parte 3 tras declaraciones sobre el Dalái Lama",
+  "urls": [
+   "https://es.euronews.com/2026/12/21/china-cancela-el-estreno-de-dune-part-three-tras-alusiones-de-su-figurinista-al-dalai-lama",
+   "https://www.infobae.com/cultura/2026/12/21/tras-cancelar-el-estreno-de-duna-china-acuso-al-dalai-lama-de-actividades-separatistas/",
+   "https://www.infobae.com/america/mundo/2026/12/21/una-tunica-inspirada-en-el-dalai-lama-dejo-a-dune-parte-tres-sin-estreno-en-china-y-expone-los-limites-que-impone-beijing-al-cine-extranjero/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/NAC4VMTHNFAHDF45LJDMNAC3XQ.jpg?auth=08cec9d87dfba0bae42db3acad197fb8a2f9bd567cea47d4e9f823e2a74102b2&smart=true&width=1200&height=630&quality=85",
+  "huella": "1d111131e3d1e9c8",
   "figuras": [],
   "video": null,
   "carril": "ambos",
