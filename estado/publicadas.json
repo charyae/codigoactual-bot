@@ -1877,5 +1877,42 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-21T19:48:55+00:00",
+  "tema": "ONU sin líder por bloqueo de potencias",
+  "titulo": "La ONU busca un líder interino ante el bloqueo de las potencias para sustituir a",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html",
+   "https://www.elmundo.es/internacional/2026/12/21/6b2979c5e4d4d8dc738b459b.html",
+   "https://www.eltiempo.com/mundo/la-onu-podria-elegir-este-lunes-a-un-secretario-general-interino-ante-el-bloqueo-de-las-grandes-potencias-por-que-no-logran-ponerse-de-acuerdo-3610918"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/3O6BQRBLERELDBVBIGZTXJO62A.jpg?auth=21de74b952b0462937af3cdbd4c93b61226d295b8211e20e0da9613b488446e7&width=1200",
+  "huella": "c9cdcdcddd9d3333",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-21T19:52:41+00:00",
+  "tema": "ONU sin líder por bloqueo de potencias",
+  "titulo": "La ONU busca un líder interino tras el bloqueo de las grandes potencias para suceder a Guterres",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html",
+   "https://www.elmundo.es/internacional/2026/12/21/6b2979c5e4d4d8dc738b459b.html",
+   "https://www.eltiempo.com/mundo/la-onu-podria-elegir-este-lunes-a-un-secretario-general-interino-ante-el-bloqueo-de-las-grandes-potencias-por-que-no-logran-ponerse-de-acuerdo-3610918"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
