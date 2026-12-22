@@ -1989,5 +1989,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T18:55:42+00:00",
+  "tema": "Tormenta invernal amenaza viajes de Navidad en Estados Unidos",
+  "titulo": "Una poderosa amenaza los desplazamientos navideños en gran parte de Estados Unidos",
+  "urls": [
+   "https://www.20minutos.es/internacional/una-gran-tormenta-puede-afectar-los-desplazamientos-casi-todo-estados-unidos-durante-navidad_7076839_0.html",
+   "https://www.infobae.com/estados-unidos/2026/12/22/viajes-de-navidad-en-eeuu-podrian-complicarse-por-una-tormenta-invernal-que-zonas-estan-bajo-alerta/"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/12/04/693116628a5148-42372082.jpeg",
+  "huella": "7c3e190ccadcd4c0",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
