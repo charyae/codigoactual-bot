@@ -2060,5 +2060,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T21:41:57+00:00",
+  "tema": "Deslizamientos de tierra mortales por lluvias en Perú",
+  "titulo": "Al menos 48 personas fallecieron en Perú por dos voraces deslizamientos de tierra causados por intensas lluvias",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
+   "https://es.euronews.com/2026/12/22/un-corrimiento-de-tierras-causado-por-el-nino-deja-al-menos-23-muertos-en-peru",
+   "https://www.20minutos.es/internacional/menos-23-muertos-mas-un-centenar-heridos-tras-un-deslizamiento-tierra-sur-peru_7076884_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2ab85d8b0bc9-25402939.jpeg",
+  "huella": "fc663235e34b4d35",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
