@@ -1911,5 +1911,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T15:00:10+00:00",
+  "tema": "Detienen a escritor de novela de vampiros acusado de inspirar un feminicidio en México",
+  "titulo": "Detienen en México a un escritor de novelas por presuntamente inspirar un homicidio",
+  "urls": [
+   "https://www.infobae.com/cultura/2026/12/22/insolito-detuvieron-al-autor-de-una-novela-de-vampiros-por-inspirar-un-asesinato/",
+   "https://www.eltiempo.com/mundo/mexico/hombre-recreo-escenas-de-una-novela-de-vampiros-en-un-caso-de-feminicidio-en-mexico-escritor-fue-detenido-por-presunta-apologia-del-delito-3611139"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a7477b188d.r_d.100-341-12343.png",
+  "huella": "03332e0e0e0f0b23",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
