@@ -3,29 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-15T16:46:23+00:00",
-  "tema": "Extrema derecha en Alemania anuncia la creación de una oficina de 'remigración' y deportaciones",
-  "titulo": "Gobierno regional de ultraderecha en Alemania crea oficina para gestionar deportaciones masivas",
-  "urls": [
-   "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigración-en-sajonia-anhalt/a-80230068?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.rfi.fr/es/europa/20261215-sajonia-anhalt-la-extrema-derecha-alemana-lanza-su-ofensiva-en-favor-de-la-remigraci%C3%B3n",
-   "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html",
-   "https://www.elmundo.es/internacional/2026/12/15/6b214de3e85ece45418b45b3.html",
-   "https://www.abc.es/internacional/gobierno-extrema-derecha-afd-sajoniaanhalt-anuncia-creacion-20261215134553-nt.html",
-   "https://www.20minutos.es/internacional/primer-gobierno-afd-alemania-exhibe-su-hoja-ruta-oficina-remigracion-deportaciones-aulas-divididas_7073774_0.html",
-   "https://www.eltiempo.com/mundo/europa/la-extrema-derecha-alemana-crea-una-oficina-remigracion-en-sajonia-anhalt-en-que-consiste-el-proceso-de-deportacion-masiva-3609458"
-  ],
-  "foto": "https://imagenes.elpais.com/resizer/v2/FJPKQY5QH5OAZBHEDMRLC4EJE4.jpg?auth=9beb61330727895355eec0dbaa90299792df1d2b628a0b0a25bebe82dc3937c4&width=1200",
-  "huella": "d93a2e1c34b42e62",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-15T20:24:42+00:00",
   "tema": "Brasil, México y Canadá forman alianza comercial y de seguridad frente a Trump",
   "titulo": "Brasil, Canadá y México acuerdan una nueva alianza comercial y de seguridad ante los aranceles de Estados Unidos",
@@ -1927,6 +1904,44 @@
   ],
   "figuras": [],
   "video": "https://www.facebook.com/watch/?v=4650716981839982",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T16:54:54+00:00",
+  "tema": "Supremo ratifica condena a Rubiales por el beso no consentido",
+  "titulo": "El Supremo de España ratifica la condena contra Luis Rubiales por el beso a Jenni Hermoso",
+  "urls": [
+   "https://www.france24.com/es/europa/20261222-espa%C3%B1a-el-supremo-ratifica-la-condena-a-rubiales-por-el-beso-no-consentido-a-jenni-hermoso",
+   "https://es.euronews.com/2026/12/22/luis-rubiales-pierde-tribunal-supremo-queda-condenado-firme-por-el-beso-jenni-hermoso"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/04/53/56/1200x675_cmsv2_471920e5-f987-5f57-9e0c-ea39a43f328c-10045356.jpg",
+  "huella": "d2d2c0663e9a9d9f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-22T16:59:30+00:00",
+  "tema": "Condena a prisión a médicos y personal por la muerte de Maradona",
+  "titulo": "Condenan a prisión a seis miembros del equipo médico por la muerte de Diego Maradona",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cwzdd10431qdo?at_medium=RSS&at_campaign=rss",
+   "https://www.dw.com/es/el-médico-de-cabecera-de-maradona-condenado-a-10-años-de-prisión/a-80280498?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261222-la-justicia-argentina-da-su-veredicto-sobre-las-circunstancias-de-la-muerte-de-diego-maradona",
+   "https://www.france24.com/es/video/20261222-argentina-decide-si-seis-profesionales-sanitarios-son-responsables-de-la-muerte-de-maradona",
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261222-juicio-maradona-diez-nueve-y-ocho-a%C3%B1os-de-prisi%C3%B3n-para-los-principales-acusados"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=1226452346720718",
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
