@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-15T20:24:42+00:00",
-  "tema": "Brasil, México y Canadá forman alianza comercial y de seguridad frente a Trump",
-  "titulo": "Brasil, Canadá y México acuerdan una nueva alianza comercial y de seguridad ante los aranceles de Estados Unidos",
-  "urls": [
-   "https://www.clarin.com/mundo/cumbre-g20-brasil-canada-mexico-arman-frente-comun-desafios-arancelarios-donald-trump_0_eDva9INWhX.html",
-   "https://www.clarin.com/mundo/cumbre-g20-canada-iniciara-conversaciones-libre-comercio-brasil_0_GujVXAivIJ.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/duro-golpe-contra-trump-y-mercosur-brasil-canada-y-mexico-anuncian-acuerdo-de-cooperacion-en-comercio-y-lucha-contra-el-crimen-organizado-3609516"
-  ],
-  "foto": "https://www.clarin.com/img/2026/12/15/GYvu_U63z_2000x1500__1.jpg",
-  "huella": "4853530226764349",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-15T22:23:30+00:00",
   "tema": "Agente federal de EE. UU. imputado por matar a tiros a civil en Minneapolis",
   "titulo": "Imputan por asesinato a un agente federal en Mineápolis por la muerte del enfermero Alex Pretti",
@@ -2041,6 +2022,41 @@
   ],
   "figuras": [],
   "video": "https://x.com/ZelenskyyUa/status/2135297692909687087",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T20:48:46+00:00",
+  "tema": "Detención de red de espionaje ruso en Polonia",
+  "titulo": "Detienen en Polonia a cuatro presuntos criminales contratados por servicios de inteligencia rusos",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-tusk-celebra-arresto-cuatro-polacos-supuesto-sueldo-moscu-fue-mejor-pelicula-accion-20261222174917.html",
+   "https://www.20minutos.es/internacional/tusk-celebra-arresto-cuatro-polacos-supuesto-sueldo-putin-fue-como-mejor-pelicula-accion_7076865_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/10/11/6acb8d717e9531-84780331.jpeg",
+  "huella": "3569696972b0eccc",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-22T20:53:27+00:00",
+  "tema": "Tormenta invernal masiva amenaza los viajes de Navidad en EE. UU.",
+  "titulo": "Tormenta invernal amenaza los desplazamientos de Navidad en gran parte de Estados Unidos",
+  "urls": [
+   "https://www.20minutos.es/internacional/una-gran-tormenta-puede-afectar-los-desplazamientos-casi-todo-estados-unidos-durante-navidad_7076839_0.html",
+   "https://www.infobae.com/estados-unidos/2026/12/22/viajes-de-navidad-en-eeuu-podrian-complicarse-por-una-tormenta-invernal-que-zonas-estan-bajo-alerta/"
+  ],
+  "figuras": [],
+  "video": null,
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
