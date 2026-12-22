@@ -1945,5 +1945,49 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "fecha": "2026-12-22T17:48:46+00:00",
+  "tema": "Encuentro entre Donald Trump y Gadi Eisenkot para tratar temas de Gaza e Irán",
+  "titulo": "El nuevo primer ministro de Israel viaja a Florida para reunirse con Donald Trump",
+  "urls": [
+   "https://www.dw.com/es/gadi-eisenkot-llega-a-florida-para-entrevistarse-con-donald-trump/a-80280233?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/video/20261222-luciano-zaccara-lo-que-tiene-que-hacer-eisenkot-es-recuperar-la-relaci%C3%B3n-de-israel-con-ee-uu",
+   "https://www.france24.com/es/video/20261222-trump-y-eisenkot-se-ven-por-primera-vez-con-estilos-distintos-pero-la-vista-puesta-en-gaza-e-ir%C3%A1n",
+   "https://www.france24.com/es/video/20261222-las-prioridades-de-gadi-eisenkot-en-su-primera-visita-a-estados-unidos",
+   "https://www.rfi.fr/es/oriente-medio/20261222-israel-eeuu-primer-encuentro-eisenkot-trump-con-la-situaci%C3%B3n-en-ir%C3%A1n-y-gaza-de-fondo",
+   "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
+   "https://www.abc.es/internacional/eisenkot-netanyahu-chocan-ataque-iran-abortado-traspaso-20261222164318-nt.html",
+   "https://www.20minutos.es/internacional/eisenkot-viaja-eeuu-para-tratar-fortalecimiento-seguridad-define-trump-como-mayor-amigo-israel_7076524_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/gadi-eisenkot-busca-estrechar-lazos-con-trump-en-su-primera-visita-a-estados-unidos-como-primer-ministro-de-israel-3611226"
+  ],
+  "foto": "https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1024/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
+  "huella": "4b4b4b6b696969cc",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-22T17:51:50+00:00",
+  "tema": "Ejercicios militares de EE. UU. cerca de Guantánamo en medio de tensiones con Cuba",
+  "titulo": "El Ejército de EE. UU. realiza entrenamientos militares cerca de Cuba en medio de crecientes tensiones",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-eeuu-anuncia-entrenamientos-militares-cerca-base-guantanamo-cuba-20261222182404.html",
+   "https://www.elmundo.es/internacional/2026/12/22/6b2aac73e4d4d80a608b45a3.html",
+   "https://www.abc.es/internacional/ejercito-eeuu-realiza-entrenamientos-cerca-cuba-plenas-20261222124543-nt.html",
+   "https://www.20minutos.es/internacional/eeuu-realiza-entrenamientos-militares-cerca-cuba-isla-se-prepara-para-una-posible-operacion-estadounidense_7076619_0.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/trump-moviliza-cientos-de-marines-a-guantanamo-a-pocos-kilometros-de-la-habana-en-medio-de-los-planes-militares-de-ee-uu-sobre-cuba-3611175"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 10
  }
 ]
