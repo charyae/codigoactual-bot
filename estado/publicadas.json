@@ -2007,5 +2007,42 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T19:56:50+00:00",
+  "tema": "Zelenski anuncia el uso exitoso de un nuevo misil balístico ucraniano y logra apoyo de Trump",
+  "titulo": "Volodímir Zelenski anuncia el primer ataque exitoso con el misil balístico ucraniano FP-7",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-zelenski-consigue-trump-nuevos-suministros-defensa-aerea-llamada-navidena-20261222202942.html",
+   "https://www.elmundo.es/internacional/2026/12/22/6b2a7dff21efa03c478b45be.html",
+   "https://www.clarin.com/mundo/guerra-rusia-ucrania-visperas-alto-fuego-fiestas-zelenski-celebro-estreno-misil-eficacia-100_0_FX8WYmCvmQ.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261222202942_1200.jpg",
+  "huella": "65756d492925e5e4",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-22T19:59:49+00:00",
+  "tema": "Zelenski anuncia el uso exitoso de un nuevo misil balístico ucraniano y logra apoyo de Trump",
+  "titulo": "Ucrania lanza con éxito su primer misil balístico de fabricación propia contra objetivos rusos",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-zelenski-consigue-trump-nuevos-suministros-defensa-aerea-llamada-navidena-20261222202942.html",
+   "https://www.elmundo.es/internacional/2026/12/22/6b2a7dff21efa03c478b45be.html",
+   "https://www.clarin.com/mundo/guerra-rusia-ucrania-visperas-alto-fuego-fiestas-zelenski-celebro-estreno-misil-eficacia-100_0_FX8WYmCvmQ.html"
+  ],
+  "figuras": [],
+  "video": "https://x.com/ZelenskyyUa/status/2135297692909687087",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
