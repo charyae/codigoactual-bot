@@ -2096,5 +2096,44 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T23:40:53+00:00",
+  "tema": "Bebé muere por hipotermia en Gaza mientras ONU denuncia bloqueo de ayuda",
+  "titulo": "La ONU denuncia bloqueo de ayuda mientras mueren bebés por hipotermia en Gaza",
+  "urls": [
+   "https://www.france24.com/es/video/20261222-gaza-desplazados-enfrentan-nuevos-ataques-israel%C3%ADes-la-crisis-humanitaria-se-agrava",
+   "https://www.france24.com/es/medio-oriente/20261222-en-directo-macron-se-re%C3%BAne-con-aoun-en-l%C3%ADbano-en-medio-de-las-tensiones-por-el-desarme-de-hezbol%C3%A1",
+   "https://www.eltiempo.com/mundo/medio-oriente/lluvias-en-gaza-muere-un-bebe-de-12-dias-por-hipotermia-mientras-la-onu-denuncia-que-israel-mantiene-el-bloqueo-a-la-ayuda-humanitaria-3611277"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/12/12/693bfed5488af.jpeg",
+  "huella": "c3f59c89cac8c989",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-22T23:42:49+00:00",
+  "tema": "Al menos 48 muertos por deslizamientos de tierra en Perú tras fuertes lluvias de El Niño",
+  "titulo": "Al menos 23 personas mueren por un deslizamiento de tierra en el sur de Perú",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261222-el-ni%C3%B1o-castiga-a-per%C3%BA-un-nuevo-alud-causa-23-muertos-entre-ellos-cinco-ni%C3%B1os",
+   "https://www.elmundo.es/internacional/2026/12/22/6b2aeaf1fdddffa4128b45be.html",
+   "https://www.20minutos.es/internacional/menos-23-muertos-mas-un-centenar-heridos-tras-un-deslizamiento-tierra-sur-peru_7076884_0.html",
+   "https://www.clarin.com/mundo/tragedia-peru-23-muertos-100-heridos-alud-ruta-andina_0_slvstCusXf.html"
+  ],
+  "figuras": [],
+  "video": "https://www.tiktok.com/@jorgenievas449/video/7722269878102560021",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
