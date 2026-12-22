@@ -3,49 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-15T01:51:28+00:00",
-  "tema": "Delcy Rodríguez anuncia indulto presidencial a más de mil personas vinculadas a violencia política en Venezuela",
-  "titulo": "Delcy Rodríguez anuncia un indulto presidencial para más de 1.000 personas en Venezuela",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261214-delcy-rodr%C3%ADguez-anuncia-indultos-para-m%C3%A1s-de-1-000-detenidos-en-venezuela",
-   "https://www.europapress.es/internacional/noticia-delcy-rodriguez-firma-indulto-presidencial-mas-1000-procesados-condenados-violencia-politica-venezuela-20261215005101.html",
-   "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
-   "https://www.abc.es/internacional/delcy-rodriguez-autoriza-1200-indultos-personas-vinculadas-20261215003109-nt.html",
-   "https://www.eltiempo.com/mundo/venezuela/delcy-rodriguez-anuncia-indulto-a-mas-de-mil-personas-en-venezuela-procesadas-o-condenadas-por-violencia-politica-por-el-regimen-3609354"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261215005101_1200_v2.jpg",
-  "huella": "3b3332b327071616",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-15T01:53:57+00:00",
-  "tema": "Delcy Rodríguez anuncia indulto presidencial a más de mil personas vinculadas a violencia política en Venezuela",
-  "titulo": "Venezuela otorga un indulto presidencial a más de 1.000 personas vinculadas al conflicto político",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261214-delcy-rodr%C3%ADguez-anuncia-indultos-para-m%C3%A1s-de-1-000-detenidos-en-venezuela",
-   "https://www.europapress.es/internacional/noticia-delcy-rodriguez-firma-indulto-presidencial-mas-1000-procesados-condenados-violencia-politica-venezuela-20261215005101.html",
-   "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
-   "https://www.abc.es/internacional/delcy-rodriguez-autoriza-1200-indultos-personas-vinculadas-20261215003109-nt.html",
-   "https://www.eltiempo.com/mundo/venezuela/delcy-rodriguez-anuncia-indulto-a-mas-de-mil-personas-en-venezuela-procesadas-o-condenadas-por-violencia-politica-por-el-regimen-3609354"
-  ],
-  "figuras": [],
-  "video": "https://x.com/delcyrodriguezv/status/2132622425955434875",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-15T03:51:45+00:00",
   "tema": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua",
   "titulo": "Colombia rompe relaciones con Cuba y Nicaragua y expulsa a sus diplomáticos en 24 horas",
@@ -1910,5 +1867,48 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T02:09:27+00:00",
+  "tema": "Trump invita a mandatarios latinoamericanos a cena cumbre en Mar-a-Lago",
+  "titulo": "Trump convoca a los presidentes del Escudo de las Américas a una cena en Florida",
+  "urls": [
+   "https://www.abc.es/internacional/trump-invita-presidentes-latinoamericanos-cena-maralago-diciembre-20261222024819-nt.html",
+   "https://www.infobae.com/republica-dominicana/2026/12/22/los-presidentes-de-panama-y-republica-dominicana-asistiran-a-la-reunion-del-escudo-de-las-americas-en-florida/",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/el-bloque-escudo-de-las-americas-se-reunira-el-proximo-martes-29-de-diciembre-en-estados-unidos-segun-el-presidente-de-ecuador-daniel-noboa-3611001"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/22/1521952680-kgbC--1200x630@diario_abc.jpg",
+  "huella": "362464e49292d292",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-22T02:11:29+00:00",
+  "tema": "Crisis en la ONU: eligen a Catherine Pollard como secretaria general interina por falta de acuerdo",
+  "titulo": "El Consejo de Seguridad recomienda a Catherine Pollard como secretaria general interina de la ONU",
+  "urls": [
+   "https://www.dw.com/es/propuesta-catherine-pollard-como-secretaria-general-interina-de-la-onu/a-80273221?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/video/20261222-qu%C3%A9-ha-impedido-alcanzar-un-consenso-en-la-onu-para-elegir-al-sucesor-de-ant%C3%B3nio-guterres",
+   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261221-catherine-pollard-una-guyanesa-recomendada-como-secretaria-general-interina-por-el-consejo-de-seguridad-de-la-onu",
+   "https://www.europapress.es/internacional/noticia-consejo-seguridad-recomienda-catherine-pollard-secretaria-general-interina-onu-20261221224435.html",
+   "https://www.abc.es/internacional/onu-designa-catherine-pollard-jefa-interina-tras-20261221221542-nt.html",
+   "https://www.20minutos.es/internacional/consejo-seguridad-onu-elige-catherine-pollard-como-secretaria-general-interina-durante-dos-meses_7076437_0.html",
+   "https://www.infobae.com/america/2026/12/21/crisis-inedita-en-la-onu-ante-la-ausencia-de-un-acuerdo-politico-el-consejo-de-seguridad-nombro-a-una-secretaria-general-interina/",
+   "https://www.clarin.com/mundo/consejo-seguridad-onu-recomienda-catherine-pollard-secretaria-general-interina-falta-acuerdo_0_Qfi5HBgj1i.html",
+   "https://www.eltiempo.com/mundo/quien-es-catherine-pollard-la-primera-mujer-que-podria-conducir-la-onu-y-asumir-una-transicion-inedita-ante-la-falta-de-acuerdo-entre-las-potencias-3611053"
+  ],
+  "figuras": [],
+  "video": "https://www.europapress.es/internacional/noticia-consejo-seguridad-recomienda-catherine-pollard-secretaria-general-interina-onu-20261221224435.html",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
