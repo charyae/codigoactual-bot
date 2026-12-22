@@ -1,23 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-15T22:23:30+00:00",
-  "tema": "Agente federal de EE. UU. imputado por matar a tiros a civil en Minneapolis",
-  "titulo": "Imputan por asesinato a un agente federal en Mineápolis por la muerte del enfermero Alex Pretti",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-imputado-agente-federal-matar-tiros-civil-alex-pretti-redadas-migratorias-minneapolis-20261215214559.html",
-   "https://www.elmundo.es/internacional/2026/12/15/6b21a9ebe9cf4abe558b458e.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261215214559_1200.jpg",
-  "huella": "de1e1e379b1b9755",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -2077,6 +2059,41 @@
   "huella": "fc663235e34b4d35",
   "figuras": [],
   "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T22:44:50+00:00",
+  "tema": "Latinoamericanos deportados por el gobierno de Trump denuncian pesadilla tras ser enviados a África",
+  "titulo": "EE. UU. ha deportado a más de 200 migrantes latinoamericanos a la República Centroafricana",
+  "urls": [
+   "https://www.france24.com/es/%C3%A1frica/20261222-deportados-por-trump-a-rep%C3%BAblica-centroafricana-la-pesadilla-sin-fin-de-los-latinoamericanos",
+   "https://www.clarin.com/mundo/miedo-pesadilla-latinoamericanos-expulsados-donald-trump-enviados-africa_0_aFhYRTbVBl.html"
+  ],
+  "foto": "https://s.france24.com/media/display/83720fa4-fdf6-11f1-a790-c96e65c7c051/w:1024/p:16x9/82118d13a809c006ab59421b633da68bf74bea0c.jpg",
+  "huella": "d2d8478e4a0a2c2f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-22T22:50:43+00:00",
+  "tema": "Latinoamericanos deportados por el gobierno de Trump denuncian pesadilla tras ser enviados a África",
+  "titulo": "Deportados por el gobierno de Donald Trump a República Centroafricana denuncian pesadilla y abandono",
+  "urls": [
+   "https://www.france24.com/es/%C3%A1frica/20261222-deportados-por-trump-a-rep%C3%BAblica-centroafricana-la-pesadilla-sin-fin-de-los-latinoamericanos",
+   "https://www.clarin.com/mundo/miedo-pesadilla-latinoamericanos-expulsados-donald-trump-enviados-africa_0_aFhYRTbVBl.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
  }
