@@ -1875,5 +1875,40 @@
   "video": null,
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T01:08:22+00:00",
+  "tema": "Contaminación minera en el río Mapocho desata alerta ambiental y protestas en Chile",
+  "titulo": "El presidente de Chile exige tras vertidos en el río Mapocho",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261222-el-vertido-contaminante-sobre-el-r%C3%ADo-mapocho-que-mantiene-en-jaque-la-industria-minera-de-chile",
+   "https://www.clarin.com/mundo/chile-jose-antonio-kast-califico-maxima-gravedad-contaminacion-rio-mapocho-pidio-sancionar-empresa-anglo-american_0_rgFF2XKyJG.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/21/_ACpZvsYe_2000x1500__1.jpg",
+  "huella": "7b93abb7274c0f1a",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-22T01:14:06+00:00",
+  "tema": "Contaminación minera en el río Mapocho desata alerta ambiental y protestas en Chile",
+  "titulo": "Presidente chileno exige sanciones severas a Anglo American tras vertidos en el río Mapocho",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261222-el-vertido-contaminante-sobre-el-r%C3%ADo-mapocho-que-mantiene-en-jaque-la-industria-minera-de-chile",
+   "https://www.clarin.com/mundo/chile-jose-antonio-kast-califico-maxima-gravedad-contaminacion-rio-mapocho-pidio-sancionar-empresa-anglo-american_0_rgFF2XKyJG.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
