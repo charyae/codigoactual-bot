@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-15T03:51:45+00:00",
-  "tema": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua",
-  "titulo": "Colombia rompe relaciones con Cuba y Nicaragua y expulsa a sus diplomáticos en 24 horas",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua"
-  ],
-  "foto": "https://s.france24.com/media/display/9701be3e-f82e-11f1-ba18-a9ed2c28c102/w:1024/p:16x9/d0fdeb585bf1097b0d3385c94b6582490e269603.jpg",
-  "huella": "1222abe8646063c9",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-15T14:57:54+00:00",
   "tema": "Irán inicia operación marítima y ordena atacar buques de EE. UU.",
   "titulo": "Irán ordena atacar buques de guerra estadounidenses que se acerquen a sus embarcaciones",
@@ -1910,5 +1892,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T14:05:12+00:00",
+  "tema": "Escalada de violencia en Irak tras ataque con dron y muertes de iraníes",
+  "titulo": "Irán acusa a Estados Unidos por ataque con dron en Irak que dejó cuatro muertos",
+  "urls": [
+   "https://www.dw.com/es/un-comandante-de-kataeb-hezbolá-muere-en-ataque-con-dron-en-irak/a-80273395?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-iran-acusa-eeuu-ataque-terrorista-vehiculo-irak-mato-cuatro-personas-incluidos-tres-iranies-20261222101915.html",
+   "https://www.europapress.es/internacional/noticia-iran-promete-dolorosa-venganza-precipitados-asesinatos-irak-20261222091228.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261222101915_1200.jpg",
+  "huella": "333919c91965ce4c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
