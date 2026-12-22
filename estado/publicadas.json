@@ -3,41 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-15T14:57:54+00:00",
-  "tema": "Irán inicia operación marítima y ordena atacar buques de EE. UU.",
-  "titulo": "Irán ordena atacar buques de guerra estadounidenses que se acerquen a sus embarcaciones",
-  "urls": [
-   "https://es.euronews.com/2026/12/15/iran-anuncia-el-inicio-de-una-operacion-para-romper-el-bloqueo-maritimo-de-eeuu",
-   "https://www.eltiempo.com/mundo/medio-oriente/iran-ordena-atacar-buques-de-guerra-de-estados-unidos-que-se-acerquen-a-sus-naves-y-empieza-a-romper-el-bloqueo-naval-es-solo-el-comienzo-3609389"
-  ],
-  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/07/14/6a56b5263922d.r_d.635-388-10000.jpeg",
-  "huella": "0f17170b1b0d3433",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-15T15:12:36+00:00",
-  "tema": "Irán inicia operación marítima y ordena atacar buques de EE. UU.",
-  "titulo": "Irán anuncia ofensiva para romper el bloqueo naval de Estados Unidos y ordena atacar buques",
-  "urls": [
-   "https://es.euronews.com/2026/12/15/iran-anuncia-el-inicio-de-una-operacion-para-romper-el-bloqueo-maritimo-de-eeuu",
-   "https://www.eltiempo.com/mundo/medio-oriente/iran-ordena-atacar-buques-de-guerra-de-estados-unidos-que-se-acerquen-a-sus-naves-y-empieza-a-romper-el-bloqueo-naval-es-solo-el-comienzo-3609389"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-15T16:46:23+00:00",
   "tema": "Extrema derecha en Alemania anuncia la creación de una oficina de 'remigración' y deportaciones",
   "titulo": "Gobierno regional de ultraderecha en Alemania crea oficina para gestionar deportaciones masivas",
@@ -1929,5 +1894,41 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-22T15:57:30+00:00",
+  "tema": "Trump moviliza marines a Guantánamo ante posibles planes militares contra Cuba",
+  "titulo": "Senador demócrata advierte que una invasión a Cuba sería una invitación al desastre",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
+   "https://www.abc.es/internacional/ejercito-eeuu-realiza-entrenamientos-cerca-cuba-plenas-20261222124543-nt.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/trump-moviliza-cientos-de-marines-a-guantanamo-a-pocos-kilometros-de-la-habana-en-medio-de-los-planes-militares-de-ee-uu-sobre-cuba-3611175"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/22/1511970264-kxKC--1200x630@diario_abc.jpg",
+  "huella": "bb2727b3313838b2",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-22T16:00:52+00:00",
+  "tema": "Irán promete venganza tras ataque en Irak que dejó muertos iraníes",
+  "titulo": "Irán acusa a Estados Unidos de ataque terrorista que dejó cuatro muertos en Irak",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-iran-acusa-eeuu-ataque-terrorista-vehiculo-irak-mato-cuatro-personas-incluidos-tres-iranies-20261222101915.html",
+   "https://www.europapress.es/internacional/noticia-iran-promete-dolorosa-venganza-precipitados-asesinatos-irak-20261222091228.html"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=4650716981839982",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
