@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-16T01:22:52+00:00",
-  "tema": "Denuncias de presos muertos y enterrados en fosas comunes en cárceles de El Salvador",
-  "titulo": "Denuncian que reclusos muertos en cárceles de El Salvador fueron enterrados en fosas comunes",
-  "urls": [
-   "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias",
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261215-presos-en-c%C3%A1rceles-de-bukele-terminaron-en-fosas-comunes-revela-afp",
-   "https://www.clarin.com/mundo/fosas-comunes-signos-violencia-muertos-carceles-nayib-bukele-salvador_0_W74srwvAnA.html"
-  ],
-  "foto": "https://www.clarin.com/img/2023/03/05/FK5DhNYjS_2000x1500__1.jpg",
-  "huella": "4bcc8bc9c8484048",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-16T02:51:36+00:00",
   "tema": "Indulto masivo de presos en Cuba por Navidad",
   "titulo": "Gobierno de Cuba anuncia el indulto de 709 presos por Navidad tras comunicación con el Vaticano",
@@ -2133,6 +2114,43 @@
   "huella": "ccc66020282a0e4c",
   "figuras": [],
   "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-23T02:12:43+00:00",
+  "tema": "Masivo ataque ruso con misiles balísticos contra Kiev y Zaporiyia",
+  "titulo": "Rusia ataca Kiev y Zaporiyia con misiles y bombas antes del alto el fuego navideño",
+  "urls": [
+   "https://www.dw.com/es/rusia-ataca-kiev-con-misiles-balísticos-y-bombardea-zaporiyia/a-80282699?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-ucrania-denuncia-seis-muertos-nueve-heridos-ataque-ruso-zaporiyia-20261222213710.html",
+   "https://www.clarin.com/mundo/rusia-ataca-kiev-misiles-balisticos-bombardea-zaporiyia_0_3HcHi2nTHo.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/22/4r81_MbgT_2000x1500__1.jpg",
+  "huella": "271c9e9a8fa42c32",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-23T02:14:50+00:00",
+  "tema": "Masivo ataque ruso con misiles balísticos contra Kiev y Zaporiyia",
+  "titulo": "Ataques rusos con misiles y bombas dejan seis muertos en Ucrania antes de tregua",
+  "urls": [
+   "https://www.dw.com/es/rusia-ataca-kiev-con-misiles-balísticos-y-bombardea-zaporiyia/a-80282699?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-ucrania-denuncia-seis-muertos-nueve-heridos-ataque-ruso-zaporiyia-20261222213710.html",
+   "https://www.clarin.com/mundo/rusia-ataca-kiev-misiles-balisticos-bombardea-zaporiyia_0_3HcHi2nTHo.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
  }
