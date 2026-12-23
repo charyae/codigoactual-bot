@@ -2163,5 +2163,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-23T20:46:19+00:00",
+  "tema": "Tensión militar e inteligencia de EE. UU. detecta chips en drones de Irán",
+  "titulo": "Nvidia alquilará sus chips de inteligencia artificial para evitar el contrabando hacia China e Irán",
+  "urls": [
+   "https://www.france24.com/es/video/20261223-nyt-asegura-que-inteligencia-de-ee-uu-encontr%C3%B3-chips-de-nvidia-en-drones-de-ir%C3%A1n",
+   "https://es.euronews.com/2026/12/23/nvidia-mantendra-la-propiedad-de-sus-chips-de-ia-en-ventas-dudosas-segun-huang"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/02/00/58/1200x675_cmsv2_3a606cec-ea71-5a59-918f-246b224398ac-10020058.jpg",
+  "huella": "8d0f2d0d8d8bc9d9",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
