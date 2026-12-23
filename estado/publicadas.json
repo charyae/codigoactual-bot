@@ -3,27 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-16T02:51:36+00:00",
-  "tema": "Indulto masivo de presos en Cuba por Navidad",
-  "titulo": "Gobierno de Cuba anuncia el indulto de 709 presos por Navidad tras comunicación con el Vaticano",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
-   "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html",
-   "https://www.abc.es/internacional/cuba-anuncia-indulto-709-presos-motivo-navidad-20261216015940-nt.html",
-   "https://www.20minutos.es/internacional/gobierno-cuba-anuncia-indulto-709-presos-con-motivo-navidad_7074008_0.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/gobierno-de-cuba-anuncio-que-indultara-a-mas-de-700-presos-con-motivo-de-festividades-de-navidad-la-decision-fue-comunicada-al-papa-leon-xiv-3609670"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/84664deb99c47464978c4274aa210ef0/crop/0x130/2856x2034/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17973849371494.jpg",
-  "huella": "e6464782c293284a",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-16T14:58:14+00:00",
   "tema": "CEO de Nvidia admite relaciones extramaritales cuestionado bajo juramento",
   "titulo": "CEO de Nvidia admite relaciones con mujeres extranjeras tras ser cuestionado por el Congreso",
@@ -2153,5 +2132,40 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-23T03:00:48+00:00",
+  "tema": "Miles de personas huyen de Carrefour en Haití por violencia",
+  "titulo": "Ms de 30 mil personas huyen de Carrefour en Haití por la violencia de pandillas",
+  "urls": [
+   "https://www.france24.com/es/video/20261223-hait%C3%AD-m%C3%A1s-de-30-000-personas-huyen-de-carrefour-por-la-violencia-de-las-pandillas",
+   "https://www.infobae.com/el-salvador/2026/12/21/la-tactica-que-miles-de-familias-en-carrefour-usaron-para-escapar-de-las-bandas-armadas-en-haiti/"
+  ],
+  "foto": "https://s.france24.com/media/display/344ee30c-fe78-11f1-8609-216aed18483f/w:1024/p:16x9/ES-20261222-180602-180734-CS.jpg",
+  "huella": "5e5b956e77ada2b1",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-23T03:04:29+00:00",
+  "tema": "Miles de personas huyen de Carrefour en Haití por violencia",
+  "titulo": "Más de 30 mil personas huyen por la violencia de las pandillas en Carrefour, Haití",
+  "urls": [
+   "https://www.france24.com/es/video/20261223-hait%C3%AD-m%C3%A1s-de-30-000-personas-huyen-de-carrefour-por-la-violencia-de-las-pandillas",
+   "https://www.infobae.com/el-salvador/2026/12/21/la-tactica-que-miles-de-familias-en-carrefour-usaron-para-escapar-de-las-bandas-armadas-en-haiti/"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=1698018855281437",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
