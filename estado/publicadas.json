@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-16T18:49:21+00:00",
-  "tema": "Tres soldados salvadoreños mueren tras enfrentamiento con pandillas en Haití",
-  "titulo": "Tres militares salvadoreños murieron y otros dos resultaron heridos tras enfrentamiento con pandillas en Haití",
-  "urls": [
-   "https://www.france24.com/es/video/20261216-mueren-tres-soldados-salvadore%C3%B1os-en-un-enfrentamiento-con-pandillas-en-hait%C3%AD",
-   "https://www.infobae.com/el-salvador/2026/12/16/estos-son-los-tres-salvadorenos-fallecidos-en-haiti-tras-enfrentamiento-con-pandilleros/"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/V56NBZ2QCFBGLPL646IE4LRZUU.jpg?auth=247233fcc742951ba6b71be53c912721b446a23af536db1fbcd3cc835cf4c5a7&smart=true&width=1200&height=630&quality=85",
-  "huella": "01160454d4d4151a",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-16T19:43:39+00:00",
   "tema": "Cinco muertos y más de veinte intoxicados en Kenia por comer carne de hipopótamo infectada con ántrax",
   "titulo": "Mueren cinco personas en Kenia tras consumir carne de hipopótamo infectada con ántrax",
@@ -2152,5 +2134,48 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-23T18:55:55+00:00",
+  "tema": "Francia adelanta las elecciones presidenciales de 2027 para evitar coincidir con el Primero de Mayo",
+  "titulo": "Francia adelanta las elecciones presidenciales de 2027 para evitar las protestas del Primero de Mayo",
+  "urls": [
+   "https://www.dw.com/es/francia-adelanta-una-semana-las-elecciones-para-evitar-el-1º-de-mayo/a-80289693?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/francia/20261223-francia-adelanta-las-presidenciales-de-2027-para-evitar-coincidir-con-el-1-de-mayo",
+   "https://www.rfi.fr/es/europa/20261223-francia-adelanta-la-celebraci%C3%B3n-de-sus-elecciones-presidenciales-de-2027",
+   "https://elpais.com/internacional/2026-12-23/francia-adelanta-una-semana-las-presidenciales-para-que-no-coincidan-con-el-primero-de-mayo.html",
+   "https://www.elmundo.es/internacional/2026/12/23/6b2bf02921efa0756e8b4588.html",
+   "https://www.20minutos.es/internacional/francia-adelanta-una-semana-sus-elecciones-presidenciales-primera-vuelta-sera-11-abril-segunda-25_7077299_0.html",
+   "https://www.clarin.com/mundo/inedita-decision-francia-cambiaron-fechas-elecciones-presidenciales-2027-ola-criticas_0_ZxGxI6JRHI.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/ID5YA5RPCVL7ND5B2FRUUHUROY.jpg?auth=00be86b0b6d84f1fbeeb507efa71b96bed1acea26fcb8580b89e09d4d0150d82&width=1200",
+  "huella": "9999999cb4bc3c91",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 6
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-23T19:02:56+00:00",
+  "tema": "Cayetana Álvarez de Toledo asume como presidenta del Congreso de España con apoyo de PP y Vox",
+  "titulo": "España constituye su nuevo Congreso con Cayetana Álvarez de Toledo como presidenta",
+  "urls": [
+   "https://www.france24.com/es/europa/20261223-espa%C3%B1a-conforma-el-nuevo-poder-legislativo-con-el-pp-y-vox-a-la-cabeza",
+   "https://www.france24.com/es/video/20261223-informe-desde-madrid-cayetana-%C3%A1lvarez-de-toledo-es-la-nueva-presidenta-del-congreso-de-espa%C3%B1a",
+   "https://www.rfi.fr/es/europa/20261223-pp-y-vox-protagonizan-la-constituci%C3%B3n-de-las-cortes-espa%C3%B1olas-a-semanas-de-la-investidura-de-feij%C3%B3o",
+   "https://www.clarin.com/mundo/parlamento-espana-inicia-nueva-medio-tensiones-partido-popular-vox_0_eFBI7ovpMw.html",
+   "https://www.clarin.com/mundo/espanola-argentina-francesa-cayetana-alvarez-toledo-nueva-presidenta-congreso-espana_0_yX1CxvMiqT.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
