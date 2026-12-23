@@ -1,23 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-16T00:24:10+00:00",
-  "tema": "Rusia y Ucrania ejecutan masivo canje de más de 3.000 prisioneros de guerra",
-  "titulo": "Rusia y Ucrania inician histórico canje de prisioneros con la entrega de los primeros mil combatientes",
-  "urls": [
-   "https://www.dw.com/es/rusia-y-ucrania-concretan-primera-fase-de-intercambio-de-prisioneros/a-80234527?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/europa/20261215-rusia-y-ucrania-inician-el-mayor-intercambio-de-prisioneros-de-guerra-con-3-404-capturados",
-   "https://www.europapress.es/internacional/noticia-rusia-ucrania-comienzan-gran-canje-prisioneros-entrega-primeros-1000-combatientes-20261215163416.html"
-  ],
-  "figuras": [],
-  "video": "https://www.facebook.com/watch/?v=1516654060329757",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -2133,6 +2115,24 @@
   "figuras": [],
   "video": "https://www.tiktok.com/@jorgenievas449/video/7722269878102560021",
   "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-23T01:11:46+00:00",
+  "tema": "Corea del Norte amenaza con atacar Japón por rearme militar",
+  "titulo": "Corea del Norte amenaza con atacar a Japón por su fortalecimiento militar",
+  "urls": [
+   "https://www.dw.com/es/corea-del-norte-amenaza-atacar-japón-por-su-fortalecimiento-militar/a-80282675?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.eltiempo.com/mundo/asia/corea-del-norte-amenaza-con-atacar-japon-por-el-fortalecimiento-de-sus-capacidades-militares-y-designa-nuevos-objetivos-prioritarios-3611344"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/10/13/6ace2188cb51e.jpeg",
+  "huella": "ccc66020282a0e4c",
+  "figuras": [],
+  "video": null,
   "carril": "ambos",
   "viral": 9
  }
