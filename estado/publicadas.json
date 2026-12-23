@@ -3,27 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-16T17:40:30+00:00",
-  "tema": "Ataque aéreo de Israel mata a tres cascos azules de la ONU en Siria",
-  "titulo": "Un ataque con artillería de Israel en Siria deja dos cascos azules muertos",
-  "urls": [
-   "https://www.dw.com/es/dos-muertos-en-ataque-por-error-de-israel-contra-puesto-de-la-onu/a-80244539?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-ejercito-israeli-confirma-bombardeo-accidente-instalacion-onu-siria-20261216160326.html",
-   "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html",
-   "https://www.abc.es/internacional/dos-muertos-ataque-error-ejercito-israel-instalaciones-20261216163059-nt.html",
-   "https://www.20minutos.es/internacional/israel-ataca-accidentalmente-una-instalacion-onu-siria-prensa-israeli-apunta-dos-cascos-azules-muertos_7074380_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/dfc55273b3dd8dbad46000ba210c04b4/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17974374630668.jpg",
-  "huella": "270bdbb2f2a24f13",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-16T18:49:21+00:00",
   "tema": "Tres soldados salvadoreños mueren tras enfrentamiento con pandillas en Haití",
   "titulo": "Tres militares salvadoreños murieron y otros dos resultaron heridos tras enfrentamiento con pandillas en Haití",
@@ -2150,6 +2129,27 @@
   "figuras": [],
   "video": null,
   "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-23T17:53:01+00:00",
+  "tema": "PP y Vox conforman la directiva de las Cortes españolas y nombran a Cayetana Álvarez de Toledo",
+  "titulo": "Cayetana Álvarez de Toledo asume la presidencia del Congreso de España con apoyo de Vox",
+  "urls": [
+   "https://www.france24.com/es/europa/20261223-espa%C3%B1a-conforma-el-nuevo-poder-legislativo-con-el-pp-y-vox-a-la-cabeza",
+   "https://www.france24.com/es/video/20261223-informe-desde-madrid-cayetana-%C3%A1lvarez-de-toledo-es-la-nueva-presidenta-del-congreso-de-espa%C3%B1a",
+   "https://www.rfi.fr/es/europa/20261223-pp-y-vox-protagonizan-la-constituci%C3%B3n-de-las-cortes-espa%C3%B1olas-a-semanas-de-la-investidura-de-feij%C3%B3o",
+   "https://www.clarin.com/mundo/espanola-argentina-francesa-cayetana-alvarez-toledo-nueva-presidenta-congreso-espana_0_yX1CxvMiqT.html",
+   "https://www.clarin.com/mundo/hispano-argentina-cayetana-alvarez-toledo-elegida-presidenta-congreso-espanol_0_y3yh8xDDe9.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/23/AkxOCHwwG_2000x1500__1.jpg",
+  "huella": "d29292d25157522b",
+  "figuras": [],
+  "video": null,
   "carril": "ambos",
   "viral": 8
  }
