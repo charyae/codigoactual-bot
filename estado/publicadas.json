@@ -3,45 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-16T20:46:52+00:00",
-  "tema": "Trump presiona a Zelenski para negociar la paz y convocar elecciones en Ucrania",
-  "titulo": "Donald Trump afirma que Zelenski no quiere la paz y le exige convocar elecciones en Ucrania",
-  "urls": [
-   "https://es.euronews.com/2026/12/16/euronews-hoy-las-noticias-del-miercoles-16-de-diciembre-de-2026-trump-aumenta-la-presion-s",
-   "https://www.abc.es/internacional/trump-g20-grandes-logros-culpando-zelenski-guerra-20261216023016-nt.html",
-   "https://www.20minutos.es/internacional/trump-exige-zelenski-convocar-elecciones-ucrania-defiende-su-relacion-con-putin-hacen-falta-dos-para-bailar-un-tango_7074333_0.html",
-   "https://www.20minutos.es/internacional/macron-arropa-zelenski-frente-trump-con-nuevas-ayudas-militares-un-escudo-antimisiles-para-ucrania_7074316_0.html"
-  ],
-  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/16/1521705060-klCD--1200x630@diario_abc.jpg",
-  "huella": "2d66535159591111",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-16T20:50:53+00:00",
-  "tema": "Trump presiona a Zelenski para negociar la paz y convocar elecciones en Ucrania",
-  "titulo": "Donald Trump exige elecciones a Zelenski y cuestiona su postura de paz tras el G20",
-  "urls": [
-   "https://es.euronews.com/2026/12/16/euronews-hoy-las-noticias-del-miercoles-16-de-diciembre-de-2026-trump-aumenta-la-presion-s",
-   "https://www.abc.es/internacional/trump-g20-grandes-logros-culpando-zelenski-guerra-20261216023016-nt.html",
-   "https://www.20minutos.es/internacional/trump-exige-zelenski-convocar-elecciones-ucrania-defiende-su-relacion-con-putin-hacen-falta-dos-para-bailar-un-tango_7074333_0.html",
-   "https://www.20minutos.es/internacional/macron-arropa-zelenski-frente-trump-con-nuevas-ayudas-militares-un-escudo-antimisiles-para-ucrania_7074316_0.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-16T21:44:03+00:00",
   "tema": "Indultos masivos y excarcelaciones en Venezuela",
   "titulo": "Tras excarcelaciones masivas en Venezuela, quedan menos de 100 presos políticos en cárceles",
@@ -2179,6 +2140,25 @@
   "huella": "8d0f2d0d8d8bc9d9",
   "figuras": [],
   "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-23T21:47:46+00:00",
+  "tema": "Fallece a los 96 años la legendaria figura de Hollywood Clint Eastwood, ícono mundial del cine.",
+  "titulo": "El legendario actor y director estadounidense Clint Eastwood falleció a los 96 años de edad.",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cqwyy90ddew4o?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/video/20261223-adi%C3%B3s-a-una-de-las-leyendas-de-hollywood-falleci%C3%B3-clint-eastwood-a-los-96-a%C3%B1os",
+   "https://www.france24.com/es/video/20261223-an%C3%A1lisis-clint-eastwood-una-vida-de-actuaci%C3%B3n-direcci%C3%B3n-y-pol%C3%ADtica",
+   "https://www.france24.com/es/cultura/20261223-en-im%C3%A1genes-del-vaquero-solitario-al-antih%C3%A9roe-legendario-clint-eastwood-en-diez-papeles-clave"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
  }
