@@ -3,41 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-16T19:43:39+00:00",
-  "tema": "Cinco muertos y más de veinte intoxicados en Kenia por comer carne de hipopótamo infectada con ántrax",
-  "titulo": "Mueren cinco personas en Kenia tras consumir carne de hipopótamo infectada con ántrax",
-  "urls": [
-   "https://www.abc.es/internacional/cinco-muertos-despues-comer-carne-hipopotamo-contaminada-20261216183327-nt.html",
-   "https://www.20minutos.es/internacional/cinco-muertos-23-hospitalizados-tras-consumir-carne-hipopotamo-infectada-con-antrax-kenia_7074411_0.html"
-  ],
-  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/16/1521690118-kvFH--1200x630@diario_abc.jpg",
-  "huella": "bcb8b2f2f2b3f1f0",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-16T19:47:56+00:00",
-  "tema": "Cinco muertos y más de veinte intoxicados en Kenia por comer carne de hipopótamo infectada con ántrax",
-  "titulo": "Al menos cinco personas murieron en Kenia tras consumir carne de hipopótamo infectada con ántrax",
-  "urls": [
-   "https://www.abc.es/internacional/cinco-muertos-despues-comer-carne-hipopotamo-contaminada-20261216183327-nt.html",
-   "https://www.20minutos.es/internacional/cinco-muertos-23-hospitalizados-tras-consumir-carne-hipopotamo-infectada-con-antrax-kenia_7074411_0.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-16T20:46:52+00:00",
   "tema": "Trump presiona a Zelenski para negociar la paz y convocar elecciones en Ucrania",
   "titulo": "Donald Trump afirma que Zelenski no quiere la paz y le exige convocar elecciones en Ucrania",
@@ -2177,5 +2142,26 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-23T19:52:52+00:00",
+  "tema": "Tensión en Líbano: protestas de Hezbolá y quema de árbol de Navidad",
+  "titulo": "Simpatizantes de Hezbolá bloquean vías en Beirut y queman un árbol navideño durante protestas",
+  "urls": [
+   "https://www.dw.com/es/bloqueos-de-calles-en-beirut-por-protestas-de-seguidores-de-hezbolá/a-80286121?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/medio-oriente/20261223-l%C3%ADbano-hezbol%C3%A1-sigue-protestando-en-las-calles-contra-la-orden-del-gobierno-de-entregar-las-armas",
+   "https://es.euronews.com/2026/12/23/gobierno-libanes-condena-quema-arbol-navidad-bloqueos-hezbola-beirut",
+   "https://es.euronews.com/2026/12/23/iran-respalda-hezbola-ante-amenazas-israel-por-creciente-escalada-politica-calles-libano",
+   "https://www.europapress.es/internacional/noticia-israel-confirma-bombardeo-contra-instalacion-hezbola-usada-fabricar-misiles-libano-20261223123629.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/04/58/29/1200x675_cmsv2_cb15c1c8-dc1e-57e1-a4a8-193208f2f33b-10045829.jpg",
+  "huella": "072f3a6662474e4e",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
