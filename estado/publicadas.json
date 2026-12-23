@@ -3,41 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-16T16:45:34+00:00",
-  "tema": "Ola de ciberataques paraliza supermercados en Australia y Nueva Zelanda pide almacenar efectivo y comida",
-  "titulo": "Supermercados Woolworths suspenden ventas en línea tras masivo robo de datos en Australia",
-  "urls": [
-   "https://www.clarin.com/mundo/ciberataques-mayor-cadena-supermercados-australia-suspendio-ventas-online-masivo-robo-datos-clientes_0_jg8aktMhlL.html",
-   "https://www.eltiempo.com/mundo/mas-regiones/que-hay-detras-de-la-ola-de-ciberataques-que-golpea-australia-claves-de-los-incidentes-que-elevan-las-alarmas-sobre-la-inteligencia-artificial-3609612"
-  ],
-  "foto": "https://www.clarin.com/img/2026/12/16/RxWDI0e86_2000x1500__1.jpg",
-  "huella": "010103318a466d52",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-16T16:53:30+00:00",
-  "tema": "Ola de ciberataques paraliza supermercados en Australia y Nueva Zelanda pide almacenar efectivo y comida",
-  "titulo": "Una ola de ciberataques en Australia compromete los datos de millones de personas en servicios esenciales",
-  "urls": [
-   "https://www.clarin.com/mundo/ciberataques-mayor-cadena-supermercados-australia-suspendio-ventas-online-masivo-robo-datos-clientes_0_jg8aktMhlL.html",
-   "https://www.eltiempo.com/mundo/mas-regiones/que-hay-detras-de-la-ola-de-ciberataques-que-golpea-australia-claves-de-los-incidentes-que-elevan-las-alarmas-sobre-la-inteligencia-artificial-3609612"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-16T17:40:30+00:00",
   "tema": "Ataque aéreo de Israel mata a tres cascos azules de la ONU en Siria",
   "titulo": "Un ataque con artillería de Israel en Siria deja dos cascos azules muertos",
@@ -2150,5 +2115,42 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-23T17:01:18+00:00",
+  "tema": "Finlandia derriba un dron en su frontera en plena tensión con Rusia",
+  "titulo": "Fuerza Aérea de Finlandia derriba un dron sospechoso tras violar el espacio aéreo",
+  "urls": [
+   "https://es.euronews.com/2026/12/23/finlandia-derriba-dron-sospechoso-centro-pais-plena-tension-fronteriza-ucrania",
+   "https://www.europapress.es/internacional/noticia-fuerza-aerea-finlandia-derriba-dron-incursion-espacio-aereo-20261223142345.html",
+   "https://elpais.com/internacional/2026-12-23/finlandia-derriba-una-aeronave-no-tripulada-que-habia-entrado-en-el-pais-por-la-frontera-con-rusia.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/04/63/72/1200x675_cmsv2_d658329f-eaf7-5c7c-88d8-69de6f5d9807-10046372.jpg",
+  "huella": "66e663c2c5e7e2e2",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-23T17:13:54+00:00",
+  "tema": "Finlandia derriba un dron en su frontera en plena tensión con Rusia",
+  "titulo": "La Fuerza Aérea de Finlandia derriba por primera vez un dron sospechoso proveniente de la frontera con Rusia",
+  "urls": [
+   "https://es.euronews.com/2026/12/23/finlandia-derriba-dron-sospechoso-centro-pais-plena-tension-fronteriza-ucrania",
+   "https://www.europapress.es/internacional/noticia-fuerza-aerea-finlandia-derriba-dron-incursion-espacio-aereo-20261223142345.html",
+   "https://elpais.com/internacional/2026-12-23/finlandia-derriba-una-aeronave-no-tripulada-que-habia-entrado-en-el-pais-por-la-frontera-con-rusia.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
