@@ -3,42 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-16T14:58:14+00:00",
-  "tema": "CEO de Nvidia admite relaciones extramaritales cuestionado bajo juramento",
-  "titulo": "CEO de Nvidia admite relaciones con mujeres extranjeras tras ser cuestionado por el Congreso",
-  "urls": [
-   "https://www.dw.com/es/ceo-de-nvidia-admite-más-relaciones-con-mujeres-extranjeras-según-nyt/a-80238250?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.abc.es/internacional/jensen-huang-relaciones-sexuales-mujeres-extranjeras-pese-20261216025809-nt.html"
-  ],
-  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/16/1521498841-k5pD--1200x630@diario_abc.jpg",
-  "huella": "9b968d4d9f5e4c9c",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-16T15:48:48+00:00",
-  "tema": "Hallan 18 muertos en mina colapsada en India",
-  "titulo": "Suman 18 muertos y cerca de 40 desaparecidos tras explosión en una mina de India",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/16/6b222e16e4d4d83c5d8b4571.html",
-   "https://www.20minutos.es/internacional/recuperan-mas-cuerpos-mina-india-donde-ya-hay-18-muertos-decenas-siguen-atrapados-tras-mas-60-horas_7074015_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/e24efc2db6094ea62f309f6880e66111/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17974025760904.jpg",
-  "huella": "b87795ad2d2ebefc",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-16T16:45:34+00:00",
   "tema": "Ola de ciberataques paraliza supermercados en Australia y Nueva Zelanda pide almacenar efectivo y comida",
   "titulo": "Supermercados Woolworths suspenden ventas en línea tras masivo robo de datos en Australia",
@@ -2167,5 +2131,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-23T15:54:07+00:00",
+  "tema": "Muere Clint Eastwood, legendario mito del cine mundial",
+  "titulo": "El reconocido actor y director Clint Eastwood fallece a los 96 años de edad",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/ckyvvylyzn4lo?at_medium=RSS&at_campaign=rss",
+   "https://www.rfi.fr/es/cultura/20261223-muere-clint-eastwood-uno-de-los-%C3%BAltimos-grandes-mitos-del-cine-mundial",
+   "https://www.infobae.com/cultura/2026/12/23/el-legado-de-clint-eastwood-un-cine-que-eligio-la-incomodidad-por-sobre-la-leyenda/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/LA7ODDWJCFBKRMJDGL55QLK72U.png?auth=4698d4ca13781d9678df7e8e23be82733fa3534f8ae234d14d1dd06fe44d9f62&smart=true&width=1200&height=630&quality=85",
+  "huella": "9e848456d5ccddd9",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
