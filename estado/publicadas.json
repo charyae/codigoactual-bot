@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-17T01:58:59+00:00",
-  "tema": "Congreso de Argentina aprueba la reforma electoral de Milei y elimina las primarias PASO",
-  "titulo": "Congreso de Argentina aprueba la reforma electoral de Milei que elimina las primarias",
-  "urls": [
-   "https://www.france24.com/es/video/20261217-informe-desde-buenos-aires-milei-logra-aprobar-su-reforma-electoral",
-   "https://www.abc.es/internacional/congreso-aprueba-reforma-electoral-milei-argentina-queda-20261216232818-nt.html"
-  ],
-  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/16/1521692237-kWZG-U66056156218oyV-1200x630@diario_abc.jpg",
-  "huella": "093133abc9494948",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-17T02:54:45+00:00",
   "tema": "Cuba se prepara ante una posible intervención militar de EE. UU. mientras Brasil ofrece mediación",
   "titulo": "Gobierno de Cuba se prepara ante una posible acción militar de Estados Unidos",
@@ -2119,5 +2101,42 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-24T02:13:55+00:00",
+  "tema": "Dramático rescate de mineros atrapados por inundación en Bolivia",
+  "titulo": "Rescatan con vida a 26 mineros atrapados tras inundación en yacimiento de Bolivia",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html",
+   "https://www.infobae.com/america/america-latina/2026/12/24/militares-y-policias-rescataron-a-26-mineros-atrapados-en-la-mina-inundada-por-una-riada-en-bolivia/",
+   "https://www.clarin.com/mundo/dramatico-rescate-bolivia-buscan-salvar-30-mineros-atrapados-temporal-dejo-7-muertos_0_mm30d3oT7x.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/b10d887d8b194e1ed16672d68caf297d/crop/118x17/1446x903/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/24/17980695357971.jpg",
+  "huella": "6046753879f0f070",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-24T02:16:36+00:00",
+  "tema": "Dramático rescate de mineros atrapados por inundación en Bolivia",
+  "titulo": "Rescatan a 26 mineros con vida tras quedar atrapados en una mina inundada en Bolivia",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html",
+   "https://www.infobae.com/america/america-latina/2026/12/24/militares-y-policias-rescataron-a-26-mineros-atrapados-en-la-mina-inundada-por-una-riada-en-bolivia/",
+   "https://www.clarin.com/mundo/dramatico-rescate-bolivia-buscan-salvar-30-mineros-atrapados-temporal-dejo-7-muertos_0_mm30d3oT7x.html"
+  ],
+  "figuras": [],
+  "video": "https://www.infobae.com/america/america-latina/2026/12/24/militares-y-policias-rescataron-a-26-mineros-atrapados-en-la-mina-inundada-por-una-riada-en-bolivia/",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
