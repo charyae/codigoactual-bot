@@ -2158,5 +2158,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-24T16:52:15+00:00",
+  "tema": "Seis muertos y varios heridos por impacto de rayo en pleno partido de fútbol en Sudáfrica",
+  "titulo": "Tragedia en Sudáfrica: caída de un rayo deja seis muertos durante un partido de fútbol",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/24/6b2ce9acfdddfff61e8b457c.html",
+   "https://www.20minutos.es/internacional/mueren-seis-personas-otras-16-resultan-heridas-por-un-rayo-durante-un-partido-futbol-sudafrica_7077508_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/ba06285f3879a2c4662be414a312a9db/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/24/17981054976294.jpg",
+  "huella": "fefbe74e4d54ccfc",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
