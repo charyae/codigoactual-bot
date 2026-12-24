@@ -1,24 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-17T20:45:08+00:00",
-  "tema": "El Senado de Filipinas destituye e inhabilita a la vicepresidenta Sara Duterte",
-  "titulo": "Senado de Filipinas destituye e inhabilita a la vicepresidenta Sara Duterte por enriquecimiento ilícito",
-  "urls": [
-   "https://www.dw.com/es/filipinas-senado-destituye-e-inhabilita-a-vicepresidenta-sara-duterte/a-80248008?maca=spa-rss-sp-all-1122-rdf",
-   "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html",
-   "https://www.elmundo.es/internacional/2026/12/17/6b23d40ffc6c83792c8b45dc.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/1d536eb6b5023694f76635fbb5aeb31f/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975100038856.jpg",
-  "huella": "245853535434b3d1",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -2138,5 +2119,42 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-24T21:42:02+00:00",
+  "tema": "Potente tormenta invernal en EE. UU. provoca cancelaciones masivas de vuelos y apagones en Nochebuena",
+  "titulo": "Una potente tormenta invernal golpea a Estados Unidos y complica los viajes de Navidad",
+  "urls": [
+   "https://www.20minutos.es/internacional/una-tormenta-invernal-complica-los-desplazamientos-eeuu-plena-navidad-retrasos-cancelaciones-miles-vuelos_7077653_0.html",
+   "https://www.clarin.com/mundo/feroz-temporal-azota-estados-unidos-previa-navidad-400-vuelos-cancelados-244000-personas-luz_0_2YzRB0jMTv.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/alerta-de-riesgo-por-potente-tormenta-invernal-amenaza-con-complicar-los-viajes-navidenos-en-estados-unidos-3611737"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d39f6781f5.png",
+  "huella": "a161c9c9cbc3c7e5",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-24T21:46:36+00:00",
+  "tema": "Potente tormenta invernal en EE. UU. provoca cancelaciones masivas de vuelos y apagones en Nochebuena",
+  "titulo": "Una potente tormenta invernal paraliza miles de vuelos y deja sin luz a miles en Estados Unidos",
+  "urls": [
+   "https://www.20minutos.es/internacional/una-tormenta-invernal-complica-los-desplazamientos-eeuu-plena-navidad-retrasos-cancelaciones-miles-vuelos_7077653_0.html",
+   "https://www.clarin.com/mundo/feroz-temporal-azota-estados-unidos-previa-navidad-400-vuelos-cancelados-244000-personas-luz_0_2YzRB0jMTv.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/alerta-de-riesgo-por-potente-tormenta-invernal-amenaza-con-complicar-los-viajes-navidenos-en-estados-unidos-3611737"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
