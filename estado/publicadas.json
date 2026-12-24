@@ -2144,5 +2144,40 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-24T19:48:45+00:00",
+  "tema": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por violar la privacidad ciudadana",
+  "titulo": "Un tribunal ordena prohibir en Países Bajos la venta de los lentes inteligentes de Meta",
+  "urls": [
+   "https://www.dw.com/es/países-bajos-prohíbe-la-venta-de-los-lentes-inteligentes-de-meta/a-80293184?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.20minutos.es/internacional/paises-bajos-prohibe-las-gafas-meta-por-vulnerar-privacidad-ya-no-nos-podemos-comportar-con-espontaneidad-antes_7077583_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2d120512e3f0-76426951.jpeg",
+  "huella": "b6976767696961a9",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-24T19:53:51+00:00",
+  "tema": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por violar la privacidad ciudadana",
+  "titulo": "Tribunal de Países Bajos prohíbe la venta de lentes inteligentes de Meta por riesgos a privacidad",
+  "urls": [
+   "https://www.dw.com/es/países-bajos-prohíbe-la-venta-de-los-lentes-inteligentes-de-meta/a-80293184?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.20minutos.es/internacional/paises-bajos-prohibe-las-gafas-meta-por-vulnerar-privacidad-ya-no-nos-podemos-comportar-con-espontaneidad-antes_7077583_0.html"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=1191626523233308",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
