@@ -3,43 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-17T02:54:45+00:00",
-  "tema": "Cuba se prepara ante una posible intervención militar de EE. UU. mientras Brasil ofrece mediación",
-  "titulo": "Gobierno de Cuba se prepara ante una posible acción militar de Estados Unidos",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/17/6b22df6521efa02c298b4572.html",
-   "https://www.abc.es/internacional/brasil-ofrece-eeuu-acoger-jerarcas-regimen-cubano-20261216174626-nt.html",
-   "https://www.infobae.com/cuba/2026/12/17/vicecanciller-cubano-afirma-que-la-habana-se-prepara-ante-una-posible-accion-militar-estadounidense/",
-   "https://www.clarin.com/mundo/afirman-estados-unidos-comenzado-tomar-control-partes-vitales-economia-cuba_0_xmfoV4Psam.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/ff71d9b0cbe9fef2593a0803a394c487/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17974480647823.jpg",
-  "huella": "415634d4d2c3636b",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-17T02:56:57+00:00",
-  "tema": "Trump y Xi Jinping acuerdan inesperada cooperación en semiconductores tras cumbre en Miami",
-  "titulo": "Donald Trump y Xi Jinping acuerdan cooperar en comercio de semiconductores tras reunión",
-  "urls": [
-   "https://www.abc.es/internacional/cortejo-trump-miami-cierra-ofrecimiento-enviar-chips-20261216173839-nt.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-xi-jinping-muestran-su-sintonia-y-acuerdan-cooperar-en-los-semiconductores-durante-encuentro-en-miami-3609886"
-  ],
-  "figuras": [],
-  "video": "https://x.com/porquetendencia/status/2133184597588615566",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-17T14:03:18+00:00",
   "tema": "Trump veta ley de transparencia sobre archivos de Jeffrey Epstein",
   "titulo": "Donald Trump veta ley que exigía publicar más archivos sobre el caso Jeffrey Epstein",
@@ -2138,5 +2101,26 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-24T03:02:38+00:00",
+  "tema": "Catástrofe ambiental en Chile por vertido tóxico en el río Mapocho y clausura de mina",
+  "titulo": "Gobierno de Chile clausura mina Los Bronces tras vertido tóxico en el río Mapocho",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c65yy5nexkxpo?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261224-anglo-american-la-minera-que-encara-la-justicia-y-la-ira-en-chile-por-el-desastre-ambiental-de-mapocho",
+   "https://www.france24.com/es/video/20261224-chile-clausura-la-mina-los-bronces-de-anglo-american-tras-los-vertidos-en-el-r%C3%ADo-mapocho",
+   "https://www.clarin.com/mundo/chile-cierra-mina-anglo-american-vertido-toxico-rio-mapocho-cumpla-medidas-seguridad_0_eEgKM5Ihgh.html",
+   "https://www.clarin.com/mundo/chile-presidente-kast-echo-jefe-petrolera-estatal-chilena-nexos-minera-contamino-rio-mapocho_0_GrxqpgHznQ.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/23/tkxNsL_lr_1200x630__1.jpg",
+  "huella": "47a7f1e607515507",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
  }
 ]
