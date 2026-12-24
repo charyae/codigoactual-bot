@@ -2,48 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-16T23:39:37+00:00",
-  "tema": "El Consejo de Seguridad fracasa en elegir al sucesor de Guterres en la ONU",
-  "titulo": "El Consejo de Seguridad fracasa de nuevo y la ONU se encamina a un líder interino",
-  "urls": [
-   "https://www.dw.com/es/consejo-de-seguridad-fracasa-de-nuevo-en-elegir-sucesor-de-guterres/a-80246178?maca=spa-rss-sp-all-1122-rdf",
-   "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
-   "https://www.elmundo.es/internacional/2026/12/16/6b230d54fc6c83f3518b45a1.html",
-   "https://www.elmundo.es/internacional/2026/12/16/6b22fbd2e9cf4a28038b458a.html",
-   "https://www.abc.es/internacional/consejo-seguridad-onu-vota-desbloquear-nombramiento-nuevo-20261216225450-nt.html",
-   "https://www.20minutos.es/internacional/consejo-seguridad-onu-vuelve-fracasar-eleccion-sucesor-guterres-dos-semanas-su-marcha_7074532_0.html",
-   "https://www.infobae.com/america/2026/12/16/tras-once-votaciones-consecutivas-el-consejo-de-seguridad-fracaso-en-su-intento-de-designar-al-nuevo-secretario-general-de-la-onu/",
-   "https://www.eltiempo.com/mundo/la-onu-ante-el-riesgo-de-quedarse-sin-secretario-general-que-pasa-si-el-consejo-de-seguridad-no-alcanza-un-acuerdo-antes-del-31-de-diciembre-3609769"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/b3ea4920a4476e9c7bf8f4aa8ec63726/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17974595359425.jpg",
-  "huella": "494f4f4d6d34b193",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 6
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-17T01:06:30+00:00",
-  "tema": "Revelan que El Salvador admitió ante EE. UU. haber encarcelado a decenas de miles de personas sin pruebas",
-  "titulo": "Un cable diplomático revela que El Salvador admitió detenciones sin pruebas en su plan antipandillas",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/17/6b22c71ee4d4d8af348b457f.html",
-   "https://www.clarin.com/mundo/guerra-antipandillas-revelan-salvador-admitio-eeuu-encarcelo-decenas-miles-personas-pruebas_0_nXE7LYocp7.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/fbf024d646280b99b46507eb6a8ed7ce/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/16/17974463221402.jpg",
-  "huella": "94c7164a494782d2",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
   "ig_img": true,
   "fecha": "2026-12-17T01:58:59+00:00",
   "tema": "Congreso de Argentina aprueba la reforma electoral de Milei y elimina las primarias PASO",
@@ -2139,6 +2097,24 @@
   ],
   "foto": "https://www.infobae.com/resizer/v2/WO5PN7YQBJHZRJ3M33NHPCLCPM.jpg?auth=79d11471324ec265b1da6281061f9832d8343e65def1d076118c596cb70d7ebe&smart=true&width=1200&height=630&quality=85",
   "huella": "849491d151471714",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-24T01:10:51+00:00",
+  "tema": "Juez frena plan de deportación masiva de refugiados somalíes ordenado por Trump",
+  "titulo": "Un juez suspende temporalmente el plan de deportación de miles de refugiados somalíes en EE. UU.",
+  "urls": [
+   "https://www.dw.com/es/juez-frena-plan-de-trump-para-deportar-unos-4-400-refugiados-somalíes/a-80290286?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.20minutos.es/internacional/un-juez-bloquea-expulsion-miles-refugiados-somalies-ordenada-por-trump_7077403_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2c329b68d6c0-96921349.jpeg",
+  "huella": "d373323ab2322323",
   "figuras": [],
   "video": null,
   "carril": "ambos",
