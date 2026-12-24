@@ -3,26 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-17T23:38:02+00:00",
-  "tema": "Audiencia en NY: Jueza evalúa inmunidad de Nicolás Maduro tras su detención",
-  "titulo": "La jueza Analisa Torres evaluará la inmunidad soberana de Nicolás Maduro y Cilia Flores en Nueva York",
-  "urls": [
-   "https://www.france24.com/es/video/20261217-informe-desde-nueva-york-termina-quinta-audiencia-de-maduro-y-flores-primera-con-jueza-torres",
-   "https://www.abc.es/internacional/maduro-comparece-ante-nueva-jueza-nueva-york-20261217214249-nt.html",
-   "https://www.20minutos.es/internacional/jueza-caso-nicolas-maduro-se-muestra-esceptica-sobre-su-inmunidad-eeuu-no-reconocerle-como-presidente_7074977_0.html",
-   "https://www.eltiempo.com/mundo/venezuela/audiencia-de-nicolas-maduro-y-cilia-flores-en-nueva-york-nueva-jueza-concluye-la-sesion-sin-pronunciarse-sobre-la-solicitud-de-inmunidad-3610058"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b2420ed6b5073-36098164.jpeg",
-  "huella": "a7e7154d8fd733e1",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-18T01:06:18+00:00",
   "tema": "Cristina Kirchner recibe beneficios en su prisión domiciliaria",
   "titulo": "La Justicia de Argentina ordena retirar la tobillera electrónica a la expresidenta Cristina Kirchner",
@@ -2108,6 +2088,42 @@
    "https://www.abc.es/internacional/trump-mantiene-incognita-sobre-intervencion-militar-cuba-20261224203715-nt.html",
    "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html",
    "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-trump-volvio-a-hablar-sobre-posible-intervencion-de-ee-uu-en-cuba-y-rebajo-expectativas-de-operacion-porque-la-isla-no-tiene-petroleo-3611834"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-24T23:41:51+00:00",
+  "tema": "EE. UU. revoca visados a políticos guatemaltecos por corrupción",
+  "titulo": "Estados Unidos revoca visados a 20 políticos guatemaltecos por vínculos con narcotráfico",
+  "urls": [
+   "https://es.euronews.com/2026/12/24/eeuu-revoca-o-deniega-los-visados-de-20-politicos-guatemaltecos",
+   "https://www.infobae.com/guatemala/2026/12/24/landau-reafirma-la-dureza-de-estados-unidos-sobre-las-visas-retiradas-a-20-politicos-guatemaltecos-mientras-los-senalados-responden/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/THIKEVT2MNCLDK5PNHRF6KBAE4.JPG?auth=123305df553dae01e4810dddcefab93e0db9d9334617919deed3631cfd29d590&smart=true&width=1200&height=630&quality=85",
+  "huella": "054505859191b1b3",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-24T23:44:44+00:00",
+  "tema": "Ataque suicida en funeral en Pakistán deja decenas de víctimas",
+  "titulo": "Atentado suicida durante un funeral en Pakistán deja al menos 27 muertos",
+  "urls": [
+   "https://www.rfi.fr/es/oriente-medio/20261224-pakist%C3%A1n-un-atentado-suicida-se-cobra-m%C3%A1s-de-20-v%C3%ADctimas-mortales",
+   "https://es.euronews.com/2026/12/24/suicida-mata-menos-27-personas-hiere-otras-37-durante-funeral-noroeste-pakistan",
+   "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html"
   ],
   "figuras": [],
   "video": null,
