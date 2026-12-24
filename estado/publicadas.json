@@ -2122,5 +2122,48 @@
   "video": null,
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-24T14:03:54+00:00",
+  "tema": "Tregua navideña en Ucrania se tambalea entre acusaciones de violaciones y ataques",
+  "titulo": "Ucrania y Rusia inician una frágil tregua navideña entre acusaciones de ataques y violaciones al acuerdo",
+  "urls": [
+   "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/europa/20261224-la-ue-y-los-l%C3%ADderes-europeos-respaldan-el-llamamiento-de-ucrania-a-una-tregua-continua-hasta-el-8-de-enero",
+   "https://www.rfi.fr/es/europa/20261224-ante-una-fr%C3%A1gil-tregua-navide%C3%B1a-los-ucranianos-prefieren-mantener-la-prudencia",
+   "https://www.europapress.es/internacional/noticia-ue-varios-paises-europeos-aplauden-tregua-navidena-ucrania-abogan-avanzar-paz-mas-permanente-20261224103101.html",
+   "https://www.europapress.es/internacional/noticia-zelenski-habla-muertos-ataques-rusos-linea-frente-pese-tregua-navidena-20261224134945.html",
+   "https://www.elmundo.es/internacional/2026/12/24/6b2cf7b7fdddff183b8b457c.html",
+   "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html",
+   "https://www.20minutos.es/internacional/tregua-navidena-ucrania-arranca-con-menos-combates-denuncias-incumplimiento-por-parte-rusia_7077524_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/24/ucrania-y-los-lideres-de-europa-pidieron-a-rusia-que-prorrogue-la-tregua-mientras-se-mantiene-un-fragil-alto-el-fuego/"
+  ],
+  "foto": "https://s.france24.com/media/display/c3becd58-fed8-11f1-8135-93f4f5b28d02/w:1024/p:16x9/2026-12-23T123929Z-792971432-RC2ODPA325ZO-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+  "huella": "a4e6e8e0315999ea",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-24T14:07:06+00:00",
+  "tema": "Autobús se queda sin frenos y cae por barranco en Chiapas dejando trágico saldo",
+  "titulo": "Al menos 13 muertos en México tras caer un autobús por un barranco en Chiapas",
+  "urls": [
+   "https://www.20minutos.es/internacional/menos-trece-muertos-diez-heridos-tras-precipitarse-un-autobus-por-un-barranco-estado-mexicano-chiapas_7077428_0.html",
+   "https://www.clarin.com/mundo/micro-quedo-frenos-chofer-intento-chocar-muro-detenerlo-igual-cayo-barranco-11-muertos_0_9tyWj6Ug1o.html"
+  ],
+  "figuras": [],
+  "video": "https://x.com/SofiGarciaMX/status/2135848084370235730",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
