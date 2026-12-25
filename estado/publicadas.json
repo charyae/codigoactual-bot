@@ -2122,5 +2122,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-25T21:41:18+00:00",
+  "tema": "Brutal ataque en Francia: hombre lanza a dos bebés por el balcón",
+  "titulo": "Detienen al presunto autor de arrojar a dos bebés por una ventana en Francia",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/25/6b2e5f5ae9cf4a3f148b4589.html",
+   "https://www.20minutos.es/internacional/un-hombre-tira-por-balcon-las-dos-bebes-su-expareja-francia-una-ha-fallecido-otra-esta-muy-grave_7077792_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/2d50c95c1133c23255cc4a75f4f00556/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/25/17982013796949.jpg",
+  "huella": "79593939393b3fda",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
