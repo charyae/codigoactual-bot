@@ -2147,5 +2147,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-25T19:45:23+00:00",
+  "tema": "Brote de ébola en el Congo roza los 7.000 muertos",
+  "titulo": "Brote de ébola en República Democrática del Congo roza los 7.000 fallecidos confirmados",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html",
+   "https://www.20minutos.es/internacional/brote-ebola-congo-roza-los-7-000-muertos-union-africana-llama-no-bajar-guardia_7077779_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261225113744_1200.jpg",
+  "huella": "0f4f496c6c6c6c0c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
