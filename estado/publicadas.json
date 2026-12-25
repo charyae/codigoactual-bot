@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-18T01:06:18+00:00",
-  "tema": "Cristina Kirchner recibe beneficios en su prisión domiciliaria",
-  "titulo": "La Justicia de Argentina ordena retirar la tobillera electrónica a la expresidenta Cristina Kirchner",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/17/6b24617ae9cf4a72418b4591.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/ordenan-retirar-tobillera-electronica-a-cristina-kirchner-estos-son-los-cambios-en-las-restricciones-que-debera-cumplir-la-expresidenta-de-argentina-3610146"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/1a1bcb217a8c2f6973cd1ddc865e3b06/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/17/17975460741701.jpg",
-  "huella": "d7ebcbcbe9f1cdcd",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-18T14:01:17+00:00",
   "tema": "Ataque ucraniano corta tráfico en puente de Crimea",
   "titulo": "Rusia reporta nuevo ataque ucraniano contra el estratégico puente de Crimea",
@@ -2130,5 +2112,25 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-25T01:13:44+00:00",
+  "tema": "Navidad en La Guaira tras terremotos",
+  "titulo": "Un estudio estimó casi 35.000 muertos por el doble terremoto ocurrido en Venezuela",
+  "urls": [
+   "https://www.france24.com/es/video/20261224-as%C3%AD-es-la-situaci%C3%B3n-en-la-guaira-seis-meses-despu%C3%A9s-del-doblete-s%C3%ADsmico-en-venezuela",
+   "https://www.france24.com/es/video/20261224-informe-desde-caracas-contin%C3%BAa-la-crisis-en-la-guaira-seis-meses-despu%C3%A9s-del-doble-terremoto",
+   "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
+   "https://es.euronews.com/2026/12/24/estudio-estima-terremotos-venezuela-pudieron-causar-casi-35000-muertos"
+  ],
+  "foto": "https://www.clarin.com/img/2026/10/01/7PT7kjCiM_2000x1500__1.jpg",
+  "huella": "0f039b6d2d4b0f0f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
  }
 ]
