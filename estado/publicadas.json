@@ -2152,5 +2152,49 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-25T13:59:41+00:00",
+  "tema": "Finlandia y la OTAN confirman que el objeto derribado en su espacio aéreo era un misil ruso de crucero",
+  "titulo": "Finlandia denuncia la incursión de un misil de crucero ruso derribado en su territorio",
+  "urls": [
+   "https://www.france24.com/es/europa/20261225-en-directo-el-jefe-de-la-otan-califica-la-violaci%C3%B3n-del-espacio-a%C3%A9reo-de-finlandia-de-peligrosa",
+   "https://www.europapress.es/internacional/noticia-finlandia-identifica-incursion-23-diciembre-posible-misil-crucero-ruso-kh-101-20261225124719.html",
+   "https://www.europapress.es/internacional/noticia-finlandia-ue-condena-incursion-presunto-misil-ruso-finlandia-nueva-temeridad-moscu-20261225134421.html",
+   "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+   "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html",
+   "https://www.20minutos.es/internacional/finlandia-identifica-incursion-23-diciembre-como-un-posible-misil-crucero-ruso-kh-101_7077715_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/25/finlandia-identifico-que-el-objeto-derribado-en-su-territorio-como-un-posible-misil-de-crucero-ruso-kh-101/"
+  ],
+  "foto": "https://s.france24.com/media/display/80061f0a-ee73-11f1-ad6e-bb901a9e300d/w:1024/p:16x9/AP26336578306401.jpg",
+  "huella": "130b0b5979783949",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-25T14:02:36+00:00",
+  "tema": "El papa León XIV denuncia en su bendición Urbi et Orbi el sufrimiento de niños en Gaza, Ucrania y Sudán",
+  "titulo": "El papa León XIV denuncia en su mensaje de Navidad el sufrimiento infantil en Ucrania, Gaza y Sudán",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+   "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
+   "https://www.20minutos.es/internacional/papa-dice-misa-navidad-que-raiz-las-guerras-es-desprecio-persona_7077693_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/25/el-papa-leon-xiv-celebra-la-misa-de-navidad-desde-el-vaticano/",
+   "https://www.vaticannews.va/es/papa/news/2026-12/mensaje-urbi-et-orbi-leon-xiv-despertar-de-las-conciencias.html",
+   "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-misa-de-navidad-basilica-vaticana.html"
+  ],
+  "figuras": [],
+  "video": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
