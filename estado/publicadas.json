@@ -2151,5 +2151,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-25T17:45:19+00:00",
+  "tema": "Nueva serie de Harry Potter desata polémica y llamados a boicot entre millones de seguidores",
+  "titulo": "HBO Max estrena la nueva serie de Harry Potter con un elenco renovado y mayor tecnología",
+  "urls": [
+   "https://www.rfi.fr/es/cultura/20261225-harry-potter-ver-la-serie-o-boicotear-el-rompecabezas-de-los-fans",
+   "https://www.infobae.com/cultura/2026/12/25/harry-potter-y-la-piedra-filosofal-llega-con-un-elenco-renovado-su-historia-ampliada-y-nueva-recursos-tecnologicos-de-animacion/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/WP5KP2RMXZFH3GHH4YYLUEQ5QA.jpg?auth=8c275c48f8fe0aed59709e0ede972a3b7f78a91a37272722ae7b74949f0be11e&smart=true&width=1920&height=1080",
+  "huella": "7e7a6e6e6e6f6d6d",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
