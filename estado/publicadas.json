@@ -3,44 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-18T21:40:41+00:00",
-  "tema": "Condena a más de 35 años de prisión a Luigi Mangione por el asesinato del CEO de UnitedHealthcare",
-  "titulo": "Luigi Mangione es condenado a 35 años de prisión por el asesinato del directivo Brian Thompson",
-  "urls": [
-   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261218-luigi-mangione-es-condenado-a-m%C3%A1s-de-35-a%C3%B1os-de-prisi%C3%B3n-por-el-asesinato-del-ceo-de-unitedhealthcare",
-   "https://www.france24.com/es/video/20261218-mangione-enfrenta-sentencia-por-el-presunto-asesinato-del-ceo-de-unitedhealthcare-en-ee-uu",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/atencion-luigi-mangione-el-joven-de-28-anos-que-asesino-al-ceo-de-unitedhealthcare-fue-condenado-a-35-anos-de-carcel-3610393"
-  ],
-  "foto": "https://s.france24.com/media/display/7c01e76c-fafe-11f1-83a6-216aed18483f/w:1024/p:16x9/ES-20261218-084046-084244-CS.jpg",
-  "huella": "4baca5c58dadacb3",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-18T22:38:52+00:00",
-  "tema": "Venezuela excarcela a cientos de presos políticos e indultados",
-  "titulo": "Venezuela publica lista oficial de 1.007 personas indultadas tras excarcelaciones masivas",
-  "urls": [
-   "https://www.dw.com/es/cuba-y-venezuela-¿qué-hay-detrás-de-la-liberación-de-presos/a-80264872?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-foro-penal-confirma-puesta-libertad-238-personas-indulto-anunciado-rodriguez-20261218173316.html",
-   "https://www.20minutos.es/internacional/gobierno-venezuela-publica-lista-oficial-las-1-007-personas-indultadas_7075580_0.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261218173316_1200.jpg",
-  "huella": "e2d2299db4787923",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-18T23:33:58+00:00",
   "tema": "Rumanía confirma el impacto de un dron en un petrolero dentro de sus aguas en el mar Negro",
   "titulo": "Un dron impacta contra un petrolero en aguas territoriales de Rumania este viernes",
@@ -2140,5 +2102,38 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-25T22:45:02+00:00",
+  "tema": "Derrumbe de edificio deshabitado en La Habana Vieja retumba en plena Navidad",
+  "titulo": "El derrumbe de un antiguo hotel en La Habana Vieja no dejó heridos ni fallecidos",
+  "urls": [
+   "https://www.infobae.com/cuba/2026/12/25/el-derrumbe-de-un-edificio-abandonado-sacude-la-habana-vieja-sin-dejar-heridos-ni-victimas-mortales/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/DNDAQZKJVNBMZDZEZBG7TSR4OY.jpg?auth=a09045e6f1e7fd9e8f47f574d7732a5da5db0e4c4280effe87acb3c389ce43d5&smart=true&width=1200&height=630&quality=85",
+  "huella": "b198999b9b979716",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 6
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-25T22:47:39+00:00",
+  "tema": "Derrumbe de edificio deshabitado en La Habana Vieja retumba en plena Navidad",
+  "titulo": "Derrumbe de un edificio abandonado en La Habana genera alarma en Navidad sin dejar víctimas",
+  "urls": [
+   "https://www.infobae.com/cuba/2026/12/25/el-derrumbe-de-un-edificio-abandonado-sacude-la-habana-vieja-sin-dejar-heridos-ni-victimas-mortales/"
+  ],
+  "figuras": [],
+  "video": "https://www.infobae.com/cuba/2026/12/25/el-derrumbe-de-un-edificio-abandonado-sacude-la-habana-vieja-sin-dejar-heridos-ni-victimas-mortales/",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 6
  }
 ]
