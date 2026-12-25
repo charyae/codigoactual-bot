@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-18T14:53:43+00:00",
-  "tema": "Dos reclusos protagonizan fuga de película en Bélgica serrando barrotes y usando sábanas",
-  "titulo": "Dos reclusos escapan de una prisión en Bélgica tras serrar los barrotes y descender con sábanas",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/18/6b251162fdddffa2508b4589.html",
-   "https://www.20minutos.es/internacional/dos-reclusos-protagonizan-una-fuga-pelicula-belgica-escapan-prision-tras-serrar-los-barrotes-bajar-con-sabanas-atadas_7075277_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/8fb3c0c0cbbe90a9ba6c8ae8b06b9898/crop/0x0/736x491/f/webp/assets/multimedia/imagenes/2026/12/18/17975920474000.jpg",
-  "huella": "e3239ec4626e4a97",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-18T15:46:28+00:00",
   "tema": "Indignación en EE. UU. tras liberación de menor acusada por crimen del chef chino",
   "titulo": "Jueza ordena liberar bajo supervisión a adolescente implicada en el homicidio de un chef chino en Nueva York",
@@ -2171,5 +2153,22 @@
   "video": null,
   "carril": "ambos",
   "viral": 4
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-25T15:47:09+00:00",
+  "tema": "Apagón masivo en Venezuela deja sin luz la Nochebuena",
+  "titulo": "Un extenso apagón deja a oscuras a al menos nueve estados de Venezuela en Nochebuena",
+  "urls": [
+   "https://www.eltiempo.com/mundo/venezuela/venezuela-sufrio-apagon-en-plena-nochebuena-y-varios-estados-se-quedaron-sin-luz-para-navidad-por-que-3611880"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/25/6b2e8352f37a9.png",
+  "huella": "0000090b03161604",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
