@@ -3,43 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-18T15:46:28+00:00",
-  "tema": "Indignación en EE. UU. tras liberación de menor acusada por crimen del chef chino",
-  "titulo": "Jueza ordena liberar bajo supervisión a adolescente implicada en el homicidio de un chef chino en Nueva York",
-  "urls": [
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261218-eeuu-el-funeral-de-un-chef-chino-asesinado-en-el-metro-reaviva-el-debate-sobre-el-racismo-contra-los-asi%C3%A1ticos",
-   "https://www.20minutos.es/internacional/liberan-menor-15-anos-acusada-agresion-chef-chino-asesinado-nueva-york_7075077_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/juez-ordena-libertad-de-la-menor-de-15-anos-acusada-con-la-agresion-y-muerte-de-jacky-liang-3610309"
-  ],
-  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c2ebda5ebc.r_d.1283-952-0.jpeg",
-  "huella": "aeaea8a467190d4e",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-18T16:45:11+00:00",
-  "tema": "Máxima alerta en Francia y 70.000 agentes desplegados ante riesgo de insurrección",
-  "titulo": "Francia desplegará a 70 mil agentes por temor a una insurrección en protestas",
-  "urls": [
-   "https://www.rfi.fr/es/francia/20261218-francia-movilizar%C3%A1-a-70-000-agentes-frente-a-las-protestas-del-s%C3%A1bado-contra-la-carest%C3%ADa",
-   "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/64a0be9a82bb4112cebfacb2e887795a/f/webp/assets/multimedia/imagenes/2026/12/18/17976015025131.jpg",
-  "huella": "31636393f3fbf973",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-18T17:45:49+00:00",
   "tema": "Alemania avanza en la propuesta para estudiar la ilegalización del partido opositor AfD",
   "titulo": "Alemania aprueba crear grupo de trabajo para estudiar la posible ilegalización de AfD",
@@ -2170,5 +2133,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-25T16:49:48+00:00",
+  "tema": "Israel ejecuta nuevos ataques en el sur de Líbano para destruir túneles de Hezbolá",
+  "titulo": "Israel ataca el sur de Líbano y afirma haber destruido cinco túneles subterráneos de Hezbolá",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-israel-anuncia-nuevos-ataques-contra-sur-libano-destruir-cinco-tuneles-hezbola-20261225143023.html",
+   "https://www.20minutos.es/internacional/israel-lanza-nuevos-ataques-contra-sur-libano-para-destruir-cinco-tuneles-hezbola_7077759_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261225143023_1200.jpg",
+  "huella": "010000948c1d0120",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
