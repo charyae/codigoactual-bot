@@ -3,47 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-18T23:33:58+00:00",
-  "tema": "Rumanía confirma el impacto de un dron en un petrolero dentro de sus aguas en el mar Negro",
-  "titulo": "Un dron impacta contra un petrolero en aguas territoriales de Rumania este viernes",
-  "urls": [
-   "https://www.dw.com/es/rumania-confirma-que-dron-impactó-un-petrolero-en-sus-aguas/a-80265123?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.20minutos.es/internacional/rumania-confirma-impacto-un-dron-contra-un-petrolero-sus-aguas-territoriales-mar-negro_7075559_0.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b258721517c62-91792965.jpeg",
-  "huella": "6365151d8d8c5d5d",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-18T23:36:33+00:00",
-  "tema": "Luigi Mangione es condenado a más de 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
-  "titulo": "Condenan a Luigi Mangione a 35 años de prisión por el asesinato de un directivo médico",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
-   "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261218-luigi-mangione-es-condenado-a-m%C3%A1s-de-35-a%C3%B1os-de-prisi%C3%B3n-por-el-asesinato-del-ceo-de-unitedhealthcare",
-   "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
-   "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
-   "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
-   "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/luigi-mangione-hablo-antes-de-conocer-su-condena-de-35-anos-de-carcel-por-asesinato-de-ceo-de-unitedhealthcare-idea-de-que-yo-pudiera-ser-un-heroe-3610506",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/sentencia-a-luigi-mangione-el-joven-de-28-anos-que-asesino-al-ceo-de-unitedhealthcare-recibio-una-condena-de-3610393"
-  ],
-  "figuras": [],
-  "video": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-19T13:46:39+00:00",
   "tema": "EE. UU. prepara operación militar en Cuba",
   "titulo": "Altos mandos de Estados Unidos evalúan opciones para una posible operación militar en Cuba",
@@ -2135,5 +2094,41 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 6
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-25T23:39:50+00:00",
+  "tema": "Ex primera ministra Sheikh Hasina volverá a Bangladesh pese a condena a muerte",
+  "titulo": "Sheikh Hasina anuncia su regreso a Bangladesh pese a condena a muerte",
+  "urls": [
+   "https://www.france24.com/es/video/20261225-heikh-hasina-volver%C3%A1-a-bangladesh-pese-a-su-condena-a-muerte-anuncia-su-partido",
+   "https://www.france24.com/es/asia-pac%C3%ADfico/20261225-sheikh-hasina-prepara-su-regreso-a-bangladesh-en-medio-de-tensiones-pol%C3%ADticas-y-una-condena-a-muerte",
+   "https://www.europapress.es/internacional/noticia-ex-primera-ministra-sheij-hasina-regresara-bangladesh-28-diciembre-dos-anos-exilio-india-20261225145115.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261225145115_1200.jpg",
+  "huella": "65733a2969696838",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 6
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-25T23:41:48+00:00",
+  "tema": "Rusia bombardea Kiev minutos después de expirar la tregua de Navidad",
+  "titulo": "Rusia reanuda los bombardeos y ataca Kiev con misiles tras finalizar la tregua de Navidad",
+  "urls": [
+   "https://www.dw.com/es/termina-la-tregua-por-navidad-entre-ucrania-y-rusia/a-80296506?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.eltiempo.com/mundo/europa/rusia-lanza-ataque-con-misiles-contra-ucrania-apenas-minutos-despues-de-acabar-el-alto-al-fuego-navideno-reportan-explosiones-en-kiev-3611935"
+  ],
+  "figuras": [],
+  "video": "https://x.com/CrimeanVoyager/status/2136590353826463946",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
