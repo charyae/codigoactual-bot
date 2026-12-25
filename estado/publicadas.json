@@ -2132,5 +2132,25 @@
   "video": null,
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-25T02:12:22+00:00",
+  "tema": "Belén celebra una frágil Navidad bajo tensiones y guerra",
+  "titulo": "Belén celebra la Navidad con esperanza y entre estrictos controles fronterizos",
+  "urls": [
+   "https://www.dw.com/es/belén-celebra-la-navidad-con-la-esperanza-de-días-mejores/a-80293510?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/medio-oriente/20261224-bel%C3%A9n-celebra-la-navidad-con-la-esperanza-de-un-futuro-mejor-en-la-cisjordania-ocupada",
+   "https://www.france24.com/es/video/20261224-bel%C3%A9n-celebra-la-navidad-marcada-por-los-recientes-ataques-de-colonos-israel%C3%ADes",
+   "https://www.abc.es/internacional/piedras-vivientes-cristianismo-levantan-fragil-navidad-belen-20261225013700-nt.html"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/25/tienda-rony-belen_20261222172744-U27613822023ZNz-1200x630@diario_abc.jpg",
+  "huella": "998d6321333333b1",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
