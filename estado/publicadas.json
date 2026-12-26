@@ -1,26 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-19T21:38:00+00:00",
-  "tema": "Masivas protestas en Francia con más de 70.000 policías y cientos de detenidos",
-  "titulo": "Las protestas en Francia contra el coste de la vida dejan más de 660 detenidos este sábado",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-mas-70000-personas-manifiestan-toda-francia-jornada-salda-casi-400-detenciones-20261219192154.html",
-   "https://elpais.com/internacional/2026-12-19/manifestaciones-dispersas-y-mas-de-600-detenidos-en-la-jornada-de-insurreccion-en-francia.html",
-   "https://www.abc.es/internacional/350-detenidos-protestas-poco-multitudinarias-francia-20261219203231-nt.html",
-   "https://www.20minutos.es/internacional/personas-manifiestan-toda-francia-jornada-salda-detenciones_7075773_0.html",
-   "https://www.clarin.com/mundo/nuevas-marchas-protesta-francia-enfrentamientos-manifestantes-70000-policias-desplegados-pais_0_sm0zz5wBgT.html",
-   "https://www.eltiempo.com/mundo/europa/protestas-en-francia-despliegan-mas-de-70-000-policias-ante-un-nuevo-llamado-a-manifestaciones-en-vispera-de-navidad-3610622"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -2196,5 +2175,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-26T22:38:36+00:00",
+  "tema": "Díaz-Canel lanza advertencia a EE. UU. ante el incremento de tensiones y presencia militar",
+  "titulo": "Miguel Díaz-Canel aboga por el diálogo con EE. UU. ante las amenazas de intervención militar",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-diaz-canel-insiste-dialogo-solucion-diferencias-eeuu-20261226225020.html",
+   "https://www.abc.es/internacional/diazcanel-insiste-dialogo-solucion-diferencias-eeuu-20261226230823-nt.html",
+   "https://www.infobae.com/cuba/2026/12/26/el-dictador-diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-eventual-agresion-de-estados-unidos/"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261226225020_1200.jpg",
+  "huella": "29b929292c8e8811",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
