@@ -3,43 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-19T13:46:39+00:00",
-  "tema": "EE. UU. prepara operación militar en Cuba",
-  "titulo": "Altos mandos de Estados Unidos evalúan opciones para una posible operación militar en Cuba",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
-   "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
-   "https://www.abc.es/internacional/cuba-proxima-orilla-20261219135612-nt.html",
-   "https://www.20minutos.es/internacional/eeuu-organiza-su-ejercito-para-una-posible-operacion-militar-cuba-segun-cnn_7075604_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/c554769ec6af3ff2872b6d3bb50d0f5a/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/19/17976693456802.jpg",
-  "huella": "00004004042560e4",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 10
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-19T13:53:43+00:00",
-  "tema": "Inundaciones catastróficas por El Niño en Ecuador",
-  "titulo": "Fuertes inundaciones dejan al menos doce muertos y catorce desaparecidos en la costa de Ecuador",
-  "urls": [
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261219-las-inundaciones-provocadas-por-el-ni%C3%B1o-dejan-11-muertos-y-12-desaparecidos-en-ecuador",
-   "https://www.europapress.es/internacional/noticia-menos-doce-muertos-14-desaparecidos-intensas-lluvias-centro-costa-ecuador-20261219054237.html"
-  ],
-  "figuras": [],
-  "video": "https://www.facebook.com/watch/?v=1916425699702845",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-19T14:44:11+00:00",
   "tema": "Ataques y tensiones en el estrecho de Ormuz e Irán",
   "titulo": "Dos petroleros se incendiaron tras chocar contra minas en el estrecho de Ormuz, según Irán",
@@ -2253,6 +2216,31 @@
   "figuras": [],
   "video": null,
   "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-26T14:42:09+00:00",
+  "tema": "Ataques rusos contra Ucrania tras fin de la tregua navideña",
+  "titulo": "Ataques rusos contra Kiev dejan un muerto y varios heridos tras concluir tregua navideña",
+  "urls": [
+   "https://www.dw.com/es/ataques-rusos-dejan-un-muerto-y-13-heridos-en-ucrania/a-80297390?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/europa/20261226-ataques-rusos-contra-kiev-en-la-noche-del-viernes-marcan-el-fin-de-la-tregua-navide%C3%B1a",
+   "https://www.europapress.es/internacional/noticia-ataque-ruso-misiles-contra-kiev-deja-menos-once-heridos-concluir-tregua-navidena-20261226084506.html",
+   "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+   "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
+   "https://www.abc.es/internacional/rusia-ataca-misiles-kiev-despues-concluir-tregua-20261226092626-nt.html",
+   "https://www.20minutos.es/internacional/un-ataque-ruso-con-misiles-golpea-corazon-ucrania-pone-fin-tregua-navidena_7077823_0.html",
+   "https://www.eltiempo.com/mundo/europa/rusia-reanuda-los-ataques-contra-ucrania-tras-el-fin-de-la-tregua-de-navidad-donde-al-menos-una-persona-murio-y-otras-13-resultaron-heridas-3611964",
+   "https://www.vaticannews.va/es/vaticano/news/2026-12/kulbokas-tregua-en-ucrania-ha-terminado-hay-misiles-sobre-kiev.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261226084506_1200.jpg",
+  "huella": "264e2e32161e548e",
+  "figuras": [],
+  "video": null,
   "carril": "ambos",
   "viral": 9
  }
