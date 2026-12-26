@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-19T14:44:11+00:00",
-  "tema": "Ataques y tensiones en el estrecho de Ormuz e Irán",
-  "titulo": "Dos petroleros se incendiaron tras chocar contra minas en el estrecho de Ormuz, según Irán",
-  "urls": [
-   "https://www.rfi.fr/es/oriente-medio/20261219-expertos-cuestionan-el-relato-de-ir%C3%A1n-sobre-las-explosiones-de-buques-en-ormuz",
-   "https://www.infobae.com/america/mundo/2026/12/19/el-regimen-de-iran-informo-que-otros-dos-petroleros-se-incendiaron-tras-chocar-contra-minas-navales-en-ormuz/",
-   "https://www.infobae.com/america/mundo/2026/12/19/alemania-y-otros-siete-paises-pidieron-evitar-una-nueva-escalada-en-medio-oriente-y-garantizar-la-navegacion-por-ormuz/"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/W6RMLTW765CETC3L72SMSMRBRA.jpg?auth=f5063c7d1d363d0e8a028c0cd286a437c2268cbccae4e9195c859600adfe4953&smart=true&width=1200&height=630&quality=85",
-  "huella": "0f878b2c0c0f2f16",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-19T15:43:38+00:00",
   "tema": "Despliegue policial masivo en Francia ante protestas navideñas",
   "titulo": "Francia moviliza a 70.000 policías y blinda sus ciudades ante nueva jornada de protestas",
@@ -2243,5 +2224,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-26T15:41:44+00:00",
+  "tema": "Indignación en Israel por un 'selfie' de policías junto a una mujer palestina inconsciente",
+  "titulo": "Investigan a policías de Israel por fotografiarse sonrientes junto a una mujer palestina inconsciente",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/26/6b2f86e4e4d4d82d7c8b4571.html",
+   "https://www.20minutos.es/internacional/indignacion-israel-por-un-selfie-dos-policias-junto-una-palestina-inconsciente_7077845_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/8dca37435265d400e816158cc5d0a648/crop/0x337/976x987/f/webp/assets/multimedia/imagenes/2026/12/26/17982780284200.jpg",
+  "huella": "67a6a529602c35bd",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
