@@ -3,44 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-19T16:45:37+00:00",
-  "tema": "Papa León XIV recibe al rey emérito Juan Carlos I en el Vaticano",
-  "titulo": "El papa León XIV sostuvo un encuentro privado en el Vaticano con el rey emérito Juan Carlos I",
-  "urls": [
-   "https://es.euronews.com/2026/12/19/leon-xiv-recibe-a-juan-carlos-i-en-el-vaticano-su-primer-encuentro-con-un-papa-desde-2014",
-   "https://www.20minutos.es/internacional/papa-leon-xiv-recibe-audiencia-privada-vaticano-juan-carlos-i_7075708_0.html"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/04/19/07/1200x675_cmsv2_4f83a544-4f1f-50a0-93b5-fe19e94d1996-10041907.jpg",
-  "huella": "9a92da7ef2f2d3a6",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-19T16:53:53+00:00",
-  "tema": "Rumania acusa a Rusia de ataques a buques mercantes en el mar Negro y derriba dron",
-  "titulo": "Rumania acusa a Rusia tras el ataque con drones a tres buques en el mar Negro",
-  "urls": [
-   "https://www.rfi.fr/es/europa/20261219-rumania-acusa-a-rusia-de-ataques-a-tres-buques-mercantes-en-el-mar-negro",
-   "https://es.euronews.com/2026/12/19/desaparece-un-capitan-tras-ataque-de-drones-a-3-buques-en-el-mar-negro-frente-a-rumania",
-   "https://www.europapress.es/internacional/noticia-ue-denuncia-ataques-contra-buques-mar-negro-rusia-no-piensa-parar-guerra-20261219165643.html",
-   "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html",
-   "https://www.infobae.com/america/mundo/2026/12/19/tras-los-ataques-rusos-contra-barcos-mercantes-rumania-derribo-un-dron-que-violo-su-espacio-aereo-sobre-el-mar-negro/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-19T17:38:17+00:00",
   "tema": "Detienen a sospechoso en Berlín que planeaba un atentado en un mercado navideño",
   "titulo": "Detienen en Alemania a un sospechoso islamista ante el temor de un atentado navideño",
@@ -2221,6 +2183,24 @@
   "huella": "96c4c9d8c7e7f7f7",
   "figuras": [],
   "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-26T17:38:01+00:00",
+  "tema": "Brote de ébola en la República Democrática del Congo supera los 7.000 muertos",
+  "titulo": "El brote de ébola en la República Democrática del Congo supera la barrera de los 7.000 muertos",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-brote-ebola-declarado-mayo-rdc-supera-umbral-7000-muertos-20261226125522.html",
+   "https://www.20minutos.es/internacional/brote-ebola-republica-democratica-congo-supera-los-7-000-muertos_7077894_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/26/el-brote-de-ebola-en-la-republica-democratica-del-congo-supero-los-7000-muertos-desde-mayo/"
+  ],
+  "figuras": [],
+  "video": "https://www.europapress.es/internacional/noticia-brote-ebola-declarado-mayo-rdc-supera-umbral-7000-muertos-20261226125522.html",
+  "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
  }
