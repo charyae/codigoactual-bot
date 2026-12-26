@@ -2130,5 +2130,45 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-26T01:07:19+00:00",
+  "tema": "Letal alud en Perú deja más de 70 muertos y cientos de varados",
+  "titulo": "Al menos 73 personas murieron tras un devastador alud en una carretera en el sur de Perú",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
+   "https://es.euronews.com/2026/12/25/ascienden-73-muertos-alud-sur-peru-mientras-continuan-busqueda-falta-ayuda",
+   "https://www.clarin.com/mundo/73-muertos-gran-alud-sur-peru-ademas-71-heridos_0_1VtcC7LxkZ.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/03/98/65/1200x675_cmsv2_7f5ea988-c28a-551a-97d9-59335305fe21-10039865.jpg",
+  "huella": "20c8980ecbcb9a19",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-26T01:10:34+00:00",
+  "tema": "Finlandia afirma que objeto derribado era un misil ruso con explosivos",
+  "titulo": "Finlandia confirma que el objeto derribado era un misil ruso y convoca al embajador de Moscú",
+  "urls": [
+   "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
+   "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
+   "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+   "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html",
+   "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html",
+   "https://www.abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
