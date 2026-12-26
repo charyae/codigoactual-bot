@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-19T17:38:17+00:00",
-  "tema": "Detienen a sospechoso en Berlín que planeaba un atentado en un mercado navideño",
-  "titulo": "Detienen en Alemania a un sospechoso islamista ante el temor de un atentado navideño",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-detenido-alemania-sospechoso-islamista-cuando-pais-conmemora-10-anos-atentando-mercado-berlin-20261219173156.html",
-   "https://www.elmundo.es/internacional/2026/12/19/6b26b5f5fdddff8a788b45bc.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/1fd59a620641834ceaa7a2b9040bdca1/crop/0x0/3059x2039/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/19/17976995869339.jpg",
-  "huella": "9d0d336363e34cdc",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-19T18:45:30+00:00",
   "tema": "Juez de EE. UU. reconoce inmunidad a Delcy Rodríguez y desestima demanda por torturas",
   "titulo": "Tribunal de Estados Unidos desestima demanda contra Delcy Rodríguez tras reconocer su inmunidad soberana",
@@ -2200,6 +2182,43 @@
   ],
   "figuras": [],
   "video": "https://www.europapress.es/internacional/noticia-brote-ebola-declarado-mayo-rdc-supera-umbral-7000-muertos-20261226125522.html",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-26T18:46:38+00:00",
+  "tema": "Cazas polacos interceptan un avión militar ruso sobre aguas internacionales del Báltico",
+  "titulo": "Cazas de Polonia interceptan un avión militar ruso sobre aguas internacionales del mar Báltico",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+   "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html",
+   "https://www.20minutos.es/internacional/polonia-intercepta-un-avion-militar-ruso-sobre-aguas-internacionales-mar-baltico_7077945_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/f10bc5a660652f9df21a92e6cf3ed554/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/26/17983072313714.jpg",
+  "huella": "4ffeccd692d81913",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-26T18:52:32+00:00",
+  "tema": "Cazas polacos interceptan un avión militar ruso sobre aguas internacionales del Báltico",
+  "titulo": "Cazas polacos interceptan un avión militar ruso sobre aguas internacionales del mar Báltico",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+   "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html",
+   "https://www.20minutos.es/internacional/polonia-intercepta-un-avion-militar-ruso-sobre-aguas-internacionales-mar-baltico_7077945_0.html"
+  ],
+  "figuras": [],
+  "video": null,
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
