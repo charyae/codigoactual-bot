@@ -2234,5 +2234,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-26T20:41:31+00:00",
+  "tema": "Hombre confiesa al 911 haber matado a su esposa y tres hijos en Florida",
+  "titulo": "Cuatro muertos deja ataque a puñaladas en una vivienda en Florida",
+  "urls": [
+   "https://www.20minutos.es/internacional/un-hombre-mata-punaladas-su-esposa-tres-sus-hijos-florida_7077968_0.html",
+   "https://www.infobae.com/estados-unidos/2026/12/26/un-hombre-llamo-al-911-y-confeso-haber-matado-a-su-familia-cuatro-personas-murieron-en-florida/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/PN7Q4J5PTVDZRNQFCQQLYSZ4CE.png?auth=241c9801a56990fd968489a2c54db3040c2d31a7684f1a9dce6bcb1a535a7393&smart=true&width=1200&height=630&quality=85",
+  "huella": "e4e4c3c1958dec9a",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
