@@ -2208,5 +2208,52 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-26T13:49:40+00:00",
+  "tema": "Pasajeros de crucero avistan buque de guerra de EE. UU. frente a Cuba mientras Washington restringe el tráfico aéreo en Miami",
+  "titulo": "EE. UU. restringe el tráfico aéreo en Miami tras el avistamiento de un buque frente a Cuba",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html",
+   "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+   "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
+   "https://www.20minutos.es/internacional/los-pasajeros-un-crucero-captan-un-buque-guerra-eeuu-frente-las-costas-cuba_7077830_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/tension-entre-estados-unidos-y-cuba-siga-el-minutos-a-minuto-y-las-ultimas-noticias-3611966",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/estados-unidos-restringe-el-trafico-aereo-en-miami-durante-24-horas-en-medio-de-tensiones-con-cuba-esto-se-sabe-3611962",
+   "https://www.eltiempo.com/mundo/latinoamerica/presidente-donald-trump-habla-sobre-la-posibilidad-de-operaciones-en-cuba-veremos-que-pasa-3611961",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/buque-de-guerra-de-estados-unidos-fue-avistado-frente-a-las-costas-de-cuba-segun-agencias-internacionales-3611958"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/c105b4787e10c39331f45dcfa0d3edad/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/26/17982791362378.jpg",
+  "huella": "5fbb4cc4ec3ff9eb",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-26T13:59:43+00:00",
+  "tema": "Pasajeros de crucero avistan buque de guerra de EE. UU. frente a Cuba mientras Washington restringe el tráfico aéreo en Miami",
+  "titulo": "Avistan un buque de guerra estadounidense frente a costas de Cuba en medio de crecientes tensiones",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html",
+   "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+   "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
+   "https://www.20minutos.es/internacional/los-pasajeros-un-crucero-captan-un-buque-guerra-eeuu-frente-las-costas-cuba_7077830_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/tension-entre-estados-unidos-y-cuba-siga-el-minutos-a-minuto-y-las-ultimas-noticias-3611966",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/estados-unidos-restringe-el-trafico-aereo-en-miami-durante-24-horas-en-medio-de-tensiones-con-cuba-esto-se-sabe-3611962",
+   "https://www.eltiempo.com/mundo/latinoamerica/presidente-donald-trump-habla-sobre-la-posibilidad-de-operaciones-en-cuba-veremos-que-pasa-3611961",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/buque-de-guerra-de-estados-unidos-fue-avistado-frente-a-las-costas-de-cuba-segun-agencias-internacionales-3611958"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
