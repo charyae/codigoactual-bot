@@ -2170,5 +2170,43 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-26T02:01:49+00:00",
+  "tema": "Ataques aéreos israelíes en Gaza golpean edificios residenciales",
+  "titulo": "Ataques aéreos israelíes devastan tres zonas residenciales en la Franja de Gaza",
+  "urls": [
+   "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades",
+   "https://www.france24.com/es/medio-oriente/20261226-israel-bombardea-y-devasta-tres-puntos-de-gaza-despu%C3%A9s-de-ordenar-la-evacuaci%C3%B3n-de-los-residentes",
+   "https://www.france24.com/es/video/20261225-papa-pide-por-la-paz-en-ucrania-gaza-y-sud%C3%A1n-en-su-discurso-de-navidad",
+   "https://www.clarin.com/mundo/bendicion-navidena-papa-pidio-victimas-gaza-ucrania-sudan-humanidad-rostro-puede-violento_0_ge1eFcAzyo.html"
+  ],
+  "foto": "https://s.france24.com/media/display/7f8539a8-00ca-11f2-82c1-c96e65c7c051/w:1024/p:16x9/Captura-de-pantalla-2026-12-25-a-la-s-8-19-26-p-m.png",
+  "huella": "094111b2b091e1e4",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-26T02:03:58+00:00",
+  "tema": "Letal alud en Perú deja más de 70 muertos y cientos de personas varadas",
+  "titulo": "Suman 73 muertos por devastador alud de lodo y rocas en la región sur de Perú",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
+   "https://es.euronews.com/2026/12/25/ascienden-73-muertos-alud-sur-peru-mientras-continuan-busqueda-falta-ayuda",
+   "https://www.clarin.com/mundo/73-muertos-gran-alud-sur-peru-ademas-71-heridos_0_1VtcC7LxkZ.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
