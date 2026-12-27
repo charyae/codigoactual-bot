@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-20T01:07:00+00:00",
-  "tema": "Melania Trump niega mentiras y vínculos vergonzosos con los archivos de Epstein",
-  "titulo": "Melania Trump rechaza acusaciones de congresista sobre archivos de Jeffrey Epstein",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-melania-trump-denuncia-mentiras-supuesta-vinculacion-archivos-epstein-20261219234450.html",
-   "https://www.20minutos.es/internacional/melania-trump-niega-archivos-epstein-tengan-informacion-vergonzosa-sobre-ella_7075772_0.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261219234450_1200.jpg",
-  "huella": "697923173333336b",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-20T14:01:06+00:00",
   "tema": "Ejecución de 9 personas por terrorismo en Jordania",
   "titulo": "Jordania ejecuta a nueve condenados por terrorismo en su mayor <aplicación de la pena de muerte> en casi una década",
@@ -2215,5 +2197,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-27T07:10:06+00:00",
+  "tema": "Elecciones presidenciales marcadas por impulso estudiantil en Serbia",
+  "titulo": "Elecciones presidenciales en Serbia bajo la sombra de una mortal explosión en fábrica de armas",
+  "urls": [
+   "https://www.france24.com/es/video/20261227-serbia-vota-en-unas-presidenciales-marcadas-por-el-impulso-estudiantil",
+   "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html",
+   "https://www.infobae.com/america/mundo/2026/12/27/los-serbios-votan-por-su-futuro-presidente-a-la-sombra-de-la-mortal-explosion-en-una-fabrica-y-el-fin-de-la-era-vucic/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/MG4O35QIJ5C5BPDF3JK5SPEYZI.jpg?auth=3e2094ec1cf3cc4078888822840198fa707a86eff61f4087d0303f43bce0c67f&smart=true&width=1200&height=630&quality=85",
+  "huella": "e4e4e7e8cdc5e7a6",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
