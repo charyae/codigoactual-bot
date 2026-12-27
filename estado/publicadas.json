@@ -2216,5 +2216,40 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-27T13:53:31+00:00",
+  "tema": "Dron ruso cae en Polonia y genera alerta en la frontera europea",
+  "titulo": "La Fiscalía de Polonia confirma la caída de un dron ruso en su territorio tras ser desviado",
+  "urls": [
+   "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-all-1122-rdf",
+   "https://es.euronews.com/2026/12/27/dron-ruso-caido-en-el-sureste-de-polonia-la-fiscalia-no-halla-amenazas-quimicas-ni-radiolo",
+   "https://www.elmundo.es/internacional/2026/12/27/6b30e9e3e9cf4aae428b4582.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/04/94/83/1200x675_cmsv2_db684c9e-53df-522a-bd71-c15ccdeaff32-10049483.jpg",
+  "huella": "92dbc96f63a7f2b2",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-27T14:01:51+00:00",
+  "tema": "Estampidas mortales de mujeres por reparto de regalos y comida en Nigeria",
+  "titulo": "Al menos 11 muertos en nueva estampida durante reparto de regalos en Nigeria",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/27/6b310da8e4d4d8ea068b4584.html"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=1494208029464618",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
