@@ -2176,5 +2176,44 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-27T01:07:20+00:00",
+  "tema": "Masivas protestas en Tel Aviv y llamamiento de Netanyahu contra el Gobierno",
+  "titulo": "Protestas en Tel Aviv contra el Gobierno israelí dejan 123 heridos y 29 detenidos",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+   "https://www.elmundo.es/internacional/2026/12/26/6b30259621efa0e93c8b4589.html",
+   "https://www.20minutos.es/internacional/nueva-jornada-violentos-disturbios-tel-aviv-netanyahu-alienta-los-manifestantes-seguir-hasta-que-caiga-gobierno_7077974_0.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/75VEK7EOABNRLE2MKLJFT4WTNA.jpg?auth=cde2f1aaf6617ab263bf1a731dfbfe7b41fab9c3919951ea4e08ec09198b657c&width=1200",
+  "huella": "0703230b49283233",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-27T01:12:30+00:00",
+  "tema": "Ataque aéreo de Israel mata al jefe del Estado Mayor de Hezbolá cerca de Beirut",
+  "titulo": "Las fuerzas de Israel aseguran haber matado al jefe militar de Hezbolá cerca de Beirut",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut",
+   "https://www.europapress.es/internacional/noticia-israel-mata-jefe-militar-hezbola-bombardeo-cerca-beirut-20261226235256.html",
+   "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+   "https://www.elmundo.es/internacional/2026/12/26/6b30224dfdddffff2a8b4574.html",
+   "https://www.abc.es/internacional/primer-golpe-efecto-eisenkot-eliminar-beirut-jefe-20261227002216-nt.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 10
  }
 ]
