@@ -3,35 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-21T22:44:49+00:00",
-  "tema": "Cadena perpetua para el 'Pelicot británico' por drogar y violar a su esposa con desconocidos",
-  "titulo": "Cadena perpetua para hombre que drogó a su esposa para que fuera abusada en Reino Unido",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/c6rrrlvvjwr8o?at_medium=RSS&at_campaign=rss",
-   "https://www.dw.com/es/condena-a-cadena-perpetua-en-el-primer-caso-pelicot-británico/a-80272354?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/europa/20261221-condenan-a-un-exconcejal-brit%C3%A1nico-por-drogar-a-su-esposa-y-ofrecerla-en-internet-las-claves-del-caso",
-   "https://www.rfi.fr/es/europa/20261221-perpetua-para-philip-young-por-drogar-violar-e-incitar-a-otros-a-violar-a-su-mujer-inconsciente",
-   "https://www.rfi.fr/es/europa/20261221-los-acusados-del-caso-pelicot-brit%C3%A1nico-esperan-sus-condenas",
-   "https://es.euronews.com/2026/12/21/un-britanico-es-condenado-a-cadena-perpetua-por-drogar-y-violar-a-su-esposa-durante-13-ano",
-   "https://www.europapress.es/internacional/noticia-condenado-cadena-perpetua-reino-unido-hombre-drogar-violar-mujer-desconocidos-20261221163117.html",
-   "https://www.elmundo.es/internacional/2026/12/21/6b2982d3e9cf4ac7418b4599.html",
-   "https://www.elmundo.es/internacional/2026/12/21/6b29250fe85ecea31c8b4587.html",
-   "https://www.abc.es/internacional/britanico-condenado-cadena-perpetua-drogar-esposa-permitir-20261221160904-nt.html",
-   "https://www.20minutos.es/internacional/condenan-cadena-perpetua-philip-young-por-drogar-abusar-su-mujer-durante-13-anos-primer-caso-pelicot-inglaterra_7076281_0.html",
-   "https://www.20minutos.es/internacional/victima-caso-pelicot-britanico-revela-que-sufrio-un-aborto-espontaneo-tras-quedarse-embarazada-por-las-violaciones_7076216_0.html",
-   "https://www.clarin.com/mundo/caso-pelicot-britanico-cadena-perpetua-exconcejal-drogaba-esposa-ofrecia-internet-desconocidos-violaran_0_q0tjrG9or8.html"
-  ],
-  "foto": "https://s.rfi.fr/media/display/76d16016-fd3c-11f1-86cf-c96e65c7c051/w:1024/p:16x9/f77df1ddbebbe7783f2d3af6a3fccd032f8c56e4.jpg",
-  "huella": "cece9696d2ccccce",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 10
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-22T01:08:22+00:00",
   "tema": "Contaminación minera en el río Mapocho desata alerta ambiental y protestas en Chile",
   "titulo": "El presidente de Chile exige tras vertidos en el río Mapocho",
@@ -2071,5 +2042,27 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-28T23:15:26+00:00",
+  "tema": "Díaz-Canel responde al ataque de EE.UU. y afirma que Cuba nunca atacará a Washington",
+  "titulo": "Donald Trump no descarta nuevos ataques tras bombardeo en La Habana",
+  "urls": [
+   "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
+   "https://es.euronews.com/2026/12/28/el-presidente-cubano-miguel-diaz-canel-afirma-que-la-isla-nunca-atacara-a-eeuu",
+   "https://www.europapress.es/internacional/noticia-diaz-canel-denuncia-genocidio-contra-pueblo-cubano-encabeza-multitudinaria-protesta-habana-20261228210345.html",
+   "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+   "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/presidente-de-cuba-miguel-diaz-canel-participa-en-protestas-frente-a-la-embajada-de-estados-unidos-en-la-habana-tras-rechazo-al-ataque-militar-3612361",
+   "https://www.eltiempo.com/mundo/latinoamerica/diaz-canel-dice-que-cuba-nunca-atacara-a-estados-unidos-pero-advierte-jamas-vamos-a-renunciar-al-derecho-soberano-de-defendernos-ante-agresiones-3612331"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 10
  }
 ]
