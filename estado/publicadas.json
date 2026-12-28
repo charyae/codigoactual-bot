@@ -2085,5 +2085,25 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-28T18:16:18+00:00",
+  "tema": "Cuba rompe de forma oficial sus relaciones diplomáticas con Estados Unidos tras el ataque aéreo en La Habana",
+  "titulo": "Cuba rompe relaciones diplomáticas con Estados Unidos tras un ataque militar en La Habana",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/video/20261228-el-canciller-cubano-bruno-rodr%C3%ADguez-anuncia-la-ruptura-de-relaciones-diplom%C3%A1ticas-con-ee-uu",
+   "https://www.europapress.es/internacional/noticia-cuba-rompe-relaciones-diplomaticas-eeuu-ataque-contra-habana-20261228151235.html",
+   "https://elpais.com/us/2026-12-28/cuba-rompe-relaciones-con-estados-unidos-tras-el-ataque-militar-en-la-habana.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261228151235_1200.jpg",
+  "huella": "7fbdb5b4b333c102",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
