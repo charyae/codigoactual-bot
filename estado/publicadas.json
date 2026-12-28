@@ -2068,5 +2068,43 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-28T16:17:01+00:00",
+  "tema": "Donald Trump califica de éxito el ataque y advierte con más ofensivas a Cuba",
+  "titulo": "Donald Trump confirma ataque de precisión contra Cuba para destruir arsenal de drones y misiles",
+  "urls": [
+   "https://www.france24.com/es/video/20261228-trump-sobre-cuba-no-permitir%C3%A9-que-nos-pongan-en-peligro",
+   "https://www.europapress.es/internacional/noticia-trump-defiende-ataque-razones-estrategicas-exige-cuba-libre-esto-no-acaba-aqui-20261228162645.html",
+   "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+   "https://www.abc.es/internacional/trump-califica-operacion-exito-avisa-cuba-lanzan-20261228093620-nt.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-habla-en-mar-a-lago-tras-el-ataque-estadounidense-a-cuba-servia-de-base-para-potencias-extranjeras-3612256"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/28/trump-khvF--1200x630@diario_abc.jpg",
+  "huella": "099197dd9cb5f697",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-28T16:20:25+00:00",
+  "tema": "Candidato estudiantil arrasa y gana las elecciones presidenciales en Serbia",
+  "titulo": "El profesor Radomir Saicic arrasa en las presidenciales y consolida el giro político en Serbia",
+  "urls": [
+   "https://www.dw.com/es/serbia-da-un-vuelco-el-candidato-estudiantil-arrasa-en-las-urnas/a-80303225?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/europa/20261228-serbia-profesor-de-qu%C3%ADmica-y-candidato-de-los-estudiantes-gana-las-presidenciales"
+  ],
+  "figuras": [],
+  "video": "https://www.tiktok.com/@elpais/video/7724310103758753046",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
