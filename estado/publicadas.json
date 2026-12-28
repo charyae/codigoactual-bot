@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-21T18:55:21+00:00",
-  "tema": "Mueren bebés por hipotermia en Gaza en plena ola de frío",
-  "titulo": "Dos bebés fallecen por <>hipotermia en Gaza y ascienden a cinco las muertes por frío",
-  "urls": [
-   "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html",
-   "https://www.elmundo.es/internacional/2026/12/20/6b280228e85ececb798b4596.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/ae46193b7502b5657f3c92c8724a5256/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/20/17977846892242.jpg",
-  "huella": "061e17294d0f060b",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-21T19:48:55+00:00",
   "tema": "ONU sin líder por bloqueo de potencias",
   "titulo": "La ONU busca un líder interino ante el bloqueo de las potencias para sustituir a",
@@ -2105,5 +2087,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-28T19:14:41+00:00",
+  "tema": "Rusia y China solicitan reunión de emergencia en la ONU tras ataque de EE. UU. a Cuba",
+  "titulo": "Rusia y China solicitan reunión de emergencia tras ataque de Estados Unidos contra Cuba",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261228-ataque-de-ee-uu-contra-cuba-rusia-y-china-condenan-la-ofensiva-y-dividen-posturas-en-am%C3%A9rica-latina-y-europa",
+   "https://www.europapress.es/internacional/noticia-rusia-china-solicitan-reunion-emergencia-consejo-seguridad-ataques-eeuu-contra-cuba-20261228190733.html",
+   "https://elpais.com/internacional/2026-12-28/china-insta-a-ee-uu-a-detener-un-ataque-a-cuba-que-amenaza-la-paz-y-seguridad-en-america-latina.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261228190733_1200.jpg",
+  "huella": "b131123a9bc1e46a",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
