@@ -2005,5 +2005,44 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-28T10:34:34+00:00",
+  "tema": "Derrumbe de edificio residencial en Alemania deja víctimas",
+  "titulo": "Al menos un muerto y 11 desaparecidos tras el derrumbe de un edificio en Alemania",
+  "urls": [
+   "https://es.euronews.com/2026/12/28/un-muerto-y-11-desaparecidos-tras-el-derrumbe-de-un-edificio-en-leverkusen",
+   "https://www.europapress.es/internacional/noticia-menos-once-desaparecidos-rescatado-derrumbe-edificio-leverkusen-alemania-20261228074336.html",
+   "https://elpais.com/internacional/2026-12-28/varios-desaparecidos-tras-el-colapso-de-un-edificio-residencial-en-leverkusen.html",
+   "https://www.abc.es/internacional/derrumbe-edificio-alemania-deja-muerto-diez-desaparecidos-20261228103914-nt.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/05/01/07/1200x675_cmsv2_7f751d63-ad24-5bab-a9b1-5cbec6e28d35-10050107.jpg",
+  "huella": "3670f086df5b0b4c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-28T10:40:22+00:00",
+  "tema": "Explosiones en bastión de Hezbolá en Beirut",
+  "titulo": "Tres explosiones en Beirut son atribuidas a un accidente químico en una fábrica de calzado",
+  "urls": [
+   "https://www.dw.com/es/reportan-tres-explosiones-en-bastión-de-hezbolá-en-capital-de-líbano/a-80302469?maca=spa-rss-sp-all-1122-rdf",
+   "https://es.euronews.com/video/2026/12/28/tres-explosiones-provocan-llamas-y-denso-humo-en-el-sur-de-beirut",
+   "https://www.20minutos.es/internacional/varias-explosiones-una-fabrica-sacuden-bastion-hezbola-sur-beirut_7078165_0.html",
+   "https://www.infobae.com/america/mundo/2026/12/28/tres-explosiones-sacudieron-el-sur-de-beirut-hezbollah-atribuyo-los-estallidos-a-una-reaccion-quimica-en-una-fabrica-de-zapatos/"
+  ],
+  "figuras": [],
+  "video": "https://www.infobae.com/america/mundo/2026/12/28/tres-explosiones-sacudieron-el-sur-de-beirut-hezbollah-atribuyo-los-estallidos-a-una-reaccion-quimica-en-una-fabrica-de-zapatos/",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
