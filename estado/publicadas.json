@@ -3,45 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-21T16:52:40+00:00",
-  "tema": "El primer ministro de Groenlandia preparó un plan por si era secuestrado por EE.UU. tras la captura de Maduro",
-  "titulo": "Groenlandia elaboró un plan por si EE. UU. detenía a su primer ministro",
-  "urls": [
-   "https://es.euronews.com/2026/12/21/tras-la-captura-de-maduro-groenlandia-elaboro-un-plan-por-si-eeuu-secuestraba-a-su-primer-",
-   "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
-   "https://www.abc.es/internacional/primer-ministro-groenlandia-preparo-plan-sufria-captura-20261221171326-nt.html",
-   "https://www.20minutos.es/internacional/primer-ministro-groenlandia-temio-una-operacion-eeuu-como-venezuela-para-detenerle_7076312_0.html"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/04/37/49/1200x675_cmsv2_9a56eafd-2062-5cd6-b841-c3e4d3ae4139-10043749.jpg",
-  "huella": "190938189da83416",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 10
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-21T16:58:36+00:00",
-  "tema": "El primer ministro de Groenlandia preparó un plan por si era secuestrado por EE.UU. tras la captura de Maduro",
-  "titulo": "Primer ministro de Groenlandia preparó plan de contingencia ante posible captura por parte de EE. UU.",
-  "urls": [
-   "https://es.euronews.com/2026/12/21/tras-la-captura-de-maduro-groenlandia-elaboro-un-plan-por-si-eeuu-secuestraba-a-su-primer-",
-   "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
-   "https://www.abc.es/internacional/primer-ministro-groenlandia-preparo-plan-sufria-captura-20261221171326-nt.html",
-   "https://www.20minutos.es/internacional/primer-ministro-groenlandia-temio-una-operacion-eeuu-como-venezuela-para-detenerle_7076312_0.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 10
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-21T18:55:21+00:00",
   "tema": "Mueren bebés por hipotermia en Gaza en plena ola de frío",
   "titulo": "Dos bebés fallecen por <>hipotermia en Gaza y ascienden a cinco las muertes por frío",
@@ -2106,5 +2067,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-28T17:17:43+00:00",
+  "tema": "Comunidad de exiliados cubanos sale a las calles de Miami a celebrar la ofensiva militar de EE. UU. contra la isla",
+  "titulo": "Exilio cubano en Miami celebra ataque militar de Estados Unidos contra instalaciones en la isla",
+  "urls": [
+   "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html",
+   "https://www.20minutos.es/internacional/cuba-libre-patria-vida-exilio-cubano-toma-las-calles-miami-para-celebrar-ataque-isla_7078280_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b3243066e0140-31514271.jpeg",
+  "huella": "b32f27a626323233",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
