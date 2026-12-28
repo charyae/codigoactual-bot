@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-21T14:10:35+00:00",
-  "tema": "China cancela estreno de 'Dune: Parte 3' por túnica del dalái lama",
-  "titulo": "China cancela el estreno de Dune: Parte 3 tras declaraciones sobre el Dalái Lama",
-  "urls": [
-   "https://es.euronews.com/2026/12/21/china-cancela-el-estreno-de-dune-part-three-tras-alusiones-de-su-figurinista-al-dalai-lama",
-   "https://www.infobae.com/cultura/2026/12/21/tras-cancelar-el-estreno-de-duna-china-acuso-al-dalai-lama-de-actividades-separatistas/",
-   "https://www.infobae.com/america/mundo/2026/12/21/una-tunica-inspirada-en-el-dalai-lama-dejo-a-dune-parte-tres-sin-estreno-en-china-y-expone-los-limites-que-impone-beijing-al-cine-extranjero/"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/NAC4VMTHNFAHDF45LJDMNAC3XQ.jpg?auth=08cec9d87dfba0bae42db3acad197fb8a2f9bd567cea47d4e9f823e2a74102b2&smart=true&width=1200&height=630&quality=85",
-  "huella": "1d111131e3d1e9c8",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-21T16:52:40+00:00",
   "tema": "El primer ministro de Groenlandia preparó un plan por si era secuestrado por EE.UU. tras la captura de Maduro",
   "titulo": "Groenlandia elaboró un plan por si EE. UU. detenía a su primer ministro",
@@ -2044,5 +2025,48 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-28T15:11:30+00:00",
+  "tema": "Exprimera ministra de Bangladés condenada a muerte regresa en medio de revueltas",
+  "titulo": "Impiden el ingreso a Sheikh Hasina en Bangladés pese a su condena a muerte",
+  "urls": [
+   "https://www.rfi.fr/es/asia-pacifico/20261228-banglad%C3%A9s-ex-primera-ministra-denuncia-que-le-negaron-el-ingreso-al-pa%C3%ADs",
+   "https://www.elmundo.es/internacional/2026/12/28/6b320c20e9cf4ad3678b457d.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/504e072cd07dbf5acdbb58b812b139a1/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/28/17984419830846.jpg",
+  "huella": "cf8bb1196965f3b1",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-28T15:14:57+00:00",
+  "tema": "Fuerte división internacional y regional por el ataque militar de EE.UU. a Cuba",
+  "titulo": "Reacciones divididas en el mundo tras el ataque de EE. UU. a Cuba",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261228-cuba-milei-considera-una-obligaci%C3%B3n-moral-apoyar-la-liberaci%C3%B3n-del-pueblo-cubano",
+   "https://www.europapress.es/internacional/noticia-china-condena-ataque-eeuu-contra-cuba-amenaza-paz-seguridad-latinoamerica-20261228124347.html",
+   "https://www.europapress.es/internacional/noticia-ucrania-evita-condenar-ataque-eeuu-contra-cuba-recuerda-apoyo-habana-invasion-rusa-20261228145833.html",
+   "https://www.europapress.es/internacional/noticia-italia-pide-eeuu-poner-fin-ataques-contra-cuba-aboga-postura-europea-comun-20261228120241.html",
+   "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
+   "https://www.abc.es/internacional/ataque-eeuu-cuba-divide-mandatarios-iberoamerica-20261228151036-nt.html",
+   "https://www.abc.es/internacional/alemania-francia-reino-unido-condenan-violacion-derecho-20261228143319-nt.html",
+   "https://www.abc.es/internacional/kremlin-tacha-agresion-ataque-eeuu-cuba-descarta-20261228104431-nt.html",
+   "https://www.eltiempo.com/mundo/reacciones-internacionales-del-ataque-de-estados-unidos-contra-cuba-pronunciamientos-desde-rusia-china-iran-francia-brasil-mexico-entre-otros-3612215"
+  ],
+  "figuras": [],
+  "video": "https://www.facebook.com/watch/?v=2426150171465511",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
