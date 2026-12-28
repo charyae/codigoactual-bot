@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-21T20:45:15+00:00",
-  "tema": "Arresto de exdirigentes libaneses por explosión en Beirut",
-  "titulo": "Justicia libanesa ordena el arresto de exdirigentes y altos mandos por explosión en Beirut",
-  "urls": [
-   "https://www.france24.com/es/medio-oriente/20261221-explosi%C3%B3n-en-el-puerto-de-beirut-juez-inicia-un-proceso-contra-el-expresidente-liban%C3%A9s-michel-aoun",
-   "https://www.abc.es/internacional/libano-ordena-arrestar-exdirigentes-politicos-militares-explosion-20261221155957-nt.html"
-  ],
-  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/21/1426565123-kCw--1200x630@diario_abc.jpg",
-  "huella": "ffffb67246076713",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-21T21:46:41+00:00",
   "tema": "Sheinbaum rechaza una intervención militar en Cuba ante las amenazas y presiones de Trump",
   "titulo": "La presidenta mexicana Claudia Sheinbaum rechaza una intervención militar extranjera en Cuba",
@@ -2084,6 +2066,26 @@
   ],
   "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/26/6b2fab31811ba1-11068598.r_d.1155-123-10213.jpeg",
   "huella": "1e1e5e3636367233",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-28T21:16:14+00:00",
+  "tema": "Demócratas acusan a Trump de 'hacer la guerra por capricho' sin el Congreso",
+  "titulo": "Legisladores demócratas acusan a Donald Trump de actuar sin aval del Congreso tras bombardear Cuba",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-lider-republicano-camara-baja-pide-trump-sesion-informativa-completa-ataque-cuba-20261228212856.html",
+   "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+   "https://www.20minutos.es/internacional/lider-democrata-senado-acusa-trump-hacer-guerra-por-capricho-atacar-cuba-sin-informar-congreso_7078409_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/representantes-democratas-de-ee-uu-califican-de-temerarios-e-ilegales-los-ataques-contra-cuba-y-anuncian-medidas-para-ejercer-control-3612353"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/NKLV2UQKAFB7BO6UHC46AOA5B4.JPG?auth=b5f8c4ad832a2b52c02e3c5015f1d4340580cc45cfed0a28ee05259652beef5a",
+  "huella": "b3963727630382c2",
   "figuras": [],
   "video": null,
   "carril": "ambos",
