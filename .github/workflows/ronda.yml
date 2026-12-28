@@ -1,10 +1,21 @@
 name: Ronda de Código Actual
+run-name: >-
+  ${{ inputs.reel_muestra && 'Muestra de reel' || inputs.solo_publicar && 'Solo publicar'
+  || inputs.cadena == 'espera' && 'Esperando la primera ronda del día'
+  || github.event_name == 'schedule' && 'Respaldo del reloj de GitHub' || 'Ronda de Código Actual' }}
 
+# CÓMO CORRE (28/12/2026)
+# Una ronda cada hora, de 9:12 a. m. a 10:12 p. m. (hora de RD): 14 al día. Cubre la tarde y la noche de México,
+# EE. UU. y Centroamérica.
+# Cada ronda, al terminar, deja encendida la siguiente (trabajo «siguiente»): espera hasta el próximo :12 y la
+# arranca ella misma. Antes las arrancaba el reloj de GitHub (schedule), que se atrasa horas y se salta rondas:
+# el 27/12/2026 arrancó 5 de las 14 del día, sin marcar ningún fallo.
+# El reloj de GitHub queda solo de respaldo: si llega y la cadena está andando, no hace nada; si la cadena se
+# paró, la vuelve a encender.
+#   Pausar el bot:   Actions → Ronda de Código Actual → ··· → Disable workflow.
+#   Encenderlo:      Enable workflow y después Run workflow (una sola vez).
 on:
   schedule:
-    # Cada hora de 9:12 a. m. a 10:12 p. m., hora de RD (13:12 a 02:12 UTC): 14 rondas al día.
-    # Cubre la tarde y la noche de México, EE. UU. y Centroamérica (8:12 p. m. en México es la última).
-    # GitHub a veces atrasa las rondas unos minutos.
     - cron: "12 13-23 * * *"
     - cron: "12 0-2 * * *"
   workflow_dispatch:
@@ -20,20 +31,96 @@ on:
         description: "Reel de muestra: lo manda solo a Telegram, sin publicar nada"
         type: boolean
         default: false
+      cadena:
+        description: "Lo usa el bot para encender la ronda siguiente (déjalo en «no»)"
+        type: choice
+        options: ["no", "ronda", "espera"]
+        default: "no"
 
 permissions:
-  contents: write
-
-concurrency:
-  group: ronda
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  ronda:
+  # Decide si a este arranque le toca hacer ronda y si le toca seguir la cadena
+  turno:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      ronda: ${{ steps.decidir.outputs.ronda }}
+      cadena: ${{ steps.decidir.outputs.cadena }}
+      inicio: ${{ steps.decidir.outputs.inicio }}
     steps:
+      - id: decidir
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          YO: ${{ github.run_id }}
+          EVENTO: ${{ github.event_name }}
+          CADENA: ${{ inputs.cadena || 'no' }}
+          MUESTRA: ${{ inputs.reel_muestra || inputs.solo_publicar || false }}
+        shell: python3 {0}
+        run: |
+          import json, os, time, urllib.request
+          E = os.environ
+          ronda, cadena = "si", "si"
+
+          def vivas():
+              """¿Cuántas rondas más viejas están andando o esperando su hora? (0 = la cadena está parada)"""
+              pedido = urllib.request.Request(
+                  f"https://api.github.com/repos/{E['REPO']}/actions/workflows/ronda.yml/runs?per_page=30",
+                  headers={"Authorization": f"Bearer {E['GH_TOKEN']}", "Accept": "application/vnd.github+json"})
+              for i in range(3):
+                  try:
+                      with urllib.request.urlopen(pedido, timeout=30) as r:
+                          corridas = json.load(r)["workflow_runs"]
+                      return sum(1 for c in corridas if c["id"] < int(E["YO"]) and c["status"] != "completed"
+                                 and not c["display_title"].startswith(("Muestra", "Solo")))
+                  except Exception as e:
+                      print("GitHub no contestó la lista de rondas:", type(e).__name__)
+                      time.sleep(10)
+              return 0
+
+          if E["CADENA"] == "ronda":
+              print("Ronda de la cadena")
+          elif E["CADENA"] == "espera":
+              ronda = "no"
+              print("Relevo de la noche: solo espera")
+          elif E["MUESTRA"] == "true":
+              cadena = "no"
+              print("Muestra o solo publicar: no toca la cadena")
+          elif vivas():
+              cadena = "no"
+              if E["EVENTO"] == "schedule":
+                  ronda = "no"
+              print("La cadena ya está andando")
+          else:
+              print("La cadena estaba parada: se enciende")
+              # el reloj de GitHub a veces llega de madrugada: ahí no se publica, solo se espera la primera ronda
+              minuto = int(time.time() - 4 * 3600) % 86400 // 60
+              if E["EVENTO"] == "schedule" and not 540 <= minuto <= 1370:
+                  ronda = "no"
+          print(f"ronda={ronda} cadena={cadena}")
+          with open(E["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"ronda={ronda}\ncadena={cadena}\ninicio={int(time.time())}\n")
+
+  ronda:
+    needs: turno
+    if: needs.turno.outputs.ronda == 'si'
+    runs-on: ubuntu-latest
+    # El bot reparte su propio tiempo; este límite es por si se traba
+    timeout-minutes: 48
+    permissions:
+      contents: write
+    concurrency:
+      group: ronda
+      cancel-in-progress: false
+    steps:
+      # ref: la rama al día → la ronda arranca con el historial más nuevo, aunque haya esperado en cola
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -94,3 +181,56 @@ jobs:
           git config user.email "codigoactual-bot@users.noreply.github.com"
           git add estado/
           git diff --cached --quiet || (git commit -m "Historial de la ronda" && (git push || (git pull -q --rebase && git push)))
+
+  # Espera hasta la próxima ronda y la enciende. Corre aunque la ronda haya fallado.
+  siguiente:
+    needs: [turno, ronda]
+    if: always() && needs.turno.outputs.cadena == 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions:
+      actions: write
+    concurrency:
+      group: relevo
+      cancel-in-progress: true
+    steps:
+      - name: Esperar la próxima ronda y encenderla
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RAMA: ${{ github.ref_name }}
+          INICIO: ${{ needs.turno.outputs.ronda == 'si' && needs.turno.outputs.inicio || '0' }}
+        shell: python3 -u {0}
+        run: |
+          import json, os, sys, time, urllib.request
+          E = os.environ
+          MINUTO, PRIMERA, ULTIMA = 12, 9, 22      # de 9:12 a. m. a 10:12 p. m., hora de RD
+          RELEVO = 330 * 60                        # una máquina de GitHub dura 6 horas como mucho
+          ahora = int(time.time()) - 4 * 3600      # RD es UTC-4 todo el año
+          # por lo menos 40 minutos después de que arrancó la ronda anterior
+          desde = max(ahora, int(E["INICIO"]) - 4 * 3600 + 40 * 60)
+          dia = ahora // 86400 * 86400
+          proxima = min(t for d in (0, 1) for h in range(PRIMERA, ULTIMA + 1)
+                        if (t := dia + d * 86400 + h * 3600 + MINUTO * 60) >= desde)
+          espera, modo = proxima - ahora, "ronda"
+          if espera > RELEVO:                      # la noche se cubre en dos relevos
+              espera, modo = RELEVO, "espera"
+          print("Próxima ronda:", time.strftime("%d/%m a las %H:%M", time.gmtime(proxima)),
+                f"(hora de RD). Espero {espera // 60} min.")
+          time.sleep(espera)
+          pedido = urllib.request.Request(
+              f"https://api.github.com/repos/{E['REPO']}/actions/workflows/ronda.yml/dispatches", method="POST",
+              data=json.dumps({"ref": E["RAMA"], "inputs": {"cadena": modo}}).encode(),
+              headers={"Authorization": f"Bearer {E['GH_TOKEN']}", "Accept": "application/vnd.github+json",
+                       "Content-Type": "application/json"})
+          for i in range(1, 9):
+              try:
+                  with urllib.request.urlopen(pedido, timeout=30) as r:
+                      print(f"Encendida ({modo}), respuesta {r.status}")
+                  time.sleep(30)                   # que la nueva ya esté en la lista antes de que esta termine
+                  sys.exit(0)
+              except Exception as e:
+                  print(f"GitHub no contestó bien ({e}); pruebo otra vez en {i * 20} s")
+                  time.sleep(i * 20)
+          print("::error::No se pudo encender la próxima ronda. La enciende el reloj de GitHub cuando llegue.")
+          sys.exit(1)

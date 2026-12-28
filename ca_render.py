@@ -21,12 +21,41 @@ FUENTES = {
 }
 
 
+def _sirve(ruta, nombre):
+    """¿El archivo está y se puede abrir?"""
+    try:
+        if nombre.endswith(".png"):
+            with Image.open(ruta) as im:
+                im.load()
+        else:
+            ImageFont.truetype(ruta, 20)
+        return True
+    except Exception:  # noqa: BLE001  (no está, está a medias o no es lo que dice ser)
+        return False
+
+
 def asegurar_fuentes():
+    """Baja las letras y la sirena solo si faltan o están dañadas.
+    Antes se miraba solo el tamaño (menos de 1000 bytes = volver a bajar) y la sirena pesa 940: se bajaba de
+    internet en cada imagen. El 28/12/2026 GitHub contestó otra cosa, eso reemplazó a la sirena buena y la
+    ronda se cayó. Ahora lo que se baja se revisa antes de ponerlo en su sitio."""
     os.makedirs(FD, exist_ok=True)
     for n, url in FUENTES.items():
         p = os.path.join(FD, n)
-        if not os.path.exists(p) or os.path.getsize(p) < 1000:
-            subprocess.run(["curl", "-sSL", "-o", p, url], check=True)
+        if _sirve(p, n):
+            continue
+        nuevo = p + ".nuevo"
+        subprocess.run(["curl", "-fsSL", "--retry", "3", "-m", "60", "-o", nuevo, url], check=False)
+        if _sirve(nuevo, n):
+            os.replace(nuevo, p)
+        elif os.path.exists(nuevo):
+            os.remove(nuevo)
+
+
+def abrir_sirena():
+    """La sirena de las alertas, o None si no se pudo abrir (la imagen sale igual, sin ella)."""
+    ruta = os.path.join(FD, "sirena.png")
+    return Image.open(ruta).convert("RGBA") if _sirve(ruta, "sirena.png") else None
 
 
 def fuente(nombre, tam, peso):
@@ -135,7 +164,7 @@ def render(a):
     asegurar_fuentes()
     toks = tokens(a.titulo)
     margen_x, ancho = 66, W - 66 - 44
-    sirena = Image.open(os.path.join(FD, "sirena.png")).convert("RGBA") if a.alerta else None
+    sirena = abrir_sirena() if a.alerta else None
 
     # tamaño del título: lo más grande posible hasta 4 líneas
     for tam in range(52, 30, -2):

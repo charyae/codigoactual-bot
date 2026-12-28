@@ -90,6 +90,8 @@ def videos_en_pagina(pagina, texto=""):
     hallados = []
     for red, patron, limpio in _PATRONES:
         for m in re.finditer(patron, t, re.I):
+            if "live_stream" in m.group(0):  # el reproductor de «en vivo» de un canal, no un video
+                continue
             hallados.append((m.start(), red, limpio(m)))
     out, vistos = [], set()
     for _, red, url in sorted(hallados):
@@ -144,7 +146,7 @@ def bajar(url, carpeta, dias_max=None):
                       "--max-filesize", "300M", "--match-filter", filtro,
                       "-o", os.path.join(carpeta, "original.%(ext)s"), url]
     try:
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=240)
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=100)  # uno trabado se comía 4 minutos
     except subprocess.TimeoutExpired:
         raise RuntimeError("tardó demasiado bajándolo") from None
     hechos = [f for f in os.listdir(carpeta) if f.startswith("original.") and not f.endswith((".part", ".ytdl"))]
@@ -496,7 +498,7 @@ def capa(titulo, categoria, salida, alerta=False):
     d = R.pestana_reel(lienzo, 66, banda_y - 20, categoria.upper(), fc, 40, 14, 35)
 
     f, trk, em, tam = m["f"], m["trk"], m["em"], m["tam"]
-    sirena = Image.open(os.path.join(R.FD, "sirena.png")).convert("RGBA") if alerta else None
+    sirena = R.abrir_sirena() if alerta else None
     y = banda_y + 40
     asc = f.getbbox("H")
     for i, linea in enumerate(m["lineas"]):

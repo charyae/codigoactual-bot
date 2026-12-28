@@ -95,7 +95,7 @@ MODELOS_LITE = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-
 POR_MEDIO = 25          # titulares que se leen por medio
 HORAS_VENTANA = 10      # solo noticias de las últimas X horas (si el medio trae hora)
 DIAS_HISTORIAL = 7
-LIMITE_SEGUNDOS = 13 * 60  # después de esto no empieza otra noticia (GitHub corta a los 25 min)
+LIMITE_SEGUNDOS = 13 * 60  # después de esto no empieza otra noticia (GitHub corta a los 48 min)
 MARCA = "Código Actual TV"
 ETIQUETA = "#CodigoActualTV"
 CATEGORIAS = ["INTERNACIONALES", "EE. UU.", "EUROPA", "MEDIO ORIENTE", "LATINOAMÉRICA", "ASIA",
@@ -209,12 +209,31 @@ def _modelos(rapido):
     return ([preferido] if preferido else []) + [m for m in lista if m != preferido]
 
 
-def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False, media=None):
+# Modelos «en pausa»: el que se queda pegado o se quedó sin cupo no se vuelve a probar por un rato.
+# (28/12/2026: en 92 rondas hubo 157 esperas de 90 segundos a un modelo que no contestó, hasta 9 en la misma
+# ronda; eso se comía los 25 minutos y GitHub cortaba la ronda con el reel a medio hacer.)
+_PAUSA = {}                # modelo -> hora hasta la que descansa
+ULTIMO_MODELO = [""]       # el que contestó la última vez
+FIN_GEMINI = [None]        # hora límite para seguir insistiendo (la pone la etapa de los reels)
+
+
+def _pausa_por_error(codigo, cuerpo):
+    """Segundos que descansa un modelo según el error que dio."""
+    if codigo == 429:
+        if "PerDay" in cuerpo:  # se acabó el cupo gratis del día: no vale la pena insistir en esta ronda
+            return 3 * 3600
+        m = re.search(r'"retryDelay":\s*"(\d+)', cuerpo)
+        return min(600, int(m.group(1)) + 1) if m else 60
+    return 45  # saturado (503 y parecidos)
+
+
+def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False, media=None, evitar=()):
     """Llama a Gemini y devuelve el JSON de la respuesta.
 
     rapido=True usa primero los modelos Lite (para tareas simples como revisar fotos).
-    Si un modelo está saturado (503/429/500) se pasa al siguiente sin esperar; después de
-    probarlos todos, espera un poco y hace una segunda vuelta.
+    Si un modelo está saturado (503/429/500) o no contesta, se pasa al siguiente sin esperar y ese descansa
+    un rato; después de probarlos todos, espera un poco y hace otra vuelta.
+    evitar: modelos que ya contestaron mal esta misma pregunta (se dejan para lo último).
     """
     clave = os.environ["GEMINI_API_KEY"]
     partes = [{"text": prompt}]
@@ -229,24 +248,36 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False,
     }
     if sistema:
         cuerpo["systemInstruction"] = {"parts": [{"text": sistema}]}
-    ultimo = ""
+    ultimo = "se acabó el tiempo de la ronda para Gemini"
     descartados = set()  # modelos que no existen o no se pueden usar con esta clave
+    tiempo = 45 if rapido and not media else 90
+
+    def queda():
+        return FIN_GEMINI[0] - time.time() if FIN_GEMINI[0] else 10 ** 6
+
     # Cuando Google está saturado (503 en todos los modelos) se vuelve a probar con esperas más largas
     # (15 s, 45 s y 90 s) antes de rendirse: así una saturación de un par de minutos no tumba la ronda.
     for vuelta, espera in enumerate((0, 15, 45, 90)):
+        if queda() < espera + 10:
+            break
         if espera:
             log(f"  Gemini: todos los modelos ocupados; se vuelve a probar en {espera} s")
             time.sleep(espera)
-        for modelo in _modelos(rapido):
-            if modelo in descartados:
-                continue
+        todos = [m for m in _modelos(rapido) if m not in descartados]
+        libres = [m for m in todos if _PAUSA.get(m, 0) <= time.time()]
+        # si todos están descansando, se prueban empezando por el que menos descanso le queda
+        orden = libres or sorted(todos, key=lambda m: _PAUSA.get(m, 0))
+        for modelo in sorted(orden, key=lambda m: m in evitar):
+            if queda() < 10:
+                break
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
             try:
-                r = requests.post(url, json=cuerpo, timeout=(10, 90),
+                r = requests.post(url, json=cuerpo, timeout=(10, min(tiempo, max(10, queda()))),
                                   headers={"x-goog-api-key": clave, "Content-Type": "application/json"})
             except requests.RequestException as e:
                 ultimo = f"{modelo}: {e}"
                 log("  Gemini:", ultimo[:200])
+                _PAUSA[modelo] = time.time() + 600  # se quedó pegado: 10 minutos sin probarlo
                 continue
             if r.status_code == 200:
                 datos = r.json()
@@ -254,14 +285,18 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False,
                     partes_r = datos["candidates"][0]["content"]["parts"]
                     texto = "".join(p.get("text", "") for p in partes_r if not p.get("thought"))
                     time.sleep(2)  # respeta el límite por minuto del plan gratis
-                    return _extraer_json(texto)
+                    respuesta = _extraer_json(texto)
+                    ULTIMO_MODELO[0] = modelo
+                    return respuesta
                 except (KeyError, IndexError, json.JSONDecodeError) as e:
                     ultimo = f"respuesta inesperada de {modelo}: {e} {str(datos)[:200]}"
                     log("  Gemini:", ultimo)
                     continue
             ultimo = f"{modelo} HTTP {r.status_code}: {r.text[:200]}"
             log("  Gemini:", " ".join(ultimo.split())[:200])
-            if r.status_code not in (429, 500, 502, 503, 504):
+            if r.status_code in (429, 500, 502, 503, 504):
+                _PAUSA[modelo] = time.time() + _pausa_por_error(r.status_code, r.text)
+            else:
                 descartados.add(modelo)
     raise ErrorGemini(ultimo)
 
@@ -559,6 +594,69 @@ SISTEMA_EDITOR = (
 )
 
 
+def _lista_de_noticias(datos):
+    """La lista de noticias de la respuesta, venga como venga ({"noticias": […]}, […] o [{"noticias": […]}])."""
+    if isinstance(datos, dict):
+        if isinstance(datos.get("noticias"), list):
+            return datos["noticias"]
+        if datos.get("ids"):
+            return [datos]
+        listas = [v for v in datos.values() if isinstance(v, list) and any(isinstance(x, dict) for x in v)]
+        return listas[0] if listas else []
+    if isinstance(datos, list):
+        if len(datos) == 1 and isinstance(datos[0], dict) and not datos[0].get("ids"):
+            return _lista_de_noticias(datos[0])
+        return datos
+    return []
+
+
+def _ids_enteros(ids, total):
+    """Los modelos chiquitos a veces dan los ids como texto («12» o «[12]»)."""
+    out = []
+    for i in ids if isinstance(ids, list) else [ids]:
+        m = re.search(r"\d+", str(i)) if not isinstance(i, bool) else None
+        if m and 0 <= int(m.group(0)) < total and int(m.group(0)) not in out:
+            out.append(int(m.group(0)))
+    return out
+
+
+def _interpretar_seleccion(datos, items, linea, cuenta, nombres):
+    """Convierte la respuesta del editor en candidatas, quitando las que no cumplen las reglas."""
+    elegidas = []
+    for n in _lista_de_noticias(datos):
+        if not isinstance(n, dict):
+            continue
+        ids = _ids_enteros(n.get("ids", []), len(items))
+        grupo = [items[i] for i in ids]
+        medios = {g["medio"].lower() for g in grupo}
+        directos = [g for g in grupo if g["directo"]]
+        if len(medios) < 2 or not directos:
+            contar("no salió en 2 medios")
+            continue
+        if linea and str(n.get("efecto_linea", "")).lower().startswith("desfavorable"):
+            log(f"  descartada por la línea editorial: {n.get('tema')}")
+            contar("línea editorial")
+            continue
+        figuras = [f for f in (n.get("figuras") or []) if f in nombres]
+        llenas = [f for f in figuras if cuenta.get(f, 0) >= next(
+            (d.get("maximo", 3) for d in linea.get("destacar_cada_semana", []) if d["nombre"] == f), 3)]
+        if llenas:
+            # con código, no con el nombre: los registros de las rondas son públicos
+            log(f"  saltada (ya se llegó al máximo de la semana de "
+                f"{', '.join(codigo_figura(linea, f) or '?' for f in llenas)}): {n.get('tema')}")
+            contar("cuota de la semana llena")
+            continue
+        carril = "ambos"  # Código Actual: todo va a Facebook, Instagram y TikTok
+        try:
+            viral = max(1, min(10, int(n.get("viral", 5))))
+        except (TypeError, ValueError):
+            viral = 5
+        elegidas.append({"tema": str(n.get("tema") or directos[0]["titulo"]),
+                         "categoria": n.get("categoria", "INTERNACIONALES"), "grupo": grupo, "figuras": figuras,
+                         "carril": carril, "viral": viral, "porque": str(n.get("porque", ""))[:80]})
+    return elegidas
+
+
 def seleccionar(items, historial, cantidad):
     linea = cargar_linea()
     cuenta = conteo_semana(historial, linea)
@@ -600,38 +698,20 @@ def seleccionar(items, historial, cantidad):
         'comentar; 5 = normal; 1-3 = ruedas de prensa, anuncios, actos), '
         '"porque": "en 8 palabras o menos, por qué da de qué hablar (o por qué no)"}]}'
     )
-    datos = gemini(prompt, sistema=SISTEMA_EDITOR, temperatura=0.2)
-    lista = datos if isinstance(datos, list) else datos.get("noticias", []) if isinstance(datos, dict) else []
-    elegidas = []
-    for n in lista:
-        if not isinstance(n, dict):
-            continue
-        ids = list(dict.fromkeys(i for i in n.get("ids", []) if isinstance(i, int) and 0 <= i < len(items)))
-        grupo = [items[i] for i in ids]
-        medios = {g["medio"].lower() for g in grupo}
-        directos = [g for g in grupo if g["directo"]]
-        if len(medios) < 2 or not directos:
-            contar("no salió en 2 medios")
-            continue
-        if linea and str(n.get("efecto_linea", "")).lower().startswith("desfavorable"):
-            log(f"  descartada por la línea editorial: {n.get('tema')}")
-            contar("línea editorial")
-            continue
-        figuras = [f for f in n.get("figuras", []) if f in nombres]
-        llenas = [f for f in figuras if cuenta.get(f, 0) >= next(
-            (d.get("maximo", 3) for d in linea.get("destacar_cada_semana", []) if d["nombre"] == f), 3)]
-        if llenas:
-            log(f"  saltada (ya se llegó al máximo de la semana de {', '.join(llenas)}): {n.get('tema')}")
-            contar("cuota de la semana llena")
-            continue
-        carril = "ambos"  # Código Actual: todo va a Facebook, Instagram y TikTok
-        try:
-            viral = max(1, min(10, int(n.get("viral", 5))))
-        except (TypeError, ValueError):
-            viral = 5
-        elegidas.append({"tema": n.get("tema", directos[0]["titulo"]),
-                         "categoria": n.get("categoria", "INTERNACIONALES"), "grupo": grupo, "figuras": figuras,
-                         "carril": carril, "viral": viral, "porque": str(n.get("porque", ""))[:80]})
+    # Si un modelo contesta sin ninguna noticia que sirva, se le pide a otro (28/12/2026: gemini-3.5-flash-lite
+    # contestó vacío en 8 de 49 rondas y cada una de esas rondas se perdió entera)
+    elegidas, malos = [], set()
+    for intento in range(3):
+        datos = gemini(prompt, sistema=SISTEMA_EDITOR, temperatura=0.2 + 0.15 * intento, evitar=malos)
+        MOTIVOS.clear()
+        elegidas = _interpretar_seleccion(datos, items, linea, cuenta, nombres)
+        if elegidas:
+            break
+        malos.add(ULTIMO_MODELO[0])
+        # sin copiar la respuesta: los registros de las rondas son públicos
+        detalle = ", ".join(f"{k}: {v}" for k, v in MOTIVOS.items()) or \
+            f"contestó {type(datos).__name__} con {len(_lista_de_noticias(datos))} noticias"
+        log(f"  {ULTIMO_MODELO[0]} no dio ninguna noticia que sirva ({detalle}); se le pide a otro modelo")
 
     # Las que ayudan a llegar al mínimo de la semana van primero
     def falta(e):
@@ -1022,12 +1102,40 @@ def limpiar_guion(guion, pie):
 # ----------------------------------------------------------------------------- Telegram
 
 def tg(metodo, timeout=60, **kw):
+    """Llama a Telegram. Si la conexión se corta, prueba otra vez (hasta 4): un corte de un segundo tumbaba la
+    ronda entera y la noticia se quedaba sin publicar (5 veces del 17 al 23/12/2026 entre los dos bots)."""
     token = os.environ["TELEGRAM_TOKEN"]
-    r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", timeout=timeout, **kw)
-    datos = r.json()
-    if not datos.get("ok"):
-        raise RuntimeError(f"Telegram {metodo}: {datos.get('description')}")
-    return datos["result"]
+    error = None
+    for intento in range(4):
+        if intento:
+            time.sleep(4 * intento)
+        for archivo in (kw.get("files") or {}).values():  # el archivo se manda otra vez desde el principio
+            f = archivo[1] if isinstance(archivo, (tuple, list)) else archivo
+            if hasattr(f, "seek"):
+                f.seek(0)
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", timeout=timeout, **kw)
+            datos = r.json()
+        except (requests.RequestException, ValueError) as e:
+            error = RuntimeError(f"Telegram {metodo}: no contestó ({type(e).__name__})")
+            log(f"  {error}; intento {intento + 1} de 4")
+            continue
+        if datos.get("ok"):
+            return datos["result"]
+        error = RuntimeError(f"Telegram {metodo}: {datos.get('description')}")
+        if r.status_code == 429 or r.status_code >= 500:  # muchas seguidas o caído: se espera lo que pida
+            time.sleep(min(30, int((datos.get("parameters") or {}).get("retry_after") or 0)))
+            continue
+        break
+    raise error
+
+
+def avisar(cid, texto):
+    """Un aviso suelto a Telegram. Si no sale, la ronda sigue."""
+    try:
+        tg("sendMessage", data={"chat_id": cid, "text": texto})
+    except Exception as e:  # noqa: BLE001
+        log(f"  no se pudo avisar por Telegram: {str(e)[:150]}")
 
 
 def chat_id():
@@ -1238,12 +1346,16 @@ def publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril="
                         os.path.join(SALIDA, "hoja1.jpg")], check=False, timeout=120)
         with open(os.path.join(SALIDA, "noticia1.txt"), "w", encoding="utf-8") as f:
             f.write(nota["titulo_limpio"] + "\n\n" + nota["pie"] + aviso_video(nota) + "\n")
-    with open(ruta, "rb") as f:
-        enviado = tg("sendVideo", data={"chat_id": cid, "caption": nota["pie"][:1000], "supports_streaming": "true",
-                                        "width": 1080, "height": 1350, "duration": int(dur)},
-                     files={"video": ("codigoactual.mp4", f, "video/mp4")}, timeout=300)
+    mensaje = None  # si Telegram falla, el reel se publica igual
+    try:
+        with open(ruta, "rb") as f:
+            mensaje = tg("sendVideo", data={"chat_id": cid, "caption": nota["pie"][:1000], "supports_streaming": "true",
+                                            "width": 1080, "height": 1350, "duration": int(dur)},
+                         files={"video": ("codigoactual.mp4", f, "video/mp4")}, timeout=300)["message_id"]
+    except Exception as e:  # noqa: BLE001
+        log(f"  no se pudo mandar el reel a Telegram ({str(e)[:150]}); se publica igual")
     if REEL_MUESTRA:
-        _responder(cid, enviado["message_id"], "🎬 Reel de muestra: no se publicó nada.\n"
+        _responder(cid, mensaje, "🎬 Reel de muestra: no se publicó nada.\n"
                    f"Se habría publicado en: {' y '.join(sorted(redes | ({'tiktok'} if 'instagram' in redes else set()))).title()} "
                    f"(carril {carril_noticia}, {noticia.get('viral', '?')}/10: {noticia.get('porque', '')})"
                    + aviso_video(nota))
@@ -1281,7 +1393,7 @@ def publicar_reel_de_la_ronda(ruta, dur, nota, noticia, historial, cid, carril="
                     lineas.append(f"⚠️ Reel en TikTok no salió: {str(e)[:250]}")
             else:
                 lineas.append(f"⏸️ Reel en TikTok: ya salieron {LIMITE_TIKTOK} en 24 horas, que es lo más que deja.")
-    _responder(cid, enviado["message_id"], "\n".join(lineas) + aviso_video(nota))
+    _responder(cid, mensaje, "\n".join(lineas) + aviso_video(nota))
     REEL_EN_RONDA[0] += 1
     historial.append({
         "reel": True, **info,
@@ -1415,13 +1527,27 @@ def _botones(que="Publicar"):
     ]})
 
 
+class CorteMeta(RuntimeError):
+    """Se cortó la conexión con Meta: no se sabe si lo último que se mandó llegó o no."""
+
+
 def graph(metodo, ruta, params=None, files=None, token=None):
     p = dict(params or {})
     p["access_token"] = (token or os.environ["META_PAGE_TOKEN"]).strip()
-    if metodo == "GET":
-        r = requests.get(f"{GRAPH}/{ruta}", params=p, timeout=60)
+    # las consultas se repiten si se corta la conexión; las publicaciones no, para no publicar doble
+    for intento in range(3 if metodo == "GET" else 1):
+        if intento:
+            time.sleep(5)
+        try:
+            if metodo == "GET":
+                r = requests.get(f"{GRAPH}/{ruta}", params=p, timeout=60)
+            else:
+                r = requests.post(f"{GRAPH}/{ruta}", data=p, files=files, timeout=180)
+            break
+        except requests.RequestException as e:
+            corte = type(e).__name__
     else:
-        r = requests.post(f"{GRAPH}/{ruta}", data=p, files=files, timeout=180)
+        raise CorteMeta(f"Meta no contestó ({corte})")
     try:
         datos = r.json()
     except ValueError:
@@ -1518,7 +1644,20 @@ def _ig_publicar(cont, intentos, pausa):
         time.sleep(pausa)
     else:
         raise RuntimeError("Instagram tardó demasiado procesando el archivo")
-    media = graph("POST", f"{META_IG_ID}/media_publish", params={"creation_id": cont})["id"]
+    for n in range(4):
+        try:
+            media = graph("POST", f"{META_IG_ID}/media_publish", params={"creation_id": cont})["id"]
+            break
+        except CorteMeta:  # se cortó justo al publicar: si ya salió, no se publica otra vez
+            time.sleep(10)
+            if graph("GET", cont, params={"fields": "status_code"}).get("status_code") == "PUBLISHED":
+                return "https://www.instagram.com/codigoactualtv/"
+            if n == 3:
+                raise
+        except RuntimeError as e:  # 9007: todavía no está listo de verdad (no se publicó nada)
+            if "9007" not in str(e) or n == 3:
+                raise
+            time.sleep(10)
     try:
         return graph("GET", media, params={"fields": "permalink"}).get("permalink") or "https://www.instagram.com/codigoactualtv/"
     except RuntimeError:
@@ -1562,9 +1701,12 @@ def publicar_instagram(url_imagen, texto):
 def _rupload(url, datos):
     """Sube un video a los servidores de Meta (rupload)."""
     token = os.environ["META_PAGE_TOKEN"].strip()
-    r = requests.post(url, data=datos, timeout=600, headers={
-        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(datos)),
-        "Content-Type": "application/octet-stream"})
+    try:
+        r = requests.post(url, data=datos, timeout=600, headers={
+            "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(datos)),
+            "Content-Type": "application/octet-stream"})
+    except requests.RequestException as e:  # todavía no se ha publicado nada: se puede reintentar
+        raise RuntimeError(f"se cortó la subida del video a Meta ({type(e).__name__})") from None
     try:
         res = r.json()
     except ValueError:
@@ -1602,6 +1744,8 @@ def publicar_facebook_reel(video, texto, portada=None):
             poner_portada_facebook(vid, portada)
         _like_reel(vid)
         return f"https://www.facebook.com/reel/{vid}"
+    except CorteMeta:  # no se sabe si salió: mejor no publicarlo otra vez como video normal
+        raise
     except RuntimeError as e:
         # si los Reels fallan, se publica como video normal de la página
         log(f"  reel de Facebook falló ({e}); se intenta como video normal")
@@ -1908,8 +2052,9 @@ def _responder(cid, msg_id, texto):
         texto = texto + "\n" + "\n".join(NOTAS_LIKE)
         NOTAS_LIKE.clear()
     try:
-        datos = {"chat_id": cid, "text": texto, "reply_to_message_id": msg_id,
-                 "disable_web_page_preview": True}
+        datos = {"chat_id": cid, "text": texto, "disable_web_page_preview": True}
+        if msg_id:  # sin mensaje al que responder (Telegram falló antes), va suelto
+            datos["reply_to_message_id"] = msg_id
         botones = _botones_like(texto)
         if botones:
             datos["reply_markup"] = json.dumps({"inline_keyboard": botones})
@@ -2102,7 +2247,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
             procesar_aprobaciones(cid)
         except Exception as e:  # noqa: BLE001
             traceback.print_exc()
-            tg("sendMessage", data={"chat_id": cid, "text": f"⚠️ Error al revisar las aprobaciones: {str(e)[:300]}"})
+            avisar(cid, f"⚠️ Error al revisar las aprobaciones: {str(e)[:300]}")
     if solo_publicar:
         log("Solo se publicaron las aprobadas (no se buscaron noticias nuevas).")
         return []
@@ -2150,19 +2295,9 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
         return _parecida(noticia, urls_img, palabras_img)
 
     hechas = []
-    for noticia in ([] if REEL_MUESTRA else candidatas):  # en las muestras de reel solo se hace el reel
-        if len(hechas) >= cantidad:
-            break
-        if ya_salio_en_reel(noticia):
-            log(f"\n→ {noticia['tema']}: ya salió en reel, no se publica en imagen")
-            contar("ya salió en reel")
-            continue
-        if ya_salio_en_imagen(noticia):
-            log(f"\n→ {noticia['tema']}: ya salió en imagen (queda disponible para reel)")
-            continue
-        if time.time() - inicio > LIMITE_SEGUNDOS:
-            log("\nSe acabó el tiempo de esta ronda; lo demás queda para la próxima.")
-            break
+
+    def preparar_y_publicar(noticia):
+        """Busca la foto, redacta, arma la imagen y la publica."""
         log(f"\n→ {noticia['tema']}")
         directos = [g for g in noticia["grupo"] if g["directo"]][:4]
         articulos = leer_noticia(noticia)
@@ -2179,11 +2314,11 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
             if not articulos or len(vigentes) < 2:
                 log("    sin la vieja ya no sale en 2 medios, se salta")
                 contar("noticia vieja")
-                continue
+                return
         if not any(len(a["texto"]) >= 300 for a in articulos):
             log("    sin texto suficiente, se salta")
             contar("no se pudo leer el artículo")
-            continue
+            return
 
         fotos = [(a["imagen"], a["medio"], a["link"]) for a in articulos if a.get("imagen")]
         fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes", [])]
@@ -2193,7 +2328,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
         if not ruta_foto:
             log("    sin foto limpia (o solo fotos ya usadas), se salta")
             contar("sin foto limpia")
-            continue
+            return
         usadas["urls"].add(url_foto)
         usadas["huellas"].add(huella_foto)
 
@@ -2202,7 +2337,7 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
         except ErrorGemini as e:
             log(f"    no se pudo redactar: {e}")
             contar("Gemini no pudo redactarla")
-            continue
+            return
 
         # «ÚLTIMO MINUTO» solo si algún medio la publicó en las últimas 2 horas
         limite = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=2)
@@ -2227,13 +2362,17 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
 
         # Se manda enseguida, sin esperar a la otra noticia
         if not sin_enviar:
-            enviados = enviar(cid, nota, n, ruta_img, ruta_video, dur)
+            try:
+                enviados = enviar(cid, nota, n, ruta_img, ruta_video, dur)
+            except Exception as e:  # noqa: BLE001
+                log(f"    no se pudo mandar a Telegram ({str(e)[:150]}); se publica igual")
+                enviados = [{"message_id": None}]
             if REEL_MUESTRA:
                 _responder(cid, enviados[-1]["message_id"],
                            ("🎬 Reel de muestra: no se publicó nada en Facebook, Instagram ni TikTok."
                             if ruta_video else f"⚠️ El reel de muestra no salió: {nota.get('reel_error', 'sin detalle')}")
                            + aviso_video(nota))
-                continue
+                return
             publicado = {}
             if meta_activo() and not APROBAR:
                 log("    publicando en Facebook e Instagram…")
@@ -2257,6 +2396,26 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
             })
             guardar_historial(historial)
 
+    for noticia in ([] if REEL_MUESTRA else candidatas):  # en las muestras de reel solo se hace el reel
+        if len(hechas) >= cantidad:
+            break
+        if ya_salio_en_reel(noticia):
+            log(f"\n→ {noticia['tema']}: ya salió en reel, no se publica en imagen")
+            contar("ya salió en reel")
+            continue
+        if ya_salio_en_imagen(noticia):
+            log(f"\n→ {noticia['tema']}: ya salió en imagen (queda disponible para reel)")
+            continue
+        if time.time() - inicio > LIMITE_SEGUNDOS:
+            log("\nSe acabó el tiempo de esta ronda; lo demás queda para la próxima.")
+            break
+        try:
+            preparar_y_publicar(noticia)
+        except Exception as e:  # noqa: BLE001  (antes una sola noticia con problemas tumbaba la ronda entera)
+            log(f"    esta noticia falló y se salta: {type(e).__name__}: {str(e)[:200]}")
+            traceback.print_exc()
+            contar("falló al prepararla")
+
     # Reel de la ronda: entre las noticias del momento, la que tenga VIDEO REAL
     if not sin_enviar and candidatas:
         hacer, motivo = quiere_reel({}, historial)
@@ -2272,13 +2431,13 @@ def ronda(cantidad, sin_enviar=False, solo_publicar=False):
     if not hechas and not sin_enviar and not REEL_MUESTRA:
         directos = sum(1 for i in items if i["directo"])
         detalle = "\n".join(f"• {k}: {v}" for k, v in sorted(MOTIVOS.items(), key=lambda x: -x[1]))
-        tg("sendMessage", data={"chat_id": cid, "text":
+        avisar(cid,
             f"Código Actual · ronda de las {ahora_rd().strftime('%I:%M %p')}: no encontré noticias nuevas "
             "confirmadas en 2 medios y con foto limpia. Pruebo otra vez en la próxima ronda.\n\n"
             f"Leí {directos} titulares nuevos."
             + (f" No respondieron: {', '.join(FALLIDOS)}." if FALLIDOS else "")
             + (f" Noticias descartadas y por qué:\n{detalle}" if detalle else
-               " Ninguna noticia salió en 2 medios a la vez.")})
+               " Ninguna noticia salió en 2 medios a la vez."))
     if not sin_enviar:
         guardar_historial(historial)
     log(f"\nListo: {len(hechas)} noticia(s) en {time.time() - inicio:.0f} s.")
@@ -2300,7 +2459,7 @@ def main():
     except Exception as e:  # noqa: BLE001
         traceback.print_exc()
         # Google saturado (no es una falla del bot): la ronda se salta sin marcar error, la próxima sigue normal
-        saturado = isinstance(e, ErrorGemini) and any(f"HTTP {c}" in str(e) for c in (429, 500, 502, 503, 504))
+        saturado = isinstance(e, ErrorGemini) and not any(f"HTTP {c}" in str(e) for c in (400, 401, 403, 404))
         if not a.sin_enviar and os.getenv("TELEGRAM_TOKEN"):
             try:
                 tg("sendMessage", data={"chat_id": chat_id(), "text": (

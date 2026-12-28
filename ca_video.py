@@ -167,7 +167,7 @@ def capa_franja(titulo, categoria, alerta):
     toks = R.tokens(titulo)
     margen_x = 66
     ancho = W - margen_x - MARGEN_DER
-    sirena = Image.open(os.path.join(R.FD, "sirena.png")).convert("RGBA") if alerta else None
+    sirena = R.abrir_sirena() if alerta else None
     for tam in range(56, 30, -2):
         f = R.fuente("Montserrat.ttf", tam, 720)
         trk = tam * 0.085
