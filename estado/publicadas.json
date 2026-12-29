@@ -2040,5 +2040,42 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-29T13:15:44+00:00",
+  "tema": "Ciclón bomba azota la costa este de EE. UU. dejando muertos y cortes masivos de luz",
+  "titulo": "Potente tormenta invernal deja al menos cuatro muertos y cientos de miles sin luz en Estados Unidos",
+  "urls": [
+   "https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.20minutos.es/internacional/paso-un-ciclon-bomba-deja-menos-cuatro-muertos-eeuu-cientos-miles-personas-sin-suministro-electrico_7078557_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b33617e216bc6-22560610.jpeg",
+  "huella": "2666959c8c6969f2",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-29T13:19:12+00:00",
+  "tema": "Videos captan el momento exacto de los bombardeos de EE. UU. en el puerto de La Habana",
+  "titulo": "Estados Unidos bombardea puerto de La Habana tras acusar a Cuba de almacenar armamento",
+  "urls": [
+   "https://www.abc.es/internacional/ataque-eeuu-sobre-cuba-cazas-f35-bombas-20261228111617-nt.html",
+   "https://www.20minutos.es/internacional/estruendos-destellos-asi-capto-una-camara-seguridad-impacto-ataque-eeuu-puerto-habana_7078692_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/video-capto-el-momento-exacto-del-ataque-de-estados-unidos-contra-cuba-asi-se-vivio-el-bombardeo-desde-las-cercanias-del-puerto-de-la-habana-3612428",
+   "https://www.eltiempo.com/mundo/latinoamerica/imagen-satelital-asi-quedaron-las-instalaciones-militares-en-cuba-tras-los-bombardeos-de-estados-unidos-contra-el-arsenal-de-drones-y-misiles-3612424"
+  ],
+  "figuras": [],
+  "video": "https://x.com/NewsWire_US/status/2137645113052483697",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
