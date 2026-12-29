@@ -2,44 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-22T16:54:54+00:00",
-  "tema": "Supremo ratifica condena a Rubiales por el beso no consentido",
-  "titulo": "El Supremo de España ratifica la condena contra Luis Rubiales por el beso a Jenni Hermoso",
-  "urls": [
-   "https://www.france24.com/es/europa/20261222-espa%C3%B1a-el-supremo-ratifica-la-condena-a-rubiales-por-el-beso-no-consentido-a-jenni-hermoso",
-   "https://es.euronews.com/2026/12/22/luis-rubiales-pierde-tribunal-supremo-queda-condenado-firme-por-el-beso-jenni-hermoso"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/04/53/56/1200x675_cmsv2_471920e5-f987-5f57-9e0c-ea39a43f328c-10045356.jpg",
-  "huella": "d2d2c0663e9a9d9f",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-22T16:59:30+00:00",
-  "tema": "Condena a prisión a médicos y personal por la muerte de Maradona",
-  "titulo": "Condenan a prisión a seis miembros del equipo médico por la muerte de Diego Maradona",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/cwzdd10431qdo?at_medium=RSS&at_campaign=rss",
-   "https://www.dw.com/es/el-médico-de-cabecera-de-maradona-condenado-a-10-años-de-prisión/a-80280498?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261222-la-justicia-argentina-da-su-veredicto-sobre-las-circunstancias-de-la-muerte-de-diego-maradona",
-   "https://www.france24.com/es/video/20261222-argentina-decide-si-seis-profesionales-sanitarios-son-responsables-de-la-muerte-de-maradona",
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261222-juicio-maradona-diez-nueve-y-ocho-a%C3%B1os-de-prisi%C3%B3n-para-los-principales-acusados"
-  ],
-  "figuras": [],
-  "video": "https://www.facebook.com/watch/?v=1226452346720718",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
   "fecha": "2026-12-22T17:48:46+00:00",
   "tema": "Encuentro entre Donald Trump y Gadi Eisenkot para tratar temas de Gaza e Irán",
   "titulo": "El nuevo primer ministro de Israel viaja a Florida para reunirse con Donald Trump",
@@ -2041,5 +2003,41 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-29T17:14:52+00:00",
+  "tema": "Imágenes satelitales revelan la destrucción tras el ataque de EE.UU. a Cuba",
+  "titulo": "Imágenes satelitales revelan daños tras ataque de Estados Unidos contra astillero naval en Cuba",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cmd99274dw1go?at_medium=RSS&at_campaign=rss",
+   "https://www.clarin.com/new-york-times-international-weekly/imagenes-satelitales-muestran-edificios-instalacion-naval-resultaron-danados-destruidos_0_rYEWYMJk4v.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/revelan-imagenes-satelitales-de-los-danos-en-cuba-tras-el-ataque-de-estados-unidos-al-menos-dos-edificios-quedaron-destruidos-en-la-habana-3612465"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b33b63dd42b8.r_d.1088-170-23483.jpeg",
+  "huella": "8392064652621a9b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-29T17:21:51+00:00",
+  "tema": "Putin admite que un misil ruso violó el espacio aéreo de Finlandia",
+  "titulo": "Putin admite que un misil ruso violó el espacio aéreo de Finlandia por error",
+  "urls": [
+   "https://www.rfi.fr/es/europa/20261229-putin-admite-responsabilidad-de-rusia-en-incursi%C3%B3n-de-misil-en-finlandia",
+   "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
+   "https://www.abc.es/internacional/putin-atribuye-misil-ruso-entro-finlandia-error-20261229121937-nt.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
