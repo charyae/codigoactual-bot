@@ -2064,5 +2064,41 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-29T00:14:54+00:00",
+  "tema": "Donald Trump anuncia nueva demanda penal contra Nicolás Maduro por enviar presos hacia EE. UU.",
+  "titulo": "Donald Trump anuncia nueva demanda contra Nicolás Maduro en Miami por liberar presos",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/28/6b32cd9ee9cf4aab5b8b4594.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-ee-uu-donald-trump-anuncia-que-agregaran-un-nuevo-procedimiento-judicial-contra-nicolas-maduro-se-sumara-al-del-narcotrafico-3612342"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/6355a52cbc3a539b1aadfa03fca6cfea/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/28/17984919635571.jpg",
+  "huella": "3366656b6662cb89",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-29T00:18:20+00:00",
+  "tema": "Régimen cubano despliega francotiradores en La Habana y pone a sus tropas en alerta de combate",
+  "titulo": "Régimen cubano rompe relaciones con EE. UU. y ordena despliegue militar tras bombardeo",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/28/6b32b8a5e4d4d897198b4584.html",
+   "https://www.abc.es/internacional/regimen-cubano-despliega-francotiradores-habana-ordena-tropas-20261228204500-nt.html",
+   "https://www.infobae.com/cuba/2026/12/28/yoani-sanchez-denuncio-un-operativo-policial-frente-a-su-edificio-tras-intervencion-militar-de-estados-unidos-en-la-habana/"
+  ],
+  "figuras": [],
+  "video": "https://www.infobae.com/cuba/2026/12/28/yoani-sanchez-denuncio-un-operativo-policial-frente-a-su-edificio-tras-intervencion-militar-de-estados-unidos-en-la-habana/",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
