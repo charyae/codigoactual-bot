@@ -3,41 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-22T20:48:46+00:00",
-  "tema": "Detención de red de espionaje ruso en Polonia",
-  "titulo": "Detienen en Polonia a cuatro presuntos criminales contratados por servicios de inteligencia rusos",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-tusk-celebra-arresto-cuatro-polacos-supuesto-sueldo-moscu-fue-mejor-pelicula-accion-20261222174917.html",
-   "https://www.20minutos.es/internacional/tusk-celebra-arresto-cuatro-polacos-supuesto-sueldo-putin-fue-como-mejor-pelicula-accion_7076865_0.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/10/11/6acb8d717e9531-84780331.jpeg",
-  "huella": "3569696972b0eccc",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-22T20:53:27+00:00",
-  "tema": "Tormenta invernal masiva amenaza los viajes de Navidad en EE. UU.",
-  "titulo": "Tormenta invernal amenaza los desplazamientos de Navidad en gran parte de Estados Unidos",
-  "urls": [
-   "https://www.20minutos.es/internacional/una-gran-tormenta-puede-afectar-los-desplazamientos-casi-todo-estados-unidos-durante-navidad_7076839_0.html",
-   "https://www.infobae.com/estados-unidos/2026/12/22/viajes-de-navidad-en-eeuu-podrian-complicarse-por-una-tormenta-invernal-que-zonas-estan-bajo-alerta/"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-22T21:41:57+00:00",
   "tema": "Deslizamientos de tierra mortales por lluvias en Perú",
   "titulo": "Al menos 48 personas fallecieron en Perú por dos voraces deslizamientos de tierra causados por intensas lluvias",
@@ -2035,5 +2000,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-29T21:15:12+00:00",
+  "tema": "Hija de Fidel Castro rompe el silencio y pide al régimen cubano admitir la derrota y negociar tras ataques",
+  "titulo": "Alina Fernández, hija de Fidel Castro, pide a su familia negociar tras ataques de EE. UU.",
+  "urls": [
+   "https://www.20minutos.es/internacional/hija-fidel-castro-defiende-presion-eeuu-sobre-cuba-pide-sentarse-negociar-que-miren-su-alrededor_7078885_0.html",
+   "https://www.clarin.com/estados-unidos/dense-cuenta-perdido-alina-fernandez-hija-fidel-castro-rompio-silencio-hablo-familia-cuba_0_SHorBpIX4i.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2008/05/13/810961a.jpg",
+  "huella": "db9bf9cdddecccc8",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
