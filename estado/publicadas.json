@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-22T18:55:42+00:00",
-  "tema": "Tormenta invernal amenaza viajes de Navidad en Estados Unidos",
-  "titulo": "Una poderosa amenaza los desplazamientos navideños en gran parte de Estados Unidos",
-  "urls": [
-   "https://www.20minutos.es/internacional/una-gran-tormenta-puede-afectar-los-desplazamientos-casi-todo-estados-unidos-durante-navidad_7076839_0.html",
-   "https://www.infobae.com/estados-unidos/2026/12/22/viajes-de-navidad-en-eeuu-podrian-complicarse-por-una-tormenta-invernal-que-zonas-estan-bajo-alerta/"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/12/04/693116628a5148-42372082.jpeg",
-  "huella": "7c3e190ccadcd4c0",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-22T19:56:50+00:00",
   "tema": "Zelenski anuncia el uso exitoso de un nuevo misil balístico ucraniano y logra apoyo de Trump",
   "titulo": "Volodímir Zelenski anuncia el primer ataque exitoso con el misil balístico ucraniano FP-7",
@@ -2036,5 +2018,41 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-29T19:15:32+00:00",
+  "tema": "Bombardeos rusos en Zaporiyia dejan varios muertos",
+  "titulo": "Ataques rusos en Zaporiyia dejan al menos cinco muertos y varios heridos según autoridades ucranianas",
+  "urls": [
+   "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-menos-tres-muertos-ataques-rusos-provincia-ucraniana-zaporiyia-20261229123728.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261229123728_1200.jpg",
+  "huella": "d3b0b235e5320ccc",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-29T19:21:42+00:00",
+  "tema": "Raúl Castro pide a su familia que lo maten antes de ser capturado por EE.UU.",
+  "titulo": "Raúl Castro habría pedido a su familia evitar su captura por parte de Estados Unidos",
+  "urls": [
+   "https://www.abc.es/internacional/raul-castro-pedido-familia-mate-capturado-eeuu-20261229185929-nt.html",
+   "https://www.clarin.com/mundo/raul-castro-pidio-familia-maten-estados-unidos-intenta-capturarlo-revelo-medio-britanico_0_kGkkV6JODC.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/esta-es-la-impactante-orden-que-raul-castro-habria-dado-a-su-familia-por-si-estados-unidos-intenta-capturarlo-vivo-tras-los-ataques-a-cuba-3612525"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 10
  }
 ]
