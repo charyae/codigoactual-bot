@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-22T14:05:12+00:00",
-  "tema": "Escalada de violencia en Irak tras ataque con dron y muertes de iraníes",
-  "titulo": "Irán acusa a Estados Unidos por ataque con dron en Irak que dejó cuatro muertos",
-  "urls": [
-   "https://www.dw.com/es/un-comandante-de-kataeb-hezbolá-muere-en-ataque-con-dron-en-irak/a-80273395?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-iran-acusa-eeuu-ataque-terrorista-vehiculo-irak-mato-cuatro-personas-incluidos-tres-iranies-20261222101915.html",
-   "https://www.europapress.es/internacional/noticia-iran-promete-dolorosa-venganza-precipitados-asesinatos-irak-20261222091228.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261222101915_1200.jpg",
-  "huella": "333919c91965ce4c",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-22T15:00:10+00:00",
   "tema": "Detienen a escritor de novela de vampiros acusado de inspirar un feminicidio en México",
   "titulo": "Detienen en México a un escritor de novelas por presuntamente inspirar un homicidio",
@@ -2077,5 +2058,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-29T14:16:42+00:00",
+  "tema": "El Vaticano presenta a Max, el perro chow chow que le regalaron al Papa",
+  "titulo": "El Vaticano presenta a Max, un cachorro chow chow recibido como regalo para la residencia pontificia",
+  "urls": [
+   "https://es.euronews.com/2026/12/29/segun-los-medios-el-papa-leo-xiv-acoge-a-un-chow-chow-en-el-vaticano",
+   "https://www.clarin.com/mundo/vaticano-presento-max-chow-chow-regalaron-leon-xiv-aclaro-mascota-personal-papa_0_S62O0pg4MR.html",
+   "https://www.vaticannews.va/es/papa/news/2026-12/max-un-cachorro-acogido-en-la-familia-pontificia.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/29/IiRDjTRJz_2000x1500__1.jpg",
+  "huella": "63604c0646ca0a18",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
