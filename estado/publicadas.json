@@ -3,41 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-22T22:44:50+00:00",
-  "tema": "Latinoamericanos deportados por el gobierno de Trump denuncian pesadilla tras ser enviados a África",
-  "titulo": "EE. UU. ha deportado a más de 200 migrantes latinoamericanos a la República Centroafricana",
-  "urls": [
-   "https://www.france24.com/es/%C3%A1frica/20261222-deportados-por-trump-a-rep%C3%BAblica-centroafricana-la-pesadilla-sin-fin-de-los-latinoamericanos",
-   "https://www.clarin.com/mundo/miedo-pesadilla-latinoamericanos-expulsados-donald-trump-enviados-africa_0_aFhYRTbVBl.html"
-  ],
-  "foto": "https://s.france24.com/media/display/83720fa4-fdf6-11f1-a790-c96e65c7c051/w:1024/p:16x9/82118d13a809c006ab59421b633da68bf74bea0c.jpg",
-  "huella": "d2d8478e4a0a2c2f",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-22T22:50:43+00:00",
-  "tema": "Latinoamericanos deportados por el gobierno de Trump denuncian pesadilla tras ser enviados a África",
-  "titulo": "Deportados por el gobierno de Donald Trump a República Centroafricana denuncian pesadilla y abandono",
-  "urls": [
-   "https://www.france24.com/es/%C3%A1frica/20261222-deportados-por-trump-a-rep%C3%BAblica-centroafricana-la-pesadilla-sin-fin-de-los-latinoamericanos",
-   "https://www.clarin.com/mundo/miedo-pesadilla-latinoamericanos-expulsados-donald-trump-enviados-africa_0_aFhYRTbVBl.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-22T23:40:53+00:00",
   "tema": "Bebé muere por hipotermia en Gaza mientras ONU denuncia bloqueo de ayuda",
   "titulo": "La ONU denuncia bloqueo de ayuda mientras mueren bebés por hipotermia en Gaza",
@@ -2017,5 +1982,26 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-29T23:13:34+00:00",
+  "tema": "Felipe VI encarga la formación de gobierno en España a Alberto Núñez Feijóo",
+  "titulo": "El rey Felipe VI encarga a Alberto Núñez Feijóo formar gobierno en España",
+  "urls": [
+   "https://www.dw.com/es/españa-alberto-núñez-feijóo-recibe-el-encargo-de-formar-gobierno/a-80316509?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/video/20261229-espa%C3%B1a-el-rey-felipe-vi-encarga-a-feij%C3%B3o-formar-gobierno-tras-las-elecciones",
+   "https://www.france24.com/es/europa/20261229-el-rey-de-espa%C3%B1a-encarga-al-conservador-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-la-formaci%C3%B3n-de-un-nuevo-gobierno",
+   "https://www.abc.es/internacional/ue-evita-condenar-ataque-eeuu-cuba-comunicado-20261229082019-nt.html",
+   "https://www.clarin.com/mundo/espana-cerca-investidura-felipe-vi-cierra-ronda-consultas-encarga-alberto-nunez-feijoo-formar-gobierno_0_e22gmp9ne3.html"
+  ],
+  "foto": "https://s.france24.com/media/display/8c4d8548-03d4-11f2-9367-59ec80bf33d0/w:1024/p:16x9/ES-20261229-151237-151434-CS.jpg",
+  "huella": "cccc417961686848",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 6
  }
 ]
