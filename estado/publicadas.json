@@ -3,42 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-22T15:57:30+00:00",
-  "tema": "Trump moviliza marines a Guantánamo ante posibles planes militares contra Cuba",
-  "titulo": "Senador demócrata advierte que una invasión a Cuba sería una invitación al desastre",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
-   "https://www.abc.es/internacional/ejercito-eeuu-realiza-entrenamientos-cerca-cuba-plenas-20261222124543-nt.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/trump-moviliza-cientos-de-marines-a-guantanamo-a-pocos-kilometros-de-la-habana-en-medio-de-los-planes-militares-de-ee-uu-sobre-cuba-3611175"
-  ],
-  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/22/1511970264-kxKC--1200x630@diario_abc.jpg",
-  "huella": "bb2727b3313838b2",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 10
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-22T16:00:52+00:00",
-  "tema": "Irán promete venganza tras ataque en Irak que dejó muertos iraníes",
-  "titulo": "Irán acusa a Estados Unidos de ataque terrorista que dejó cuatro muertos en Irak",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-iran-acusa-eeuu-ataque-terrorista-vehiculo-irak-mato-cuatro-personas-incluidos-tres-iranies-20261222101915.html",
-   "https://www.europapress.es/internacional/noticia-iran-promete-dolorosa-venganza-precipitados-asesinatos-irak-20261222091228.html"
-  ],
-  "figuras": [],
-  "video": "https://www.facebook.com/watch/?v=4650716981839982",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-22T16:54:54+00:00",
   "tema": "Supremo ratifica condena a Rubiales por el beso no consentido",
   "titulo": "El Supremo de España ratifica la condena contra Luis Rubiales por el beso a Jenni Hermoso",
@@ -2059,5 +2023,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-29T16:14:06+00:00",
+  "tema": "Polonia enviará pruebas a Moscú tras confirmar caída de dron ruso en su territorio",
+  "titulo": "Polonia confirma que dron caído en su territorio es de origen ruso y enviará pruebas",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-polonia-enviara-pruebas-kremlin-dron-cayo-pasado-sabado-territorio-ruso-20261229152802.html",
+   "https://www.clarin.com/mundo/polonia-confirmo-dron-cayo-territorio-ruso-enviara-pruebas-kremlin-queden-dudas_0_dvfSKmISJE.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/29/hFZV5hGa5_2000x1500__1.jpg",
+  "huella": "cecece1e3933331f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
