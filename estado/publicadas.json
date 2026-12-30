@@ -1,23 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-23T20:46:19+00:00",
-  "tema": "Tensión militar e inteligencia de EE. UU. detecta chips en drones de Irán",
-  "titulo": "Nvidia alquilará sus chips de inteligencia artificial para evitar el contrabando hacia China e Irán",
-  "urls": [
-   "https://www.france24.com/es/video/20261223-nyt-asegura-que-inteligencia-de-ee-uu-encontr%C3%B3-chips-de-nvidia-en-drones-de-ir%C3%A1n",
-   "https://es.euronews.com/2026/12/23/nvidia-mantendra-la-propiedad-de-sus-chips-de-ia-en-ventas-dudosas-segun-huang"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/02/00/58/1200x675_cmsv2_3a606cec-ea71-5a59-918f-246b224398ac-10020058.jpg",
-  "huella": "8d0f2d0d8d8bc9d9",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -2000,5 +1982,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T21:13:46+00:00",
+  "tema": "Supremo de Brasil rechaza rebajar condena de 27 años a Jair Bolsonaro por golpismo",
+  "titulo": "El Supremo de Brasil mantiene la pena de 27 años para Jair Bolsonaro por golpismo",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261230-el-supremo-de-brasil-decide-mantener-la-pena-de-27-a%C3%B1os-por-golpismo-para-bolsonaro",
+   "https://www.europapress.es/internacional/noticia-supremo-brasil-rechaza-rebajar-condena-golpismo-expresidente-jair-bolsonaro-20261230201446.html",
+   "https://www.20minutos.es/internacional/tribunal-supremo-brasil-rechaza-rebajar-condena-jair-bolsonaro-mantiene-27-anos-tres-meses_7079297_0.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261230201446_1200.jpg",
+  "huella": "8b8351718e293371",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
