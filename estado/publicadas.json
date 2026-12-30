@@ -3,27 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-23T19:52:52+00:00",
-  "tema": "Tensión en Líbano: protestas de Hezbolá y quema de árbol de Navidad",
-  "titulo": "Simpatizantes de Hezbolá bloquean vías en Beirut y queman un árbol navideño durante protestas",
-  "urls": [
-   "https://www.dw.com/es/bloqueos-de-calles-en-beirut-por-protestas-de-seguidores-de-hezbolá/a-80286121?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/medio-oriente/20261223-l%C3%ADbano-hezbol%C3%A1-sigue-protestando-en-las-calles-contra-la-orden-del-gobierno-de-entregar-las-armas",
-   "https://es.euronews.com/2026/12/23/gobierno-libanes-condena-quema-arbol-navidad-bloqueos-hezbola-beirut",
-   "https://es.euronews.com/2026/12/23/iran-respalda-hezbola-ante-amenazas-israel-por-creciente-escalada-politica-calles-libano",
-   "https://www.europapress.es/internacional/noticia-israel-confirma-bombardeo-contra-instalacion-hezbola-usada-fabricar-misiles-libano-20261223123629.html"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/04/58/29/1200x675_cmsv2_cb15c1c8-dc1e-57e1-a4a8-193208f2f33b-10045829.jpg",
-  "huella": "072f3a6662474e4e",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-23T20:46:19+00:00",
   "tema": "Tensión militar e inteligencia de EE. UU. detecta chips en drones de Irán",
   "titulo": "Nvidia alquilará sus chips de inteligencia artificial para evitar el contrabando hacia China e Irán",
@@ -1980,5 +1959,46 @@
   "video": null,
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T20:15:01+00:00",
+  "tema": "Netanyahu se atrinchera y se niega a entregar la residencia oficial a su sucesor Eisenkot",
+  "titulo": "Benjamín Netanyahu rechaza desalojar la residencia oficial en Jerusalén y su sucesor duerme en un hotel",
+  "urls": [
+   "https://www.rfi.fr/es/oriente-medio/20261230-israel-netanyahu-se-niega-a-abandonar-la-residencia-del-primer-ministro-en-jerusal%C3%A9n",
+   "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
+   "https://www.abc.es/internacional/netanyahu-rechaza-abandonar-residencia-destinada-nuevo-primer-20261230185959-nt.html",
+   "https://www.20minutos.es/internacional/gadi-eisenkot-alojado-una-vivienda-provisional-porque-netanyahu-se-niega-abandonar-residencia-oficial-jerusalen_7079276_0.html",
+   "https://www.clarin.com/mundo/insolito-traspaso-poder-israel-netanyahu-niega-mudarse-sucesor-duerme-hotel_0_kbmIo9FuxT.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/4IHGUVRARJKR3HCVJDO3N2J7TQ.jpg?auth=8aa4376e828d8ed0ee5d753225a475c8b726ec364bb3245c8a9643ad92f6c4a2&width=1200",
+  "huella": "02024e4c1e962c41",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-30T20:20:06+00:00",
+  "tema": "Netanyahu se atrinchera y se niega a entregar la residencia oficial a su sucesor Eisenkot",
+  "titulo": "Benjamín Netanyahu rechaza abandonar la residencia oficial en Jerusalén tras la llegada de Gadi Eisenkot",
+  "urls": [
+   "https://www.rfi.fr/es/oriente-medio/20261230-israel-netanyahu-se-niega-a-abandonar-la-residencia-del-primer-ministro-en-jerusal%C3%A9n",
+   "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
+   "https://www.abc.es/internacional/netanyahu-rechaza-abandonar-residencia-destinada-nuevo-primer-20261230185959-nt.html",
+   "https://www.20minutos.es/internacional/gadi-eisenkot-alojado-una-vivienda-provisional-porque-netanyahu-se-niega-abandonar-residencia-oficial-jerusalen_7079276_0.html",
+   "https://www.clarin.com/mundo/insolito-traspaso-poder-israel-netanyahu-niega-mudarse-sucesor-duerme-hotel_0_kbmIo9FuxT.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
