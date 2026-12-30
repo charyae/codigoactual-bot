@@ -1970,5 +1970,40 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T14:16:19+00:00",
+  "tema": "Fiscalía investiga posible feminicidio tras derrumbe con 8 muertos en Alemania",
+  "titulo": "La Fiscalía de Alemania investiga un posible ataque tras el derrumbe de un edificio con ocho muertos",
+  "urls": [
+   "https://www.dw.com/es/tragedia-en-leverkusen-derrumbe-de-edificio-deja-ocho-muertos/a-80318848?maca=spa-rss-sp-all-1122-rdf",
+   "https://elpais.com/internacional/2026-12-30/la-fiscalia-de-alemania-apunta-a-un-feminicidio-como-posible-causa-del-derrumbe-de-un-edificio-que-dejo-ocho-muertos.html"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/PVF5QL37IVO7BBQOLQ6OWEQVY4.jpg?auth=c350b45cfa69585b07009f9f3f16a80cb1d526397aa88930a65894a3d86b3e9b&width=1200",
+  "huella": "32161b10b4226b2f",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-30T14:20:42+00:00",
+  "tema": "Air Europa suspende todos sus vuelos a La Habana tras el ataque aéreo",
+  "titulo": "Tras el ataque militar de Estados Unidos a Cuba, cancelan vuelos y la ONU rechaza la acción",
+  "urls": [
+   "https://www.20minutos.es/internacional/directo-ultimas-noticias-eeuu-ataca-cuba-trump-habana_7078959_6.html",
+   "https://www.eltiempo.com/mundo/europa/air-europa-cancela-todos-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero-3612706"
+  ],
+  "figuras": [],
+  "video": "https://www.20minutos.es/internacional/directo-ultimas-noticias-eeuu-ataca-cuba-trump-habana_7078959_6.html",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 7
  }
 ]
