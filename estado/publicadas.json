@@ -1,58 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-23T02:14:50+00:00",
-  "tema": "Masivo ataque ruso con misiles balísticos contra Kiev y Zaporiyia",
-  "titulo": "Ataques rusos con misiles y bombas dejan seis muertos en Ucrania antes de tregua",
-  "urls": [
-   "https://www.dw.com/es/rusia-ataca-kiev-con-misiles-balísticos-y-bombardea-zaporiyia/a-80282699?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-ucrania-denuncia-seis-muertos-nueve-heridos-ataque-ruso-zaporiyia-20261222213710.html",
-   "https://www.clarin.com/mundo/rusia-ataca-kiev-misiles-balisticos-bombardea-zaporiyia_0_3HcHi2nTHo.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-23T03:00:48+00:00",
-  "tema": "Miles de personas huyen de Carrefour en Haití por violencia",
-  "titulo": "Ms de 30 mil personas huyen de Carrefour en Haití por la violencia de pandillas",
-  "urls": [
-   "https://www.france24.com/es/video/20261223-hait%C3%AD-m%C3%A1s-de-30-000-personas-huyen-de-carrefour-por-la-violencia-de-las-pandillas",
-   "https://www.infobae.com/el-salvador/2026/12/21/la-tactica-que-miles-de-familias-en-carrefour-usaron-para-escapar-de-las-bandas-armadas-en-haiti/"
-  ],
-  "foto": "https://s.france24.com/media/display/344ee30c-fe78-11f1-8609-216aed18483f/w:1024/p:16x9/ES-20261222-180602-180734-CS.jpg",
-  "huella": "5e5b956e77ada2b1",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-23T03:04:29+00:00",
-  "tema": "Miles de personas huyen de Carrefour en Haití por violencia",
-  "titulo": "Más de 30 mil personas huyen por la violencia de las pandillas en Carrefour, Haití",
-  "urls": [
-   "https://www.france24.com/es/video/20261223-hait%C3%AD-m%C3%A1s-de-30-000-personas-huyen-de-carrefour-por-la-violencia-de-las-pandillas",
-   "https://www.infobae.com/el-salvador/2026/12/21/la-tactica-que-miles-de-familias-en-carrefour-usaron-para-escapar-de-las-bandas-armadas-en-haiti/"
-  ],
-  "figuras": [],
-  "video": "https://www.facebook.com/watch/?v=1698018855281437",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -2004,5 +1951,24 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T13:15:56+00:00",
+  "tema": "Cuatro muertos en trágico choque de lanchas en Brasil, entre ellos el portero del Santos y su bebé",
+  "titulo": "Cuatro personas mueren tras el accidente de lanchas que involucró al portero del Santos",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-mueren-tres-personas-portero-santos-desaparecido-accidente-lanchas-brasil-20261230083906.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/hallan-sin-vida-a-diogenes-arquero-del-santos-de-brasil-desaparecido-tras-accidente-de-lanchas-en-buzios-tragedia-donde-perecieron-su-hijo-y-su-mama-3612704",
+   "https://www.eltiempo.com/mundo/latinoamerica/se-filtran-imagenes-del-accidente-en-lancha-del-arquero-del-santos-de-brasil-diogenes-vinicius-que-se-encuentra-desaparecido-3612692"
+  ],
+  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/29/6b3472cd84c49.png",
+  "huella": "696969e1d7e5e5e4",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
