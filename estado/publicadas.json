@@ -1,44 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-23T17:13:54+00:00",
-  "tema": "Finlandia derriba un dron en su frontera en plena tensión con Rusia",
-  "titulo": "La Fuerza Aérea de Finlandia derriba por primera vez un dron sospechoso proveniente de la frontera con Rusia",
-  "urls": [
-   "https://es.euronews.com/2026/12/23/finlandia-derriba-dron-sospechoso-centro-pais-plena-tension-fronteriza-ucrania",
-   "https://www.europapress.es/internacional/noticia-fuerza-aerea-finlandia-derriba-dron-incursion-espacio-aereo-20261223142345.html",
-   "https://elpais.com/internacional/2026-12-23/finlandia-derriba-una-aeronave-no-tripulada-que-habia-entrado-en-el-pais-por-la-frontera-con-rusia.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-23T17:53:01+00:00",
-  "tema": "PP y Vox conforman la directiva de las Cortes españolas y nombran a Cayetana Álvarez de Toledo",
-  "titulo": "Cayetana Álvarez de Toledo asume la presidencia del Congreso de España con apoyo de Vox",
-  "urls": [
-   "https://www.france24.com/es/europa/20261223-espa%C3%B1a-conforma-el-nuevo-poder-legislativo-con-el-pp-y-vox-a-la-cabeza",
-   "https://www.france24.com/es/video/20261223-informe-desde-madrid-cayetana-%C3%A1lvarez-de-toledo-es-la-nueva-presidenta-del-congreso-de-espa%C3%B1a",
-   "https://www.rfi.fr/es/europa/20261223-pp-y-vox-protagonizan-la-constituci%C3%B3n-de-las-cortes-espa%C3%B1olas-a-semanas-de-la-investidura-de-feij%C3%B3o",
-   "https://www.clarin.com/mundo/espanola-argentina-francesa-cayetana-alvarez-toledo-nueva-presidenta-congreso-espana_0_yX1CxvMiqT.html",
-   "https://www.clarin.com/mundo/hispano-argentina-cayetana-alvarez-toledo-elegida-presidenta-congreso-espanol_0_y3yh8xDDe9.html"
-  ],
-  "foto": "https://www.clarin.com/img/2026/12/23/AkxOCHwwG_2000x1500__1.jpg",
-  "huella": "d29292d25157522b",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_historia": true,
@@ -2003,5 +1964,24 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T18:17:25+00:00",
+  "tema": "Rusia lanza una masiva ofensiva con cientos de drones en Ucrania y provoca apagones antes de la tregua de Año Nuevo",
+  "titulo": "Rusia lanza masivo ataque en Ucrania con cientos de drones y misiles antes del alto el fuego",
+  "urls": [
+   "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.rfi.fr/es/europa/20261230-rusia-sigue-atacando-la-infraestructura-energ%C3%A9tica-ucraniana-antes-de-la-tregua-de-a%C3%B1o-nuevo",
+   "https://www.europapress.es/internacional/noticia-zelenski-denuncia-otro-ataque-masivo-rusia-contra-ucrania-putin-no-permite-solo-minuto-alivio-20261230120913.html"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261230120913_1200.jpg",
+  "huella": "63cb9f8797150c36",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
