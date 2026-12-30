@@ -1,24 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-23T02:12:43+00:00",
-  "tema": "Masivo ataque ruso con misiles balísticos contra Kiev y Zaporiyia",
-  "titulo": "Rusia ataca Kiev y Zaporiyia con misiles y bombas antes del alto el fuego navideño",
-  "urls": [
-   "https://www.dw.com/es/rusia-ataca-kiev-con-misiles-balísticos-y-bombardea-zaporiyia/a-80282699?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.europapress.es/internacional/noticia-ucrania-denuncia-seis-muertos-nueve-heridos-ataque-ruso-zaporiyia-20261222213710.html",
-   "https://www.clarin.com/mundo/rusia-ataca-kiev-misiles-balisticos-bombardea-zaporiyia_0_3HcHi2nTHo.html"
-  ],
-  "foto": "https://www.clarin.com/img/2026/12/22/4r81_MbgT_2000x1500__1.jpg",
-  "huella": "271c9e9a8fa42c32",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -1985,5 +1966,43 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T02:14:56+00:00",
+  "tema": "Bukele y Trump se reúnen en cumbre del Escudo de las Américas tras tensión con Cuba",
+  "titulo": "Donald Trump convoca a líderes regionales en Florida tras ataque militar contra Cuba",
+  "urls": [
+   "https://www.france24.com/es/video/20261229-informe-desde-miami-trump-convoca-al-escudo-de-las-am%C3%A9ricas-tras-el-ataque-estadounidense-a-cuba",
+   "https://www.abc.es/internacional/trump-reune-aliados-escudo-americas-busca-apoyo-20261229204648-nt.html",
+   "https://www.infobae.com/el-salvador/2026/12/30/bukele-afirmo-en-la-reunion-del-escudo-de-las-americas-que-la-seguridad-es-la-base-para-el-desarrollo/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/4P5BG64VGJDMZI6B445IT3LFRE.jpg?auth=653856f887b0adb57da34c44a8abc9620178595212037be6552fa1cdeca8b372&smart=true&width=1200&height=630&quality=85",
+  "huella": "a7a3273719d9c9cd",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-30T02:16:14+00:00",
+  "tema": "Marco Rubio contactó al nieto de Raúl Castro tras bombardeos y Trump confirma contactos",
+  "titulo": "Trump asegura que Marco Rubio mantiene conversaciones con Cuba tras ataques militares",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-trump-asegura-rubio-mantiene-muy-buenas-conversaciones-cuba-reserva-todas-opciones-20261230023116.html",
+   "https://www.20minutos.es/internacional/marco-rubio-hablo-con-nieto-raul-castro-tras-ataque-estados-unidos-cuba_7078905_0.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/trump-confirma-conversaciones-de-marco-rubio-con-cuba-durante-reunion-del-escudo-de-las-americas-son-extremadamente-buenas-3612658",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/secretario-de-estado-de-estados-unidos-marco-rubio-hablo-con-el-nieto-de-raul-castro-tras-el-ataque-contra-cuba-segun-the-new-york-times-3612614"
+  ],
+  "figuras": [],
+  "video": "https://x.com/USAenEspanol/status/2138078578340192767",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
