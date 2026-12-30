@@ -1,24 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-23T17:01:18+00:00",
-  "tema": "Finlandia derriba un dron en su frontera en plena tensión con Rusia",
-  "titulo": "Fuerza Aérea de Finlandia derriba un dron sospechoso tras violar el espacio aéreo",
-  "urls": [
-   "https://es.euronews.com/2026/12/23/finlandia-derriba-dron-sospechoso-centro-pais-plena-tension-fronteriza-ucrania",
-   "https://www.europapress.es/internacional/noticia-fuerza-aerea-finlandia-derriba-dron-incursion-espacio-aereo-20261223142345.html",
-   "https://elpais.com/internacional/2026-12-23/finlandia-derriba-una-aeronave-no-tripulada-que-habia-entrado-en-el-pais-por-la-frontera-con-rusia.html"
-  ],
-  "foto": "https://images.euronews.com/articles/stories/10/04/63/72/1200x675_cmsv2_d658329f-eaf7-5c7c-88d8-69de6f5d9807-10046372.jpg",
-  "huella": "66e663c2c5e7e2e2",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -2004,5 +1985,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T17:14:03+00:00",
+  "tema": "Irán asegura haber desarticulado células terroristas y culpa a EE.UU. e Israel tras asesinato de científicos",
+  "titulo": "Irán acusa a Israel del asesinato de dos científicos y desarticula células armadas",
+  "urls": [
+   "https://www.dw.com/es/irán-afirma-que-israel-estuvo-detrás-del-asesinato-de-dos-científicos/a-80322882?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.20minutos.es/internacional/iran-asegura-haber-matado-dos-terroristas-detenido-otros-diez-una-operacion-contra-cuatro-celulas-vinculadas-eeuu-israel_7079186_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/09/23/6ab38c615b4c75-66844017.jpeg",
+  "huella": "8c040d890dcccc5c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
