@@ -2005,5 +2005,23 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T15:15:33+00:00",
+  "tema": "Google confirma el robo del código fuente de dos de sus modelos de inteligencia artificial",
+  "titulo": "Google confirma el robo de dos modelos de su inteligencia artificial Gemini",
+  "urls": [
+   "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261230-un-hacker-roba-el-c%C3%B3digo-de-dos-modelos-de-inteligencia-artificial-de-google"
+  ],
+  "foto": "https://s.france24.com/media/display/2fbabddc-044c-11f2-a459-b345180e84f4/w:1024/p:16x9/008e14395c5b247d72ed19b6516d67f8a614f495.jpg",
+  "huella": "4f0e2d33736b6b6b",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
