@@ -3,25 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-23T22:46:36+00:00",
-  "tema": "Crisis turística y económica en Cuba",
-  "titulo": "La llegada de turistas a Cuba se desplomó 67 por ciento en el peor año desde 1993",
-  "urls": [
-   "https://www.infobae.com/cuba/2026/12/23/el-peor-ano-turistico-de-cuba-desde-1993-que-factores-llevaron-al-desplome-del-67-en-la-llegada-de-visitantes/",
-   "https://www.infobae.com/cuba/2026/12/23/la-crisis-educativa-que-opaca-el-aniversario-65-de-la-campana-de-alfabetizacion-en-cuba-con-mas-de-un-millon-de-alumnos-afectados/",
-   "https://www.clarin.com/mundo/sueldo-turron-cubanos-eligen-navidad-fin-ano-crisis_0_fmovrIJpGo.html"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/WO5PN7YQBJHZRJ3M33NHPCLCPM.jpg?auth=79d11471324ec265b1da6281061f9832d8343e65def1d076118c596cb70d7ebe&smart=true&width=1200&height=630&quality=85",
-  "huella": "849491d151471714",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-24T01:10:51+00:00",
   "tema": "Juez frena plan de deportación masiva de refugiados somalíes ordenado por Trump",
   "titulo": "Un juez suspende temporalmente el plan de deportación de miles de refugiados somalíes en EE. UU.",
@@ -1996,6 +1977,24 @@
   ],
   "foto": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/30/6b355ac6d6c3a4-22461304.r_d.1609-958-6400.jpeg",
   "huella": "0e4f478f9e069d4c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-30T23:14:58+00:00",
+  "tema": "Hallan muerta a fotoperiodista mexicana Paola Santoy",
+  "titulo": "Fiscalía de Nuevo León confirma el hallazgo sin vida de la fotoperiodista Paola Santoy",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/30/6b35721fe85ece7c538b4598.html",
+   "https://www.20minutos.es/internacional/hallan-muerta-fotoperiodista-mexicana-paola-santoy-desaparecida-desde-hace-mas-dos-semanas_7079321_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/60be71cb6288afe6564134e8c86e46bb/f/webp/assets/multimedia/imagenes/2026/12/30/17986648734763.jpg",
+  "huella": "a1b0369990d39396",
   "figuras": [],
   "video": null,
   "carril": "ambos",
