@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-24T14:55:51+00:00",
-  "tema": "EE. UU. contempla planes militares y capturar o eliminar líderes en Cuba",
-  "titulo": "La ONU pide diálogo ante tensiones y maniobras militares de Estados Unidos cerca de Cuba",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/24/6b2d28c2e9cf4a901c8b4583.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/la-onu-pidio-dialogo-ante-la-escalada-de-la-retorica-sobre-cuba-tras-declaraciones-y-maniobras-militares-de-estados-unidos-profunda-preocupacion-3611666"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/39a4e17a2591cc070e172d607d2b02ed/f/webp/assets/multimedia/imagenes/2026/12/24/17981217115333.jpg",
-  "huella": "848db232125058c4",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-24T15:56:59+00:00",
   "tema": "Atentado suicida en un funeral deja decenas de muertos y heridos en Pakistán",
   "titulo": "Un atentado suicida durante un funeral deja al menos 27 muertos en el noroeste de Pakistán",
@@ -2013,5 +1995,42 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 6
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T15:15:32+00:00",
+  "tema": "Trump impone arancel del 15 % a las importaciones de cobre",
+  "titulo": "Trump impone arancel del 15% al cobre refinado y dispara precios globales",
+  "urls": [
+   "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/",
+   "https://www.clarin.com/mundo/trump-abre-2027-arancel-15-cobre-desata-salto-mercados-reaviva-temor-suministro-global_0_mGoeYrnCA4.html"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/RPD2ZW2QWFDN3OITMYO6BJQMFI.jpg?auth=ff51c58c1e71888066f4057e3b751ce8d43deedd8bfcb8c049ca3699016ab8b1&smart=true&width=1200&height=630&quality=85",
+  "huella": "1ea6d7576c7c9818",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-31T15:19:30+00:00",
+  "tema": "Trump impone arancel del 15 % a las importaciones de cobre",
+  "titulo": "Donald Trump impone arancel del 15% al cobre refinado a partir de enero",
+  "urls": [
+   "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/",
+   "https://www.clarin.com/mundo/trump-abre-2027-arancel-15-cobre-desata-salto-mercados-reaviva-temor-suministro-global_0_mGoeYrnCA4.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
