@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-24T17:47:26+00:00",
-  "tema": "Trump baja tono a intervención militar en Cuba alegando que no tiene petróleo",
-  "titulo": "Donald Trump descarta una intervención militar en Cuba al señalar que carece de petróleo",
-  "urls": [
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo",
-   "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b239596918031-80679894.png",
-  "huella": "ca8b0dcdc485c5cf",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-24T18:54:18+00:00",
   "tema": "Hamás acusa a Javier Milei de decadencia moral tras sus declaraciones",
   "titulo": "Hamas arremete contra Javier Milei tras sus dichos sobre Israel y los palestinos",
@@ -2055,5 +2037,25 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T18:16:26+00:00",
+  "tema": "La CIA desmiente a Trump y concluye que drones cubanos no alcanzan EE. UU.",
+  "titulo": "La CIA determinó que los drones de Cuba no podían alcanzar el territorio de Estados Unidos",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+   "https://www.elmundo.es/internacional/2026/12/31/6b3611b1fdddffe12c8b45a4.html",
+   "https://www.clarin.com/mundo/cuba-hoy-vivo-arrodillaremos-imperio-eeuu-nuevo-desafio-diaz-canel-trump_0_u0CXa981Fk.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/la-cia-concluye-que-drones-cubanos-no-podian-alcanzar-territorio-de-ee-uu-segun-medios-3612975"
+  ],
+  "foto": "https://imagenes.elpais.com/resizer/v2/P4KDTL5EWZCTTCFWTMHFTDXQVY.jpg?auth=847d3ef5e594bd29db6770f6e267bee8e34e56659a7a45a73c0d612057dec16e",
+  "huella": "a5a72b2b6b230c03",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
