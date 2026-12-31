@@ -2064,5 +2064,44 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T21:14:56+00:00",
+  "tema": "Tensión y despliegue militar en Cuba",
+  "titulo": "Cuba en máxima alerta ante escalada militar tras bombardeos de Estados Unidos",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/31/6b368a4021efa0cc738b45c0.html",
+   "https://www.abc.es/internacional/cuba-cierra-ano-despliegue-militar-calles-temor-20261231182351-nt.html",
+   "https://www.20minutos.es/internacional/diaz-canel-dice-su-mensaje-ano-nuevo-que-ni-las-amenazas-ni-los-peligros-han-terminado-cuba-tras-ataque-eeuu_7079553_0.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/presidente-de-cuba-miguel-diaz-canel-se-pronuncio-sobre-apoyo-de-lideres-internacionales-tras-ataque-de-estados-unidos-contra-la-isla-solidaridad-3613056"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/9e78fa4a95eb75ff5e9bb5531dee504a/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/31/17987374986456.jpg",
+  "huella": "07dc589813131333",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-31T21:17:48+00:00",
+  "tema": "Tensión y despliegue militar en Cuba",
+  "titulo": "Cuba en alerta máxima ante nuevas tensiones militares con Estados Unidos tras bombardeo",
+  "urls": [
+   "https://www.elmundo.es/internacional/2026/12/31/6b368a4021efa0cc738b45c0.html",
+   "https://www.abc.es/internacional/cuba-cierra-ano-despliegue-militar-calles-temor-20261231182351-nt.html",
+   "https://www.20minutos.es/internacional/diaz-canel-dice-su-mensaje-ano-nuevo-que-ni-las-amenazas-ni-los-peligros-han-terminado-cuba-tras-ataque-eeuu_7079553_0.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/presidente-de-cuba-miguel-diaz-canel-se-pronuncio-sobre-apoyo-de-lideres-internacionales-tras-ataque-de-estados-unidos-contra-la-isla-solidaridad-3613056"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
