@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-24T16:52:15+00:00",
-  "tema": "Seis muertos y varios heridos por impacto de rayo en pleno partido de fútbol en Sudáfrica",
-  "titulo": "Tragedia en Sudáfrica: caída de un rayo deja seis muertos durante un partido de fútbol",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/24/6b2ce9acfdddfff61e8b457c.html",
-   "https://www.20minutos.es/internacional/mueren-seis-personas-otras-16-resultan-heridas-por-un-rayo-durante-un-partido-futbol-sudafrica_7077508_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/ba06285f3879a2c4662be414a312a9db/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/24/17981054976294.jpg",
-  "huella": "fefbe74e4d54ccfc",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-24T17:47:26+00:00",
   "tema": "Trump baja tono a intervención militar en Cuba alegando que no tiene petróleo",
   "titulo": "Donald Trump descarta una intervención militar en Cuba al señalar que carece de petróleo",
@@ -2052,6 +2034,25 @@
   "figuras": [],
   "video": null,
   "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T17:15:04+00:00",
+  "tema": "Falsa alarma de bomba en catedral de Estrasburgo con gritos islamistas",
+  "titulo": "Evacuan la catedral de Estrasburgo tras alerta por gritos y un vehículo sospechoso",
+  "urls": [
+   "https://www.dw.com/es/evacuada-la-catedral-de-estrasburgo-por-una-falsa-alarma-yihadista/a-80327486?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.20minutos.es/internacional/una-alerta-bomba-obliga-evacuar-catedral-estrasburgo-detienen-un-hombre-que-grito-ala-es-mas-grande_7079557_0.html",
+   "https://www.eltiempo.com/mundo/europa/evacuada-la-catedral-de-estrasburgo-por-un-hombre-que-grito-ala-es-el-mas-grande-3613021"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b3680dd67f8e8-28044318.jpeg",
+  "huella": "9b9b9a9c9e0e171f",
+  "figuras": [],
+  "video": null,
   "carril": "ambos",
   "viral": 9
  }
