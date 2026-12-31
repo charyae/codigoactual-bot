@@ -3,41 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-24T19:48:45+00:00",
-  "tema": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por violar la privacidad ciudadana",
-  "titulo": "Un tribunal ordena prohibir en Países Bajos la venta de los lentes inteligentes de Meta",
-  "urls": [
-   "https://www.dw.com/es/países-bajos-prohíbe-la-venta-de-los-lentes-inteligentes-de-meta/a-80293184?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.20minutos.es/internacional/paises-bajos-prohibe-las-gafas-meta-por-vulnerar-privacidad-ya-no-nos-podemos-comportar-con-espontaneidad-antes_7077583_0.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2d120512e3f0-76426951.jpeg",
-  "huella": "b6976767696961a9",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-24T19:53:51+00:00",
-  "tema": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por violar la privacidad ciudadana",
-  "titulo": "Tribunal de Países Bajos prohíbe la venta de lentes inteligentes de Meta por riesgos a privacidad",
-  "urls": [
-   "https://www.dw.com/es/países-bajos-prohíbe-la-venta-de-los-lentes-inteligentes-de-meta/a-80293184?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.20minutos.es/internacional/paises-bajos-prohibe-las-gafas-meta-por-vulnerar-privacidad-ya-no-nos-podemos-comportar-con-espontaneidad-antes_7077583_0.html"
-  ],
-  "figuras": [],
-  "video": "https://www.facebook.com/watch/?v=1191626523233308",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-24T21:42:02+00:00",
   "tema": "Potente tormenta invernal en EE. UU. provoca cancelaciones masivas de vuelos y apagones en Nochebuena",
   "titulo": "Una potente tormenta invernal golpea a Estados Unidos y complica los viajes de Navidad",
@@ -2075,5 +2040,29 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T20:15:30+00:00",
+  "tema": "Tregua navideña en Ucrania salpicada por ataques y canjes",
+  "titulo": "Rusia y Ucrania intercambian 350 prisioneros por bando pese a mutuas acusaciones de violar la tregua",
+  "urls": [
+   "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/europa/20261231-rusia-y-ucrania-concretan-un-nuevo-canje-de-700-prisioneros-en-medio-de-la-breve-tregua-de-a%C3%B1o-nuevo",
+   "https://www.france24.com/es/video/20261231-rusia-denuncia-m%C3%A1s-de-400-violaciones-de-la-tregua-de-a%C3%B1o-nuevo",
+   "https://www.elmundo.es/internacional/2026/12/31/6b366dfce85ececb738b4589.html",
+   "https://www.elmundo.es/internacional/2026/12/31/6b362c9ae4d4d8e72b8b45c1.html",
+   "https://www.abc.es/internacional/rusia-acusa-ucrania-violar-tregua-ataques-drones-20261231112041-nt.html",
+   "https://www.20minutos.es/internacional/rusia-ucrania-intercambian-otros-700-prisioneros-moscu-acusa-kiev-violar-tregua-ano-nuevo-mas-400-veces_7079414_0.html",
+   "https://www.clarin.com/mundo/rusia-ucrania-inician-tregua-ano-nuevo-concretan-nuevo-canje-presos_0_hUviWcWlLW.html"
+  ],
+  "foto": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
+  "huella": "95ce5eb6de686c2c",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
