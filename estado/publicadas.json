@@ -1,25 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-24T22:49:53+00:00",
-  "tema": "Trump rebaja expectativas de intervención militar en Cuba diciendo que no tiene petróleo",
-  "titulo": "Trump rebaja expectativas sobre una intervención militar en Cuba y decidirá en dos semanas",
-  "urls": [
-   "https://www.dw.com/es/trump-rebaja-las-expectativas-sobre-una-intervención-en-cuba/a-80293237?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo",
-   "https://www.abc.es/internacional/trump-mantiene-incognita-sobre-intervencion-militar-cuba-20261224203715-nt.html",
-   "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html",
-   "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-trump-volvio-a-hablar-sobre-posible-intervencion-de-ee-uu-en-cuba-y-rebajo-expectativas-de-operacion-porque-la-isla-no-tiene-petroleo-3611834"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -2102,5 +2082,42 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2026-12-31T23:14:10+00:00",
+  "tema": "El papa León XIV pide justicia y paz en su mensaje de fin de año",
+  "titulo": "El papa León XIV pide priorizar a los vulnerables y buscar la paz para el año 2027",
+  "urls": [
+   "https://www.france24.com/es/video/20261231-informe-desde-ciudad-del-vaticano-le%C3%B3n-xiv-hace-un-llamado-a-la-paz-de-cara-al-2027",
+   "https://www.clarin.com/mundo/tedeum-fin-ano-papa-leon-xiv-pidio-avanzar-camino-justicia-fraternidad-paz_0_TQ0uvu2Tia.html",
+   "https://www.vaticannews.va/es/papa/news/2026-12/te-deum-papa-la-fe-de-maria-podemos-ser-tejedores-de-esperanza.html"
+  ],
+  "foto": "https://www.clarin.com/img/2026/12/31/23rv9o2wR_2000x1500__1.jpg",
+  "huella": "53931b1d1d355b5e",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 6
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-31T23:18:49+00:00",
+  "tema": "Irán e Israel en máxima alerta ante un posible ataque de EE. UU.",
+  "titulo": "Irán advierte que sus fuerzas armadas están preparadas ante posible nueva agresión de Estados Unidos",
+  "urls": [
+   "https://www.france24.com/es/medio-oriente/20261231-ir%C3%A1n-dice-estar-m%C3%A1s-preparado-que-nunca-ante-la-posibilidad-de-que-ee-uu-reanude-sus-ataques",
+   "https://www.abc.es/internacional/israel-pone-alerta-ejercito-ante-posibilidad-ataque-20261230180939-nt.html",
+   "https://www.eltiempo.com/mundo/asia/iran-afirma-que-sus-tropas-estan-listas-ante-un-eventual-ataque-de-ee-uu-3612977"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
