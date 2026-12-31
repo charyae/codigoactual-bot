@@ -2018,5 +2018,26 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T02:13:17+00:00",
+  "tema": "Díaz-Canel desafía a EE. UU. tras ataques a Cuba",
+  "titulo": "Díaz-Canel rechaza rendirse ante Estados Unidos tras ataque militar a astillero en La Habana",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
+   "https://es.euronews.com/2026/12/30/diaz-canel-habla-resistir-trump-celebra-dialogo-izquierda-dividida-madrid",
+   "https://es.euronews.com/2026/12/30/rendirse-nunca-diaz-canel-rechaza-ceder-ante-la-presion-de-eeuu",
+   "https://www.elmundo.es/internacional/2026/12/30/6b3552b0fdddff13438b459f.html",
+   "https://www.20minutos.es/internacional/miguel-diaz-canel-tras-ataque-eeuu-cuba-no-estamos-dispuestos-plegarnos-rendirnos-arrodillarnos-ante-imperio_7079328_0.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/05/31/72/1200x675_cmsv2_c1d6ac0d-0a52-515a-9d75-f45fc75c630d-10053172.jpg",
+  "huella": "78051336f2ccccce",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
  }
 ]
