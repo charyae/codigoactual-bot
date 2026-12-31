@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-24T01:10:51+00:00",
-  "tema": "Juez frena plan de deportación masiva de refugiados somalíes ordenado por Trump",
-  "titulo": "Un juez suspende temporalmente el plan de deportación de miles de refugiados somalíes en EE. UU.",
-  "urls": [
-   "https://www.dw.com/es/juez-frena-plan-de-trump-para-deportar-unos-4-400-refugiados-somalíes/a-80290286?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.20minutos.es/internacional/un-juez-bloquea-expulsion-miles-refugiados-somalies-ordenada-por-trump_7077403_0.html"
-  ],
-  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2c329b68d6c0-96921349.jpeg",
-  "huella": "d373323ab2322323",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-24T02:13:55+00:00",
   "tema": "Dramático rescate de mineros atrapados por inundación en Bolivia",
   "titulo": "Rescatan con vida a 26 mineros atrapados tras inundación en yacimiento de Bolivia",
@@ -1999,5 +1981,42 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T01:13:50+00:00",
+  "tema": "Existen filas y temor por gasolina y economía en Bolivia",
+  "titulo": "Bolivia enfrenta crisis económica mientras su moneda registra una fuerte depreciación durante 2026",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/video/20261230-bolivia-una-comunidad-ind%C3%ADgena-intoxicada-por-el-mercurio-de-las-minas-de-oro",
+   "https://www.infobae.com/america/america-latina/2026/12/31/vuelven-las-filas-por-gasolina-en-bolivia-ante-el-temor-de-la-liberacion-de-la-subvencion-a-inicios-del-proximo-ano/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/UWTOXYX7LFGDVEFB6FSLHO6B5E.jpg?auth=5090e5d41f2cec4d6414df9227e97ebe0a9f39171d8f298207e5a742873879ad&smart=true&width=1200&height=630&quality=85",
+  "huella": "1a1a1635b4b23860",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-31T01:17:16+00:00",
+  "tema": "Devastación por inundaciones y lluvias de El Niño en Ecuador",
+  "titulo": "Una avioneta de la Fuerza Aérea de Ecuador se estrelló cerca del aeropuerto de Cuenca",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
+   "https://www.france24.com/es/video/20261230-entre-lluvias-torrenciales-y-olas-de-calor-abrasadoras-los-efectos-de-el-ni%C3%B1o-en-am%C3%A9rica-latina",
+   "https://www.clarin.com/mundo/dramatico-accidente-aereo-ecuador-video-momento-avioneta-fuerza-aerea-estrella-aeropuerto-cuenca_0_dHnrAh7gFz.html",
+   "https://www.eltiempo.com/mundo/latinoamerica/avioneta-de-la-fuerza-aerea-de-ecuador-se-estrello-cerca-del-aeropuerto-de-cuenca-tras-un-presunto-aterrizaje-fallido-3612852"
+  ],
+  "figuras": [],
+  "video": "https://www.clarin.com/mundo/dramatico-accidente-aereo-ecuador-video-momento-avioneta-fuerza-aerea-estrella-aeropuerto-cuenca_0_dHnrAh7gFz.html",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
