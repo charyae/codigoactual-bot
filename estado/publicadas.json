@@ -3,27 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-24T15:56:59+00:00",
-  "tema": "Atentado suicida en un funeral deja decenas de muertos y heridos en Pakistán",
-  "titulo": "Un atentado suicida durante un funeral deja al menos 27 muertos en el noroeste de Pakistán",
-  "urls": [
-   "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-27-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.rfi.fr/es/oriente-medio/20261224-pakist%C3%A1n-un-atentado-suicida-se-cobra-m%C3%A1s-de-20-v%C3%ADctimas-mortales",
-   "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
-   "https://www.elmundo.es/internacional/2026/12/24/6b2cdc16e9cf4a85558b4575.html",
-   "https://www.clarin.com/mundo/atentado-suicida-funeral-27-muertos-decenas-heridos-aldea-pakistan_0_pSytTFkv2g.html"
-  ],
-  "foto": "https://s.rfi.fr/media/display/c9bb7532-ffa8-11f1-9a88-b345180e84f4/w:1024/p:16x9/2026-12-24T122643Z-947628355-RC2CEPAD6ATD-RTRMADP-3-PAKISTAN-ATTACK.jpg",
-  "huella": "336d981ec6dbdace",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-24T16:52:15+00:00",
   "tema": "Seis muertos y varios heridos por impacto de rayo en pleno partido de fútbol en Sudáfrica",
   "titulo": "Tragedia en Sudáfrica: caída de un rayo deja seis muertos durante un partido de fútbol",
@@ -2026,6 +2005,49 @@
    "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-rdf",
    "https://www.infobae.com/estados-unidos/2026/12/31/trump-impuso-un-arancel-del-15-al-cobre-refinado-y-el-precio-del-metal-se-disparo-en-el-mundo/",
    "https://www.clarin.com/mundo/trump-abre-2027-arancel-15-cobre-desata-salto-mercados-reaviva-temor-suministro-global_0_mGoeYrnCA4.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T16:13:23+00:00",
+  "tema": "Irán eleva la tensión y advierte estar listo para la guerra con EE. UU.",
+  "titulo": "Irán reporta 13 buques incendiados tras impactar minas en el estrecho de Ormuz",
+  "urls": [
+   "https://www.dw.com/es/irán-informa-que-13-barcos-impactaron-minas-en-el-estrecho-de-ormuz/a-80324161?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.europapress.es/internacional/noticia-iran-advierte-listo-guerra-medio-rumores-nuevo-ataque-eeuu-20261231123949.html",
+   "https://www.europapress.es/internacional/noticia-iran-eleva-cinco-buques-cisterna-incendiados-estrecho-ormuz-intentar-sortear-controles-20261231093001.html",
+   "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html",
+   "https://www.20minutos.es/internacional/trump-sopesa-lanzar-una-nueva-oleada-ataques-gran-escala-contra-iran-tras-los-bombardeos-cuba_7079364_0.html",
+   "https://www.eltiempo.com/mundo/asia/iran-afirma-que-sus-tropas-estan-listas-ante-un-eventual-ataque-de-ee-uu-3612977"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261231123949_1200.jpg",
+  "huella": "1b0504163638766e",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-31T16:24:03+00:00",
+  "tema": "Avalancha mortal en Cachemira deja decenas de fallecidos",
+  "titulo": "Al menos 65 muertos deja una devastadora avalancha de nieve en la región de Cachemira",
+  "urls": [
+   "https://www.dw.com/es/autoridades-indias-temen-unos-60-muertos-tras-avalancha-en-cachemira/a-80324350?maca=spa-rss-sp-all-1122-rdf",
+   "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+   "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
+   "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html",
+   "https://www.20minutos.es/internacional/menos-40-muertos-por-un-alud-cachemira-administrada-por-india_7079454_0.html",
+   "https://www.clarin.com/mundo/temporal-extremo-himalaya-avalancha-arraso-pueblo-cachemira-temen-decenas-muertos_0_57z5LRNJXp.html",
+   "https://www.eltiempo.com/mundo/asia/tragedia-en-el-himalaya-avalancha-sepulta-una-aldea-en-india-y-deja-al-menos-28-muertos-y-60-desaparecidos-por-intensa-tormenta-de-nieve-3612956"
   ],
   "figuras": [],
   "video": null,
