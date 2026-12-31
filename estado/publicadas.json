@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-24T18:54:18+00:00",
-  "tema": "Hamás acusa a Javier Milei de decadencia moral tras sus declaraciones",
-  "titulo": "Hamas arremete contra Javier Milei tras sus dichos sobre Israel y los palestinos",
-  "urls": [
-   "https://www.infobae.com/america/mundo/2026/12/24/hamas-acuso-a-milei-de-decadencia-moral-luego-de-que-el-presidente-argentino-dijera-que-todo-lo-que-hace-israel-es-legitima-defensa/",
-   "https://www.clarin.com/mundo/grupo-terrorista-hamas-acuso-presidente-milei-decadencia-moral-llamar-neonazis-palestinos_0_3xG0HuVjCH.html"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/ZXGJRMBN65FPJLJ7UGQWZTO4YU.JPG?auth=d11c6c520c184c72d2e42bf5a0ed011a46e111e5fc39f21405168c580f557ce3&smart=true&width=1200&height=630&quality=85",
-  "huella": "062706250d494486",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-24T19:48:45+00:00",
   "tema": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por violar la privacidad ciudadana",
   "titulo": "Un tribunal ordena prohibir en Países Bajos la venta de los lentes inteligentes de Meta",
@@ -2057,5 +2039,41 @@
   "video": null,
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2026-12-31T19:14:17+00:00",
+  "tema": "Viajes en el tiempo: 37 vuelos despegarán en 2027 y aterrizarán en 2026 por el cambio de horario",
+  "titulo": "Al menos 37 aviones despegarán en 2027 y aterrizarán en 2026 por los husos horarios",
+  "urls": [
+   "https://es.euronews.com/2026/12/31/37-vuelos-despegan-en-2027-y-aterrizan-en-2026-para-celebrar-el-ano-nuevo-dos-veces",
+   "https://www.eltiempo.com/mundo/mas-regiones/viaje-al-pasado-37-vuelos-despegaran-en-2027-y-aterrizaran-en-3613000"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/05/39/96/1200x675_cmsv2_3a331fdb-5de4-5aa3-afdd-ecb170c15f10-10053996.jpg",
+  "huella": "3b3727052e626129",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2026-12-31T19:19:10+00:00",
+  "tema": "La CIA desmiente a Trump y concluye que los drones de Cuba no podían alcanzar territorio de EE. UU.",
+  "titulo": "La CIA desmiente a Trump y concluye que drones cubanos no podían llegar a EE. UU.",
+  "urls": [
+   "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+   "https://www.clarin.com/mundo/cuba-hoy-vivo-arrodillaremos-imperio-eeuu-nuevo-desafio-diaz-canel-trump_0_u0CXa981Fk.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/la-cia-concluye-que-drones-cubanos-no-podian-alcanzar-territorio-de-ee-uu-segun-medios-3612975"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
