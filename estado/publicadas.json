@@ -2,24 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-25T21:41:18+00:00",
-  "tema": "Brutal ataque en Francia: hombre lanza a dos bebés por el balcón",
-  "titulo": "Detienen al presunto autor de arrojar a dos bebés por una ventana en Francia",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/25/6b2e5f5ae9cf4a3f148b4589.html",
-   "https://www.20minutos.es/internacional/un-hombre-tira-por-balcon-las-dos-bebes-su-expareja-francia-una-ha-fallecido-otra-esta-muy-grave_7077792_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/2d50c95c1133c23255cc4a75f4f00556/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/25/17982013796949.jpg",
-  "huella": "79593939393b3fda",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
   "ig_historia": true,
   "fecha": "2026-12-25T22:45:02+00:00",
   "tema": "Derrumbe de edificio deshabitado en La Habana Vieja retumba en plena Navidad",
@@ -2169,6 +2151,24 @@
   ],
   "figuras": [],
   "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2027-01-01T22:18:21+00:00",
+  "tema": "María Corina Machado convoca a marchas el 23 de enero y afirma que 2027 será el año de la liberación",
+  "titulo": "María Corina Machado convoca a movilizaciones para exigir elecciones presidenciales en 2027",
+  "urls": [
+   "https://www.abc.es/internacional/maria-corina-machado-llama-movilizarse-enero-asegura-20270101204505-nt.html",
+   "https://www.20minutos.es/internacional/maria-corina-machado-asegura-que-2027-sera-ano-liberacion-convoca-marchas-para-23-enero_7079693_0.html",
+   "https://www.eltiempo.com/mundo/venezuela/maria-corina-machado-llama-a-manifestar-el-23-de-enero-para-elecciones-este-ano-3613149"
+  ],
+  "figuras": [],
+  "video": "https://www.abc.es/internacional/maria-corina-machado-llama-movilizarse-enero-asegura-20270101204505-nt.html",
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
