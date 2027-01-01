@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-25T16:49:48+00:00",
-  "tema": "Israel ejecuta nuevos ataques en el sur de Líbano para destruir túneles de Hezbolá",
-  "titulo": "Israel ataca el sur de Líbano y afirma haber destruido cinco túneles subterráneos de Hezbolá",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-israel-anuncia-nuevos-ataques-contra-sur-libano-destruir-cinco-tuneles-hezbola-20261225143023.html",
-   "https://www.20minutos.es/internacional/israel-lanza-nuevos-ataques-contra-sur-libano-para-destruir-cinco-tuneles-hezbola_7077759_0.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261225143023_1200.jpg",
-  "huella": "010000948c1d0120",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-25T17:45:19+00:00",
   "tema": "Nueva serie de Harry Potter desata polémica y llamados a boicot entre millones de seguidores",
   "titulo": "HBO Max estrena la nueva serie de Harry Potter con un elenco renovado y mayor tecnología",
@@ -2110,6 +2092,24 @@
   ],
   "foto": "https://s.france24.com/media/display/731d24a0-05f7-11f2-8a3e-595a5dbdf734/w:1024/p:16x9/FOTO-PORTADA-GAZA-FUNERAL-KHALILI-GAZA-1-ENERO.jpg",
   "huella": "117347cd97921369",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-01T17:14:51+00:00",
+  "tema": "Devastador paso de la tormenta Eric por Francia deja 400.000 hogares a oscuras y alertas masivas",
+  "titulo": "El paso de la tormenta Éric por Francia deja 400 mil hogares sin electricidad e inundaciones",
+  "urls": [
+   "https://www.rfi.fr/es/francia/20270101-francia-lluvias-intensas-nieve-y-400-000-hogares-sin-electricidad-por-una-inusual-tormenta",
+   "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/898d3ab1c76469b8bc90a974ef40a4de/crop/0x0/3071x2047/resize/1200/f/webp/assets/multimedia/imagenes/2027/01/01/17988055441503.jpg",
+  "huella": "00081034b3b330b0",
   "figuras": [],
   "video": null,
   "carril": "ambos",
