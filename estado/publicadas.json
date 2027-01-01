@@ -3,23 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-25T15:47:09+00:00",
-  "tema": "Apagón masivo en Venezuela deja sin luz la Nochebuena",
-  "titulo": "Un extenso apagón deja a oscuras a al menos nueve estados de Venezuela en Nochebuena",
-  "urls": [
-   "https://www.eltiempo.com/mundo/venezuela/venezuela-sufrio-apagon-en-plena-nochebuena-y-varios-estados-se-quedaron-sin-luz-para-navidad-por-que-3611880"
-  ],
-  "foto": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/25/6b2e8352f37a9.png",
-  "huella": "0000090b03161604",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-25T16:49:48+00:00",
   "tema": "Israel ejecuta nuevos ataques en el sur de Líbano para destruir túneles de Hezbolá",
   "titulo": "Israel ataca el sur de Líbano y afirma haber destruido cinco túneles subterráneos de Hezbolá",
@@ -2109,5 +2092,27 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-01T16:15:47+00:00",
+  "tema": "Nuevos bombardeos de Israel en Gaza dejan decenas de víctimas al iniciar el año",
+  "titulo": "Ataques de Israel en Gaza dejan al menos 18 palestinos muertos en el inicio de 2027",
+  "urls": [
+   "https://www.dw.com/es/13-muertos-en-gaza-tras-ataques-israelíes-en-primeras-horas-de-2027/a-80331760?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/medio-oriente/20270101-israel-mata-a-18-palestinos-en-gaza-y-ham%C3%A1s-acusa-a-eisenkot-de-intensificar-el-genocidio",
+   "https://www.europapress.es/internacional/noticia-menos-15-muertos-incluidos-dos-menores-primeros-ataques-2027-fdi-franja-gaza-20270101115350.html",
+   "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+   "https://www.elmundo.es/internacional/2027/01/01/6b37cbf0fc6c836c6c8b45a4.html",
+   "https://www.clarin.com/mundo/israel-bombardea-gaza-ano-nuevo-deja-14-muertos-ninos_0_NGzm36pRUZ.html"
+  ],
+  "foto": "https://s.france24.com/media/display/731d24a0-05f7-11f2-8a3e-595a5dbdf734/w:1024/p:16x9/FOTO-PORTADA-GAZA-FUNERAL-KHALILI-GAZA-1-ENERO.jpg",
+  "huella": "117347cd97921369",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
  }
 ]
