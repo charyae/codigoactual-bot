@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-25T17:45:19+00:00",
-  "tema": "Nueva serie de Harry Potter desata polémica y llamados a boicot entre millones de seguidores",
-  "titulo": "HBO Max estrena la nueva serie de Harry Potter con un elenco renovado y mayor tecnología",
-  "urls": [
-   "https://www.rfi.fr/es/cultura/20261225-harry-potter-ver-la-serie-o-boicotear-el-rompecabezas-de-los-fans",
-   "https://www.infobae.com/cultura/2026/12/25/harry-potter-y-la-piedra-filosofal-llega-con-un-elenco-renovado-su-historia-ampliada-y-nueva-recursos-tecnologicos-de-animacion/"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/WP5KP2RMXZFH3GHH4YYLUEQ5QA.jpg?auth=8c275c48f8fe0aed59709e0ede972a3b7f78a91a37272722ae7b74949f0be11e&smart=true&width=1920&height=1080",
-  "huella": "7e7a6e6e6e6f6d6d",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-25T19:45:23+00:00",
   "tema": "Brote de ébola en el Congo roza los 7.000 muertos",
   "titulo": "Brote de ébola en República Democrática del Congo roza los 7.000 fallecidos confirmados",
@@ -2112,6 +2094,41 @@
   "huella": "00081034b3b330b0",
   "figuras": [],
   "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-01T18:18:24+00:00",
+  "tema": "Trump resucita una ley macartista de 1954 para investigar el castrismo en EE. UU.",
+  "titulo": "Donald Trump busca aplicar una ley de 1954 contra vinculados al gobierno de Cuba en EE. UU.",
+  "urls": [
+   "https://www.abc.es/internacional/trump-resucita-ley-macartismo-investigar-vinculos-castrismo-20270101173432-nt.html",
+   "https://www.clarin.com/mundo/domingo-asume-nuevo-congreso-estados-unidos-trump-amenaza-ley-1954-cubanismo_0_bc4ewbajU4.html"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/31/1522246811-U70088866086Aek-1200x630@diario_abc.jpg",
+  "huella": "7565652525274945",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2027-01-01T18:25:15+00:00",
+  "tema": "Trump resucita una ley macartista de 1954 para investigar el castrismo en EE. UU.",
+  "titulo": "Donald Trump desempolva ley de 1954 para investigar nexos con el comunismo cubano",
+  "urls": [
+   "https://www.abc.es/internacional/trump-resucita-ley-macartismo-investigar-vinculos-castrismo-20270101173432-nt.html",
+   "https://www.clarin.com/mundo/domingo-asume-nuevo-congreso-estados-unidos-trump-amenaza-ley-1954-cubanismo_0_bc4ewbajU4.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
  }
