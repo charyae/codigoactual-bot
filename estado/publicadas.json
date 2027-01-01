@@ -3,46 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-25T01:13:44+00:00",
-  "tema": "Navidad en La Guaira tras terremotos",
-  "titulo": "Un estudio estimó casi 35.000 muertos por el doble terremoto ocurrido en Venezuela",
-  "urls": [
-   "https://www.france24.com/es/video/20261224-as%C3%AD-es-la-situaci%C3%B3n-en-la-guaira-seis-meses-despu%C3%A9s-del-doblete-s%C3%ADsmico-en-venezuela",
-   "https://www.france24.com/es/video/20261224-informe-desde-caracas-contin%C3%BAa-la-crisis-en-la-guaira-seis-meses-despu%C3%A9s-del-doble-terremoto",
-   "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
-   "https://es.euronews.com/2026/12/24/estudio-estima-terremotos-venezuela-pudieron-causar-casi-35000-muertos"
-  ],
-  "foto": "https://www.clarin.com/img/2026/10/01/7PT7kjCiM_2000x1500__1.jpg",
-  "huella": "0f039b6d2d4b0f0f",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 10
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-25T02:12:22+00:00",
-  "tema": "Belén celebra una frágil Navidad bajo tensiones y guerra",
-  "titulo": "Belén celebra la Navidad con esperanza y entre estrictos controles fronterizos",
-  "urls": [
-   "https://www.dw.com/es/belén-celebra-la-navidad-con-la-esperanza-de-días-mejores/a-80293510?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.france24.com/es/medio-oriente/20261224-bel%C3%A9n-celebra-la-navidad-con-la-esperanza-de-un-futuro-mejor-en-la-cisjordania-ocupada",
-   "https://www.france24.com/es/video/20261224-bel%C3%A9n-celebra-la-navidad-marcada-por-los-recientes-ataques-de-colonos-israel%C3%ADes",
-   "https://www.abc.es/internacional/piedras-vivientes-cristianismo-levantan-fragil-navidad-belen-20261225013700-nt.html"
-  ],
-  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/25/tienda-rony-belen_20261222172744-U27613822023ZNz-1200x630@diario_abc.jpg",
-  "huella": "998d6321333333b1",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-25T13:59:41+00:00",
   "tema": "Finlandia y la OTAN confirman que el objeto derribado en su espacio aéreo era un misil ruso de crucero",
   "titulo": "Finlandia denuncia la incursión de un misil de crucero ruso derribado en su territorio",
@@ -2142,5 +2102,33 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-01T02:14:09+00:00",
+  "tema": "El Pentágono prepara planes de entrada en Cuba ante eventual caída del régimen",
+  "titulo": "Trump invoca ley de 1954 para procesar a partidarios de Cuba en EE. UU.",
+  "urls": [
+   "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
+   "https://www.dw.com/es/trump-invoca-ley-para-perseguir-a-simpatizantes-del-gobierno-de-cuba/a-80329006?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/am%C3%A9rica-latina/20261231-inteligencia-israel%C3%AD-y-llamado-a-la-resistencia-en-v%C3%ADsperas-del-aniversario-de-la-revoluci%C3%B3n-cuba-sigue-revuelta",
+   "https://www.france24.com/es/video/20261231-exiliados-cubanos-en-miami-manifiestan-incertidumbre-tras-ataques-de-ee-uu",
+   "https://www.france24.com/es/video/20261231-qu%C3%A9-le-espera-a-cuba-en-2027-ante-la-pol%C3%ADtica-de-m%C3%A1xima-presi%C3%B3n-de-donald-trump",
+   "https://www.abc.es/internacional/amenaza-rusa-europa-incertidumbre-cuba-venezuela-claves-20270101010444-nt.html",
+   "https://www.abc.es/internacional/pentagono-prepara-planes-entrada-cuba-ante-eventual-20270101010428-nt.html",
+   "https://www.infobae.com/cuba/2027/01/01/la-habana-recibe-el-ano-nuevo-entre-militares-en-las-calles-y-una-cena-de-fin-de-ano-que-muchas-familias-no-pueden-costear/",
+   "https://www.infobae.com/cuba/2027/01/01/una-comida-para-las-comunidades-pobres-y-vulnerables-entre-la-crisis-cubana-y-las-fiestas-de-fin-de-ano/",
+   "https://www.infobae.com/cuba/2026/12/31/yoani-sanchez-describe-una-cuba-en-vilo-este-fin-de-ano-con-una-mezcla-de-expectativa-y-miedo/",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-de-cuba-miguel-diaz-canel-plantea-tratar-contradicciones-con-ee-uu-tras-ataque-a-la-habana-dialogo-respetuoso-serio-y-responsable-3613084",
+   "https://www.eltiempo.com/mundo/latinoamerica/miguel-diaz-canel-dio-nuevo-mensaje-antes-de-ano-nuevo-tras-ataque-de-estados-unidos-a-cuba-dijo-que-ni-las-amenazas-ni-los-peligros-han-terminado-3613056"
+  ],
+  "foto": "https://s.france24.com/media/display/38653134-0572-11f2-ac46-59ec80bf33d0/w:1024/p:16x9/ES-20261231-180247-180504-CS.jpg",
+  "huella": "2527333303232038",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
  }
 ]
