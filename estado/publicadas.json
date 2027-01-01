@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-25T19:45:23+00:00",
-  "tema": "Brote de ébola en el Congo roza los 7.000 muertos",
-  "titulo": "Brote de ébola en República Democrática del Congo roza los 7.000 fallecidos confirmados",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html",
-   "https://www.20minutos.es/internacional/brote-ebola-congo-roza-los-7-000-muertos-union-africana-llama-no-bajar-guardia_7077779_0.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261225113744_1200.jpg",
-  "huella": "0f4f496c6c6c6c0c",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 7
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-25T21:41:18+00:00",
   "tema": "Brutal ataque en Francia: hombre lanza a dos bebés por el balcón",
   "titulo": "Detienen al presunto autor de arrojar a dos bebés por una ventana en Francia",
@@ -2131,5 +2113,26 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-01T20:15:02+00:00",
+  "tema": "Bombardeo en Colombia contra grupo paramilitar deja 29 muertos",
+  "titulo": "Bombardeo en La Guajira deja 29 presuntos paramilitares muertos en el inicio de 2027",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
+   "https://www.europapress.es/internacional/noticia-espriella-celebra-llegada-2027-bombardeando-terroristas-guajira-norte-colombia-20270101133903.html",
+   "https://www.elmundo.es/internacional/2027/01/01/6b37fd26fc6c839f6e8b4588.html",
+   "https://www.abc.es/internacional/mueren-presuntos-paramilitares-acsn-bombardeo-gobierno-colombiano-20270101200915-nt.html",
+   "https://www.20minutos.es/internacional/mueren-menos-29-paramilitares-un-bombardeo-gobierno-colombiano_7079685_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/11c382123c82155b8e5409fa03081b64/crop/1x0/1024x682/f/webp/assets/multimedia/imagenes/2027/01/01/17988312727875.jpg",
+  "huella": "904c3b91662f84c4",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
