@@ -2134,5 +2134,43 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-01T21:14:51+00:00",
+  "tema": "María Corina Machado llama a movilizaciones el 23 de enero en Venezuela",
+  "titulo": "La opositora María Corina Machado convoca a protestar el 23 de enero para exigir elecciones",
+  "urls": [
+   "https://www.abc.es/internacional/maria-corina-machado-llama-movilizarse-enero-asegura-20270101204505-nt.html",
+   "https://www.eltiempo.com/mundo/venezuela/maria-corina-machado-llama-a-manifestar-el-23-de-enero-para-elecciones-este-ano-3613149"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/01/1521036174-kegC--1200x630@diario_abc.JPG",
+  "huella": "13332b2b29292909",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2027-01-01T21:18:21+00:00",
+  "tema": "Tormenta Éric deja medio millón de hogares sin luz en Francia",
+  "titulo": "La tormenta Éric deja a más de 550 mil hogares sin electricidad en Francia",
+  "urls": [
+   "https://www.france24.com/es/francia/20270101-la-tormenta-%C3%A9ric-deja-a-400-000-hogares-sin-electricidad-en-francia-y-provoca-alteraciones-en-el-transporte",
+   "https://www.rfi.fr/es/francia/20270101-francia-lluvias-intensas-nieve-y-400-000-hogares-sin-electricidad-por-una-inusual-tormenta",
+   "https://www.europapress.es/internacional/noticia-mas-medio-millon-hogares-electricidad-dos-heridos-temporal-francia-20270101194245.html",
+   "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html",
+   "https://www.20minutos.es/internacional/dos-heridos-graves-cortes-electricidad-550-000-hogares-francia-por-temporal_7079690_0.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
