@@ -2101,5 +2101,46 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-01T01:14:58+00:00",
+  "tema": "António Guterres concluye su mandato en la ONU sin hacerse ilusiones sobre el mundo",
+  "titulo": "António Guterres concluye su mandato de diez años al frente de las Naciones Unidas",
+  "urls": [
+   "https://www.dw.com/es/​​​​​​​guterres-se-despide-de-la-onu-sin-hacerse-muchas-ilusiones/a-80327681?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/video/20261231-ant%C3%B3nio-guterres-se-despide-de-la-onu-logros-cr%C3%ADticas-y-conflictos-que-marcaron-su-gesti%C3%B3n",
+   "https://www.france24.com/es/video/20261231-qu%C3%A9-desaf%C3%ADos-enfrenta-la-onu-tras-la-salida-de-guterres",
+   "https://www.rfi.fr/es/am%C3%A9ricas/20261231-onu-concluye-mandato-de-ant%C3%B3nio-guterres-tras-diez-a%C3%B1os-marcados-por-guerras-y-desastres-naturales",
+   "https://www.europapress.es/internacional/noticia-guterres-dice-deja-cargo-ilusiones-estado-mundo-conflictos-multiplican-20261231193247.html",
+   "https://www.20minutos.es/internacional/guterres-se-despide-onu-tras-una-decada-frente-no-me-hago-ilusiones-sobre-estado-nuestro-mundo_7079562_0.html"
+  ],
+  "foto": "https://s.france24.com/media/display/0ffc9694-055c-11f2-b539-59ec80bf33d0/w:1024/p:16x9/ES-20261231-150611-150826-CS.jpg",
+  "huella": "4b03130f6b031203",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 6
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2027-01-01T01:17:46+00:00",
+  "tema": "Rusia y Ucrania se acusan de violar la tregua tras ataque con dron que mató a un niño",
+  "titulo": "Rusia y Ucrania se acusan mutuamente de violar la tregua de Año Nuevo",
+  "urls": [
+   "https://www.france24.com/es/video/20261231-rusia-denuncia-m%C3%A1s-de-400-violaciones-de-la-tregua-de-a%C3%B1o-nuevo",
+   "https://www.europapress.es/internacional/noticia-ucrania-acusa-rusia-cometer-casi-4000-violaciones-tregua-ano-nuevo-20261231220828.html",
+   "https://www.elmundo.es/internacional/2026/12/31/6b366dfce85ececb738b4589.html",
+   "https://www.abc.es/internacional/rusia-acusa-ucrania-violar-tregua-ataques-drones-20261231112041-nt.html"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
