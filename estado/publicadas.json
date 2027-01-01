@@ -2130,5 +2130,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 10
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-01T13:15:58+00:00",
+  "tema": "Grecia prohíbe el acceso a redes sociales a menores de 15 años a partir de 2027",
+  "titulo": "Grecia prohíbe las redes sociales a menores de 15 años desde este primero de enero",
+  "urls": [
+   "https://www.elmundo.es/internacional/2027/01/01/6b378648fdddff22748b4592.html",
+   "https://www.20minutos.es/internacional/grecia-se-convierte-este-1-enero-primer-pais-ue-prohibir-las-cuentas-redes-sociales-menores-15-anos_7079601_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/5b0f815d3f7ed4aa5ec59a674baa5d15/resize/1200/f/webp/assets/multimedia/imagenes/2027/01/01/17988015261887.jpg",
+  "huella": "22221c3c460c252d",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
