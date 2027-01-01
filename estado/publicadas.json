@@ -3,39 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_historia": true,
-  "fecha": "2026-12-25T22:45:02+00:00",
-  "tema": "Derrumbe de edificio deshabitado en La Habana Vieja retumba en plena Navidad",
-  "titulo": "El derrumbe de un antiguo hotel en La Habana Vieja no dejó heridos ni fallecidos",
-  "urls": [
-   "https://www.infobae.com/cuba/2026/12/25/el-derrumbe-de-un-edificio-abandonado-sacude-la-habana-vieja-sin-dejar-heridos-ni-victimas-mortales/"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/DNDAQZKJVNBMZDZEZBG7TSR4OY.jpg?auth=a09045e6f1e7fd9e8f47f574d7732a5da5db0e4c4280effe87acb3c389ce43d5&smart=true&width=1200&height=630&quality=85",
-  "huella": "b198999b9b979716",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 6
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-25T22:47:39+00:00",
-  "tema": "Derrumbe de edificio deshabitado en La Habana Vieja retumba en plena Navidad",
-  "titulo": "Derrumbe de un edificio abandonado en La Habana genera alarma en Navidad sin dejar víctimas",
-  "urls": [
-   "https://www.infobae.com/cuba/2026/12/25/el-derrumbe-de-un-edificio-abandonado-sacude-la-habana-vieja-sin-dejar-heridos-ni-victimas-mortales/"
-  ],
-  "figuras": [],
-  "video": "https://www.infobae.com/cuba/2026/12/25/el-derrumbe-de-un-edificio-abandonado-sacude-la-habana-vieja-sin-dejar-heridos-ni-victimas-mortales/",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 6
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_historia": true,
   "fecha": "2026-12-25T23:39:50+00:00",
   "tema": "Ex primera ministra Sheikh Hasina volverá a Bangladesh pese a condena a muerte",
   "titulo": "Sheikh Hasina anuncia su regreso a Bangladesh pese a condena a muerte",
@@ -2172,5 +2139,26 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-01T23:13:28+00:00",
+  "tema": "Avalanchas mortales en la Cachemira india dejan más de 70 muertos",
+  "titulo": "Avalanchas en Cachemira dejan al menos 72 muertos tras históricas nevadas en la región",
+  "urls": [
+   "https://www.dw.com/es/asciende-a-72-el-número-de-muertos-por-avalanchas-en-cachemira-india/a-80332888?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/asia-pac%C3%ADfico/20270101-avalanchas-en-la-cachemira-india-m%C3%A1s-de-70-muertos-y-una-decena-de-desaparecidos",
+   "https://www.elmundo.es/internacional/2027/01/01/6b3760adfc6c83e84f8b456f.html",
+   "https://www.20minutos.es/internacional/un-alud-provoca-13-muertos-una-zona-remota-cachemira-india-dias-despues-otro-que-dejo-65-fallecidos_7079665_0.html",
+   "https://www.eltiempo.com/mundo/asia/asciende-a-72-el-numero-de-muertos-por-avalanchas-en-cachemira-3613150"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/cbcd9f5c857b9177bf8a2c5eafa37c1c/resize/1200/f/webp/assets/multimedia/imagenes/2027/01/01/17987916011051.jpg",
+  "huella": "1f1b3d353c38474d",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
  }
 ]
