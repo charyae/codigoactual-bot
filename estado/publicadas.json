@@ -3,31 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-26T14:42:09+00:00",
-  "tema": "Ataques rusos contra Ucrania tras fin de la tregua navideña",
-  "titulo": "Ataques rusos contra Kiev dejan un muerto y varios heridos tras concluir tregua navideña",
-  "urls": [
-   "https://www.dw.com/es/ataques-rusos-dejan-un-muerto-y-13-heridos-en-ucrania/a-80297390?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.rfi.fr/es/europa/20261226-ataques-rusos-contra-kiev-en-la-noche-del-viernes-marcan-el-fin-de-la-tregua-navide%C3%B1a",
-   "https://www.europapress.es/internacional/noticia-ataque-ruso-misiles-contra-kiev-deja-menos-once-heridos-concluir-tregua-navidena-20261226084506.html",
-   "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
-   "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
-   "https://www.abc.es/internacional/rusia-ataca-misiles-kiev-despues-concluir-tregua-20261226092626-nt.html",
-   "https://www.20minutos.es/internacional/un-ataque-ruso-con-misiles-golpea-corazon-ucrania-pone-fin-tregua-navidena_7077823_0.html",
-   "https://www.eltiempo.com/mundo/europa/rusia-reanuda-los-ataques-contra-ucrania-tras-el-fin-de-la-tregua-de-navidad-donde-al-menos-una-persona-murio-y-otras-13-resultaron-heridas-3611964",
-   "https://www.vaticannews.va/es/vaticano/news/2026-12/kulbokas-tregua-en-ucrania-ha-terminado-hay-misiles-sobre-kiev.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261226084506_1200.jpg",
-  "huella": "264e2e32161e548e",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-26T15:41:44+00:00",
   "tema": "Indignación en Israel por un 'selfie' de policías junto a una mujer palestina inconsciente",
   "titulo": "Investigan a policías de Israel por fotografiarse sonrientes junto a una mujer palestina inconsciente",
@@ -2070,5 +2045,45 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-02T15:14:55+00:00",
+  "tema": "EE. UU. lanza la 'madre de todas las bombas' contra Irán y difunde video del impacto",
+  "titulo": "Estados Unidos lanza en Irán la \"madre de todas las bombas\" contra una base militar",
+  "urls": [
+   "https://www.rfi.fr/es/oriente-medio/20270102-gbu-43-as%C3%AD-es-la-madre-de-todas-las-bombas-que-ee-uu-ha-usado-contra-ir%C3%A1n",
+   "https://es.euronews.com/video/2027/01/02/eeuu-difunde-el-video-del-bombardeo-con-la-madre-de-todas-las-bombas-en-isla-irani",
+   "https://www.elmundo.es/internacional/2027/01/02/6b388841fdddff2d5d8b456f.html",
+   "https://www.20minutos.es/internacional/eeuu-utiliza-contra-iran-madre-todas-bombas-municion-no-nuclear-mas-potente_7079717_0.html",
+   "https://www.clarin.com/mundo/moab-poderosa-arma-lanzo-estados-unidos-sabado-iran-madre-todas-bombas_0_hipnhTDZsd.html"
+  ],
+  "foto": "https://images.euronews.com/articles/stories/10/05/56/42/1200x675_cmsv2_339d75ba-e914-500a-af2a-ddb2c4a499b3-10055642.jpg",
+  "huella": "e0e0e0637366e0c0",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "fecha": "2027-01-02T15:19:50+00:00",
+  "tema": "EE. UU. lanza la 'madre de todas las bombas' contra Irán y difunde video del impacto",
+  "titulo": "EE. UU. lanza la madre de todas las bombas contra una base militar en Irán",
+  "urls": [
+   "https://www.rfi.fr/es/oriente-medio/20270102-gbu-43-as%C3%AD-es-la-madre-de-todas-las-bombas-que-ee-uu-ha-usado-contra-ir%C3%A1n",
+   "https://es.euronews.com/video/2027/01/02/eeuu-difunde-el-video-del-bombardeo-con-la-madre-de-todas-las-bombas-en-isla-irani",
+   "https://www.elmundo.es/internacional/2027/01/02/6b388841fdddff2d5d8b456f.html",
+   "https://www.20minutos.es/internacional/eeuu-utiliza-contra-iran-madre-todas-bombas-municion-no-nuclear-mas-potente_7079717_0.html",
+   "https://www.clarin.com/mundo/moab-poderosa-arma-lanzo-estados-unidos-sabado-iran-madre-todas-bombas_0_hipnhTDZsd.html"
+  ],
+  "figuras": [],
+  "video": "https://x.com/CENTCOM/status/2139186972681785378",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
