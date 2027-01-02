@@ -3,55 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-26T19:40:01+00:00",
-  "tema": "Despliegue militar de EE. UU. cerca de Cuba y restricciones en Miami",
-  "titulo": "Despliegan frente a la costa de Cuba",
-  "urls": [
-   "https://www.france24.com/es/video/20261226-orlando-j-p%C3%A9rez-los-movimientos-militares-de-ee-uu-cerca-a-cuba-hay-que-tomarlos-en-serio",
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
-   "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html",
-   "https://www.elmundo.es/internacional/2026/12/26/6b2fe89e21efa0dc578b458f.html",
-   "https://www.20minutos.es/internacional/eeuu-modifica-las-rutas-llegada-vuelos-miami-por-operaciones-especiales_7077940_0.html",
-   "https://www.20minutos.es/internacional/despliegue-militar-eeuu-frente-cuba-un-gigantesco-barco-guerra-con-helicopteros-como-los-empleados-con-maduro_7077941_0.html",
-   "https://www.infobae.com/cuba/2026/12/26/en-medio-de-tensiones-con-ee-uu-el-dictador-miguel-diaz-canel-reitera-que-el-regimen-cubano-no-renunciara-al-socialismo/",
-   "https://www.infobae.com/cuba/2026/12/26/al-menos-19-aviones-cisterna-de-estados-unidos-se-desplazan-hacia-florida-en-medio-de-tension-con-cuba/",
-   "https://www.clarin.com/mundo/cuba-medio-crecientes-rumores-invasion-avistan-buque-guerra-eeuu-frente-isla_0_1r3EIVsVOJ.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261226161511_1200.jpg",
-  "huella": "e135651891996861",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-26T19:44:26+00:00",
-  "tema": "Despliegue militar de EE. UU. cerca de Cuba y restricciones en Miami",
-  "titulo": "Avistan un buque de guerra estadounidense cerca de Cuba en medio de ejercicios militares",
-  "urls": [
-   "https://www.france24.com/es/video/20261226-orlando-j-p%C3%A9rez-los-movimientos-militares-de-ee-uu-cerca-a-cuba-hay-que-tomarlos-en-serio",
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
-   "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html",
-   "https://www.elmundo.es/internacional/2026/12/26/6b2fe89e21efa0dc578b458f.html",
-   "https://www.20minutos.es/internacional/eeuu-modifica-las-rutas-llegada-vuelos-miami-por-operaciones-especiales_7077940_0.html",
-   "https://www.20minutos.es/internacional/despliegue-militar-eeuu-frente-cuba-un-gigantesco-barco-guerra-con-helicopteros-como-los-empleados-con-maduro_7077941_0.html",
-   "https://www.infobae.com/cuba/2026/12/26/en-medio-de-tensiones-con-ee-uu-el-dictador-miguel-diaz-canel-reitera-que-el-regimen-cubano-no-renunciara-al-socialismo/",
-   "https://www.infobae.com/cuba/2026/12/26/al-menos-19-aviones-cisterna-de-estados-unidos-se-desplazan-hacia-florida-en-medio-de-tension-con-cuba/",
-   "https://www.clarin.com/mundo/cuba-medio-crecientes-rumores-invasion-avistan-buque-guerra-eeuu-frente-isla_0_1r3EIVsVOJ.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 9
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-26T20:41:31+00:00",
   "tema": "Hombre confiesa al 911 haber matado a su esposa y tres hijos en Florida",
   "titulo": "Cuatro muertos deja ataque a puñaladas en una vivienda en Florida",
@@ -2107,5 +2058,50 @@
   "video": null,
   "carril": "ambos",
   "viral": 7
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_historia": true,
+  "fecha": "2027-01-02T20:14:14+00:00",
+  "tema": "La Unión Europea convoca reunión de emergencia y pide frenar la escalada en Oriente Medio",
+  "titulo": "Dirigentes de la Unión Europea y otros países exigen contención tras los ataques militares contra Irán",
+  "urls": [
+   "https://www.europapress.es/internacional/noticia-varios-paises-europeos-canada-piden-eeuu-iran-contencion-regresar-mesa-negociacion-20270102200917.html",
+   "https://elpais.com/internacional/2027-01-02/la-ue-pide-romper-el-ciclo-de-violencia-en-la-guerra-contra-iran-pero-evita-el-reproche-a-trump.html",
+   "https://www.abc.es/internacional/ue-evita-reproches-trump-pide-cesen-ataques-20270102150048-nt.html",
+   "https://www.20minutos.es/internacional/ue-reclama-frenar-dramatica-escalada-tras-los-ataques-trump-iran-pide-vuelta-via-diplomatica_7079750_0.html",
+   "https://www.eltiempo.com/mundo/medio-oriente/union-europea-condena-la-escalada-militar-en-oriente-medio-tras-nuevos-ataques-de-estados-unidos-e-israel-contra-iran-3613209"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/02/iran2-U72363008780pEY-1200x630@diario_abc.JPG",
+  "huella": "0343059c9819999a",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 6
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2027-01-02T20:18:40+00:00",
+  "tema": "EE. UU. acusa a Irán de planear atentados con armas químicas, fentanilo y magnicidios",
+  "titulo": "Donald Trump justifica la nueva ofensiva contra Irán por planes de atentados y armas químicas",
+  "urls": [
+   "https://www.rfi.fr/es/oriente-medio/20270102-trump-justifica-el-ataque-acusando-a-ir%C3%A1n-de-desarrollar-armas-qu%C3%ADmicas-y-de-intentar-asesinarle",
+   "https://www.elmundo.es/internacional/2027/01/02/6b38c8b5fdddff532d8b4579.html",
+   "https://www.abc.es/internacional/eeuu-justifica-reanudacion-guerra-plan-iran-matar-20270102173832-nt.html",
+   "https://www.abc.es/internacional/eeuu-asegura-informe-iran-planes-atentar-espana-20270102142147-nt.html",
+   "https://www.abc.es/internacional/iran-barajo-asesinar-trump-cumbre-ano-segun-20270102144550-nt.html",
+   "https://www.20minutos.es/internacional/director-cia-acusa-iran-desarrollar-armas-quimicas-con-carfentanilo_7079802_0.html",
+   "https://www.20minutos.es/internacional/trump-acusa-iran-desarrollar-armas-nunca-vistas-quieren-matarnos-hemos-devuelto-golpe-para-ganar_7079785_0.html",
+   "https://www.20minutos.es/internacional/trump-justifica-ataque-iran-acusa-teheran-planear-atentados-con-fentanilo-aerosol-contra-grandes-ciudades_7079751_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/colombia-aparece-entre-los-paises-donde-se-habrian-frustrado-planes-atribuidos-a-iran-segun-inteligencia-de-ee-uu-3613240"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
