@@ -2097,5 +2097,25 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-02T13:17:11+00:00",
+  "tema": "Cuba defiende sus drones y EE.UU. mantiene alertas de seguridad en la isla",
+  "titulo": "Irán respalda a Cuba tras ataque de EE. UU. y niega envío de drones",
+  "urls": [
+   "https://www.france24.com/es/am%C3%A9rica-latina/20270102-qui%C3%A9n-respalda-el-programa-de-drones-de-cuba-por-el-que-ee-uu-atac%C3%B3-a-la-isla",
+   "https://es.euronews.com/2027/01/02/cuba-afirma-que-los-drones-atacados-por-eeuu-son-puramente-defensivos",
+   "https://www.infobae.com/america/mundo/2027/01/02/el-regimen-de-iran-ratifico-su-su-respaldo-a-la-dictadura-cubana-tras-el-operativo-de-estados-unidos/",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/estados-unidos-mantiene-alerta-de-seguridad-en-cuba-y-recomienda-a-sus-ciudadanos-considerar-abandonar-la-isla-ante-las-tensiones-en-la-region-3613203"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/MPAOMEUPIFCPFDWPI6ZTJUELKY.JPG?auth=785bd7b7e11193ab3ea96398fa874bdfb8899ffb0612bcf5b053890b9a1326b8&smart=true&width=1200&height=630&quality=85",
+  "huella": "f01a19f27265c7d2",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
