@@ -3,24 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-26T15:41:44+00:00",
-  "tema": "Indignación en Israel por un 'selfie' de policías junto a una mujer palestina inconsciente",
-  "titulo": "Investigan a policías de Israel por fotografiarse sonrientes junto a una mujer palestina inconsciente",
-  "urls": [
-   "https://www.elmundo.es/internacional/2026/12/26/6b2f86e4e4d4d82d7c8b4571.html",
-   "https://www.20minutos.es/internacional/indignacion-israel-por-un-selfie-dos-policias-junto-una-palestina-inconsciente_7077845_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/8dca37435265d400e816158cc5d0a648/crop/0x337/976x987/f/webp/assets/multimedia/imagenes/2026/12/26/17982780284200.jpg",
-  "huella": "67a6a529602c35bd",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-26T16:41:30+00:00",
   "tema": "Devastadoras lluvias por El Niño dejan 17 muertos en Ecuador y evacúan ciudades en Paraguay",
   "titulo": "Al menos 17 personas murieron en Ecuador tras deslaves e inundaciones provocados por intensas lluvias",
@@ -2085,5 +2067,41 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-02T16:15:31+00:00",
+  "tema": "Trump justifica ataque a Irán acusándolo de planear atentados con fentanilo en aerosol",
+  "titulo": "Donald Trump justifica ataques a gran escala contra Irán acusándolo de preparar armas químicas",
+  "urls": [
+   "https://www.rfi.fr/es/oriente-medio/20270102-trump-justifica-el-ataque-acusando-a-ir%C3%A1n-de-desarrollar-armas-qu%C3%ADmicas-y-de-intentar-asesinarle",
+   "https://www.elmundo.es/internacional/2027/01/02/6b38c8b5fdddff532d8b4579.html",
+   "https://www.20minutos.es/internacional/trump-justifica-ataque-iran-acusa-teheran-planear-atentados-con-fentanilo-aerosol-contra-grandes-ciudades_7079751_0.html"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/5ad43b9b62851a2799e54a4d42b3c639/resize/1200/f/webp/assets/multimedia/imagenes/2027/01/02/17988834992378.jpg",
+  "huella": "ddddf8f525303834",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 8
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2027-01-02T16:20:25+00:00",
+  "tema": "Activista arroja pintura roja a 'La noche estrellada' de Van Gogh en el MoMA de Nueva York",
+  "titulo": "Un manifestante arrojó pintura sobre La noche estrellada de Van Gogh en un museo de Nueva York",
+  "urls": [
+   "https://www.20minutos.es/internacional/un-activista-echa-pintura-roja-sobre-noche-estrellada-van-gogh-moma-nueva-york-protesta-por-gaza_7079735_0.html",
+   "https://www.infobae.com/cultura/2027/01/02/fue-detenido-el-manifestante-que-arrojo-pintura-roja-sobre-la-noche-estrellada-de-van-gogh-en-el-moma-de-nueva-york/"
+  ],
+  "figuras": [],
+  "video": "https://www.20minutos.es/internacional/un-activista-echa-pintura-roja-sobre-noche-estrellada-van-gogh-moma-nueva-york-protesta-por-gaza_7079735_0.html",
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 8
  }
 ]
