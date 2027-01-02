@@ -3,43 +3,6 @@
   "reel": false,
   "fb_img": true,
   "ig_img": true,
-  "fecha": "2026-12-26T18:46:38+00:00",
-  "tema": "Cazas polacos interceptan un avión militar ruso sobre aguas internacionales del Báltico",
-  "titulo": "Cazas de Polonia interceptan un avión militar ruso sobre aguas internacionales del mar Báltico",
-  "urls": [
-   "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
-   "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html",
-   "https://www.20minutos.es/internacional/polonia-intercepta-un-avion-militar-ruso-sobre-aguas-internacionales-mar-baltico_7077945_0.html"
-  ],
-  "foto": "https://e01-phantom-elmundo.uecdn.es/f10bc5a660652f9df21a92e6cf3ed554/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/26/17983072313714.jpg",
-  "huella": "4ffeccd692d81913",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-26T18:52:32+00:00",
-  "tema": "Cazas polacos interceptan un avión militar ruso sobre aguas internacionales del Báltico",
-  "titulo": "Cazas polacos interceptan un avión militar ruso sobre aguas internacionales del mar Báltico",
-  "urls": [
-   "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
-   "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html",
-   "https://www.20minutos.es/internacional/polonia-intercepta-un-avion-militar-ruso-sobre-aguas-internacionales-mar-baltico_7077945_0.html"
-  ],
-  "figuras": [],
-  "video": null,
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
   "fecha": "2026-12-26T19:40:01+00:00",
   "tema": "Despliegue militar de EE. UU. cerca de Cuba y restricciones en Miami",
   "titulo": "Despliegan frente a la costa de Cuba",
@@ -2126,5 +2089,23 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-02T19:16:10+00:00",
+  "tema": "Aerolíneas internacionales cancelan masivamente vuelos hacia Oriente Medio por el conflicto",
+  "titulo": "Varias aerolíneas internacionales suspenden sus vuelos a Oriente Medio por la creciente tensión militar",
+  "urls": [
+   "https://es.euronews.com/2027/01/02/cierres-de-espacio-aereo-en-oriente-medio-cancelaciones-de-vuelos-y-derechos-de-los-pasaje",
+   "https://www.20minutos.es/internacional/iberia-express-cancela-sus-vuelos-tel-aviv-tras-los-ataques-eeuu-iran_7079786_0.html"
+  ],
+  "foto": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/07/29/avion-de-iberia-express.jpeg",
+  "huella": "2914c2a603682cc9",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 7
  }
 ]
