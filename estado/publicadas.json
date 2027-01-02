@@ -1,23 +1,5 @@
 [
  {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-26T17:38:01+00:00",
-  "tema": "Brote de ébola en la República Democrática del Congo supera los 7.000 muertos",
-  "titulo": "El brote de ébola en la República Democrática del Congo supera la barrera de los 7.000 muertos",
-  "urls": [
-   "https://www.europapress.es/internacional/noticia-brote-ebola-declarado-mayo-rdc-supera-umbral-7000-muertos-20261226125522.html",
-   "https://www.20minutos.es/internacional/brote-ebola-republica-democratica-congo-supera-los-7-000-muertos_7077894_0.html",
-   "https://www.infobae.com/america/mundo/2026/12/26/el-brote-de-ebola-en-la-republica-democratica-del-congo-supero-los-7000-muertos-desde-mayo/"
-  ],
-  "figuras": [],
-  "video": "https://www.europapress.es/internacional/noticia-brote-ebola-declarado-mayo-rdc-supera-umbral-7000-muertos-20261226125522.html",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
   "reel": false,
   "fb_img": true,
   "ig_img": true,
@@ -2120,6 +2102,28 @@
   "figuras": [],
   "video": null,
   "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-02T18:14:56+00:00",
+  "tema": "Informe de inteligencia de EE. UU. alerta sobre presuntos planes de Irán para atentar en España, Colombia y contra Trump",
+  "titulo": "EE.UU. justifica ataques a Irán por presuntos planes para atentar contra Donald Trump",
+  "urls": [
+   "https://www.abc.es/internacional/eeuu-justifica-reanudacion-guerra-plan-iran-matar-20270102173832-nt.html",
+   "https://www.abc.es/internacional/eeuu-asegura-informe-iran-planes-atentar-espana-20270102142147-nt.html",
+   "https://www.abc.es/internacional/iran-barajo-asesinar-trump-cumbre-ano-segun-20270102144550-nt.html",
+   "https://www.20minutos.es/internacional/casa-blanca-alerta-aumento-planes-iranies-atentar-contra-trump-familia-altos-cargos-eeuu_7079731_0.html",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/colombia-aparece-entre-los-paises-donde-se-habrian-frustrado-planes-atribuidos-a-iran-segun-inteligencia-de-ee-uu-3613240",
+   "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-donald-trump-divulga-informe-de-inteligencia-que-senala-a-iran-por-ampliar-sus-operaciones-contra-estados-unidos-y-sus-aliados-en-el-mundo-3613206"
+  ],
+  "foto": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/02/1522285960-U82343583674RxF-1200x630@diario_abc.JPG",
+  "huella": "8bab132b6be486c6",
+  "figuras": [],
+  "video": null,
   "carril": "ambos",
   "viral": 9
  }
