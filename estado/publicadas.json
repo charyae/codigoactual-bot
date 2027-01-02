@@ -1,29 +1,5 @@
 [
  {
-  "reel": false,
-  "fb_img": true,
-  "ig_img": true,
-  "fecha": "2026-12-26T16:41:30+00:00",
-  "tema": "Devastadoras lluvias por El Niño dejan 17 muertos en Ecuador y evacúan ciudades en Paraguay",
-  "titulo": "Al menos 17 personas murieron en Ecuador tras deslaves e inundaciones provocados por intensas lluvias",
-  "urls": [
-   "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-   "https://www.france24.com/es/am%C3%A9rica-latina/20261226-tragedias-y-emergencias-as%C3%AD-golpea-el-ni%C3%B1o-a-los-pa%C3%ADses-de-suram%C3%A9rica",
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261226-paraguay-evac%C3%BAa-la-ciudad-de-alberdi-tras-fuertes-lluvias-asociadas-al-fen%C3%B3meno-de-el-ni%C3%B1o",
-   "https://www.rfi.fr/es/am%C3%A9ricas/20261226-al-menos-17-muertos-en-ecuador-tras-fuertes-lluvias",
-   "https://www.rfi.fr/es/programas/noticias-de-am%C3%A9rica/20261226-el-r%C3%ADo-paraguay-supera-altura-r%C3%A9cord-y-profundiza-la-emergencia-del-fen%C3%B3meno-de-el-ni%C3%B1o",
-   "https://www.elmundo.es/internacional/2026/12/26/6b2fc661e9cf4a49288b456f.html",
-   "https://www.abc.es/internacional/deslizamientos-tierra-inundaciones-rios-desbordados-dejan-muertos-20261226153559-nt.html",
-   "https://www.eltiempo.com/mundo/latinoamerica/paraguay-evacua-una-ciudad-completa-de-miles-de-habitantes-por-las-fuertes-inundaciones-impulsadas-por-el-fenomeno-de-el-nino-3611991"
-  ],
-  "foto": "https://s.rfi.fr/media/display/b978ef14-0134-11f2-b3f7-c96e65c7c051/w:1024/p:16x9/2026-12-26T030603Z-1215308041-RC2JEPAAPG79-RTRMADP-3-PARAGUAY-WEATHER.jpg",
-  "huella": "96c4c9d8c7e7f7f7",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 8
- },
- {
   "reel": true,
   "fb_reel": true,
   "ig_reel": true,
@@ -2103,5 +2079,48 @@
   "carril_reel": "ambos",
   "carril": "ambos",
   "viral": 8
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-02T17:14:18+00:00",
+  "tema": "Crece la incertidumbre mundial sobre si el líder supremo iraní Mojtaba Jamenei murió en bombardeo conjunto",
+  "titulo": "Israel y Estados Unidos atacan al líder supremo de Irán, Mojtaba Jamenei, mientras Teherán niega su muerte",
+  "urls": [
+   "https://www.france24.com/es/video/20270102-ee-uu-e-israel-intentan-determinar-si-mojtaba-jamenei-muri%C3%B3-en-los-ataques-contra-ir%C3%A1n",
+   "https://www.france24.com/es/video/20270102-israel-confirma-haber-atacado-al-l%C3%ADder-supremo-iran%C3%AD-mojtaba-jamenei-y-busca-determinar-si-muri%C3%B3",
+   "https://www.elmundo.es/internacional/2027/01/02/6b3921a4e9cf4a7b6f8b4589.html",
+   "https://www.abc.es/internacional/iran-descentraliza-mando-militar-ante-ataque-israeli-20270102130934-nt.html",
+   "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
+   "https://www.eltiempo.com/mundo/medio-oriente/israel-confirma-que-intento-matar-al-lider-supremo-de-iran-mojtaba-jamenei-en-los-bombardeos-contra-mashhad-3613208"
+  ],
+  "foto": "https://e01-phantom-elmundo.uecdn.es/a3eca3b773ca310fbd3c1701c885da85/resize/1200/f/webp/assets/multimedia/imagenes/2027/01/02/17989066888539.jpg",
+  "huella": "1931351b31366666",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 9
+ },
+ {
+  "reel": true,
+  "fb_reel": true,
+  "ig_reel": true,
+  "fecha": "2027-01-02T17:21:08+00:00",
+  "tema": "Crece la incertidumbre mundial sobre si el líder supremo iraní Mojtaba Jamenei murió en bombardeo conjunto",
+  "titulo": "Estados Unidos e Israel lanzan ofensiva contra el líder supremo iraní Mojtaba Jamenei",
+  "urls": [
+   "https://www.france24.com/es/video/20270102-ee-uu-e-israel-intentan-determinar-si-mojtaba-jamenei-muri%C3%B3-en-los-ataques-contra-ir%C3%A1n",
+   "https://www.france24.com/es/video/20270102-israel-confirma-haber-atacado-al-l%C3%ADder-supremo-iran%C3%AD-mojtaba-jamenei-y-busca-determinar-si-muri%C3%B3",
+   "https://www.elmundo.es/internacional/2027/01/02/6b3921a4e9cf4a7b6f8b4589.html",
+   "https://www.abc.es/internacional/iran-descentraliza-mando-militar-ante-ataque-israeli-20270102130934-nt.html",
+   "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
+   "https://www.eltiempo.com/mundo/medio-oriente/israel-confirma-que-intento-matar-al-lider-supremo-de-iran-mojtaba-jamenei-en-los-bombardeos-contra-mashhad-3613208"
+  ],
+  "figuras": [],
+  "video": null,
+  "carril_reel": "ambos",
+  "carril": "ambos",
+  "viral": 9
  }
 ]
