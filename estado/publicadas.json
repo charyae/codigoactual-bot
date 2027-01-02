@@ -2,42 +2,6 @@
  {
   "reel": false,
   "fb_img": true,
-  "ig_historia": true,
-  "fecha": "2026-12-25T23:39:50+00:00",
-  "tema": "Ex primera ministra Sheikh Hasina volverá a Bangladesh pese a condena a muerte",
-  "titulo": "Sheikh Hasina anuncia su regreso a Bangladesh pese a condena a muerte",
-  "urls": [
-   "https://www.france24.com/es/video/20261225-heikh-hasina-volver%C3%A1-a-bangladesh-pese-a-su-condena-a-muerte-anuncia-su-partido",
-   "https://www.france24.com/es/asia-pac%C3%ADfico/20261225-sheikh-hasina-prepara-su-regreso-a-bangladesh-en-medio-de-tensiones-pol%C3%ADticas-y-una-condena-a-muerte",
-   "https://www.europapress.es/internacional/noticia-ex-primera-ministra-sheij-hasina-regresara-bangladesh-28-diciembre-dos-anos-exilio-india-20261225145115.html"
-  ],
-  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20261225145115_1200.jpg",
-  "huella": "65733a2969696838",
-  "figuras": [],
-  "video": null,
-  "carril": "ambos",
-  "viral": 6
- },
- {
-  "reel": true,
-  "fb_reel": true,
-  "ig_reel": true,
-  "fecha": "2026-12-25T23:41:48+00:00",
-  "tema": "Rusia bombardea Kiev minutos después de expirar la tregua de Navidad",
-  "titulo": "Rusia reanuda los bombardeos y ataca Kiev con misiles tras finalizar la tregua de Navidad",
-  "urls": [
-   "https://www.dw.com/es/termina-la-tregua-por-navidad-entre-ucrania-y-rusia/a-80296506?maca=spa-rss-sp-all-1122-rdf",
-   "https://www.eltiempo.com/mundo/europa/rusia-lanza-ataque-con-misiles-contra-ucrania-apenas-minutos-despues-de-acabar-el-alto-al-fuego-navideno-reportan-explosiones-en-kiev-3611935"
-  ],
-  "figuras": [],
-  "video": "https://x.com/CrimeanVoyager/status/2136590353826463946",
-  "carril_reel": "ambos",
-  "carril": "ambos",
-  "viral": 8
- },
- {
-  "reel": false,
-  "fb_img": true,
   "ig_img": true,
   "fecha": "2026-12-26T01:07:19+00:00",
   "tema": "Letal alud en Perú deja más de 70 muertos y cientos de varados",
@@ -2160,5 +2124,30 @@
   "video": null,
   "carril": "ambos",
   "viral": 9
+ },
+ {
+  "reel": false,
+  "fb_img": true,
+  "ig_img": true,
+  "fecha": "2027-01-02T00:14:11+00:00",
+  "tema": "EE. UU. e Israel lanzan ataque masivo con misiles y drones contra Teherán y otras ciudades de Irán",
+  "titulo": "Estados Unidos e Israel lanzan una ofensiva militar masiva con misiles y drones contra Irán",
+  "urls": [
+   "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+   "https://www.dw.com/es/medios-reportan-múltiples-explosiones-en-tres-ciudades-de-irán/a-80333194?maca=spa-rss-sp-all-1122-rdf",
+   "https://www.france24.com/es/medio-oriente/20270101-se-escuchan-explosiones-en-ir%C3%A1n-defensas-a%C3%A9reas-activadas-bajo-la-sospecha-de-un-ataque-conjunto-de-israel-y-ee-uu",
+   "https://www.europapress.es/internacional/noticia-iran-informa-varias-explosiones-ciudad-mashhad-segunda-mas-poblada-pais-20270101233938.html",
+   "https://www.elmundo.es/internacional/2027/01/02/6b38322ce85ecee05d8b4581.html",
+   "https://www.abc.es/internacional/israel-intenta-matar-lider-supremo-iran-nueva-20270102002134-nt.html",
+   "https://www.20minutos.es/internacional/eeuu-israel-lanzan-nuevos-ataques-gran-escala-contra-iran_7079705_0.html",
+   "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
+   "https://www.eltiempo.com/mundo/asia/trump-confirma-ataques-con-misiles-aereos-y-con-drones-contra-iran-3613175"
+  ],
+  "foto": "https://img.europapress.es/fotoweb/fotonoticia_20270101233938_1200.jpg",
+  "huella": "3f1f0f0d4d5fcaf0",
+  "figuras": [],
+  "video": null,
+  "carril": "ambos",
+  "viral": 10
  }
 ]
